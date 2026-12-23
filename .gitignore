@@ -1,0 +1,20 @@
+# 인증키: 절대 올리지 않습니다
+.env
+.env.*
+
+# 데이터 폴더를 실수로 이 안에 두었을 때를 막습니다(원본, 추출한 글, 벡터, 색인)
+data/
+raw/
+web/
+*.pdf
+*.hwp
+*.hwpx
+*.jsonl
+*.npz
+*.index
+*.faiss
+
+# 파이썬과 주피터가 만드는 임시 파일
+__pycache__/
+.ipynb_checkpoints/
+.venv/
