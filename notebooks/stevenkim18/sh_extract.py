@@ -1,4 +1,4 @@
-"""SH 공고의 표 추출과 자동 검사. 디자인 편집 공고(#13)와 한글 문서(#14)에 쓴다.
+"""SH 공고의 표 추출과 자동 검사. 디자인 편집 공고(#13)와 한글 문서(#14, #15)에 쓴다.
 
 1. 쪽에서 가로선과 세로선만 뽑는다. 점선은 잇고, 삽화와 로고의 짧은 선은 버린다.
 2. 표 좌우에 테두리가 없으면 양 끝 칸이 빠지므로, 가로선의 양 끝을 세로로 이어 넣는다.
@@ -22,6 +22,7 @@ import pymupdf
 ROOT = Path(__file__).resolve().parents[2]
 DOC_IDS = ["45", "01", "02", "03", "04", "05", "46", "47", "48", "49"]
 HWP_DOC_IDS = ["41", "31", "33", "40"]
+HWP_CONTROL_DOC_IDS = ["25", "23", "24", "50"]
 
 # 제출 양식 쪽 (PDF 기준, 1부터). 양식 뒤에 주택목록이 이어지므로 양식만 뺀다.
 FORM_PAGES = {"48": range(38, 50), "49": range(40, 52), "33": range(30, 42)}
@@ -30,6 +31,10 @@ TOL = 4  # 같은 위치로 볼 좌표 차이 (pt)
 MIN_LINE = 8  # 표의 선으로 볼 최소 길이 (pt). 글 한 줄 높이보다 짧다.
 SAME_END = 1.5  # 가로선의 끝이 같다고 볼 차이 (pt). 안쪽 표는 3pt쯤 들어가 있다(48번 9쪽).
 PAGE_EDGE = 100  # 표가 다음 쪽으로 이어지는지 볼 쪽 위아래 범위 (pt)
+# 일부 한글 문서는 띄어쓰기를 \x01로, 줄표를 화면에 안 나오는 문자(\xad)로 저장한다.
+# 버리면 단어가 붙고(25번 3쪽) 빼기 기호가 사라진다(50번 12쪽).
+REPLACE = {"\x01": " ", "\xad": "-"}
+MAX_COLUMNS = 40  # 칸이 이보다 많은 행은 가는 네모로 그린 제목 배경이다(50번 4쪽).
 Box = tuple[float, float, float, float]
 
 
@@ -101,7 +106,7 @@ def text_lines(page) -> list[tuple[Box, list[tuple[float, float, float, str]]]]:
     for block in page.get_text("rawdict", flags=pymupdf.TEXTFLAGS_WORDS)["blocks"]:
         for line in block.get("lines", []):
             chars = [
-                ((x0 + x1) / 2, (y0 + y1) / 2, y1 - y0, c["c"])
+                ((x0 + x1) / 2, (y0 + y1) / 2, y1 - y0, REPLACE.get(c["c"], c["c"]))
                 for span in line["spans"]
                 for c in span["chars"]
                 for x0, y0, x1, y1 in [c["bbox"]]
@@ -398,6 +403,7 @@ def run(doc_id: str) -> tuple[list[Table], list[Issue]]:
             groups = line_groups(horizontal, vertical, plumber_page.height)
             found = pdfplumber_tables(plumber_page, number, groups, lines)
             found = [t for t in found if any(text for _, text in t.cells)]  # 삽화의 네모
+            found = [t for t in found if len(t.rows[0]) <= MAX_COLUMNS]
             others = pymupdf_tables(doc[number - 1], number, groups, lines)
             checks = {
                 "누락": find_missing(lines, table_bands(horizontal, vertical), found),
