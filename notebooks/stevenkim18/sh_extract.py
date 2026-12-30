@@ -1,4 +1,4 @@
-"""SH 디자인 편집 공고의 표 추출과 자동 검사 (#13).
+"""SH 공고의 표 추출과 자동 검사. 디자인 편집 공고(#13)와 한글 문서(#14)에 쓴다.
 
 1. 쪽에서 가로선과 세로선만 뽑는다. 점선은 잇고, 삽화와 로고의 짧은 선은 버린다.
 2. 표 좌우에 테두리가 없으면 양 끝 칸이 빠지므로, 가로선의 양 끝을 세로로 이어 넣는다.
@@ -21,9 +21,10 @@ import pymupdf
 
 ROOT = Path(__file__).resolve().parents[2]
 DOC_IDS = ["45", "01", "02", "03", "04", "05", "46", "47", "48", "49"]
+HWP_DOC_IDS = ["41", "31", "33", "40"]
 
 # 제출 양식 쪽 (PDF 기준, 1부터). 양식 뒤에 주택목록이 이어지므로 양식만 뺀다.
-FORM_PAGES = {"48": range(38, 50), "49": range(40, 52)}
+FORM_PAGES = {"48": range(38, 50), "49": range(40, 52), "33": range(30, 42)}
 
 TOL = 4  # 같은 위치로 볼 좌표 차이 (pt)
 MIN_LINE = 8  # 표의 선으로 볼 최소 길이 (pt). 글 한 줄 높이보다 짧다.
@@ -75,13 +76,19 @@ def inside(x: float, y: float, box: Box) -> bool:
     return box[0] <= x < box[2] and box[1] <= y < box[3]
 
 
-def straight_edges(page) -> tuple[list[dict], list[dict]]:
+def straight_edges(page, use_curves: bool = True) -> tuple[list[dict], list[dict]]:
     """표를 이루는 가로선과 세로선.
 
     거의 같은 위치의 조각만 이어 점선을 살린 뒤, 삽화와 글자 장식의 짧은 선을 버린다.
     곡선은 방향이 없어 pdfplumber가 오류를 내므로 뺀다.
+    use_curves가 거짓이면 곡선 도형의 곧은 변도 뺀다. 한글 문서는 제목 배경의 그라데이션을
+    쪽 밖까지 뻗은 네모 수백 개로 그려서, 그 변이 표의 선과 섞인다(41번 3쪽).
     """
-    edges = [e for e in page.edges if e["orientation"]]
+    edges = [
+        e
+        for e in page.edges
+        if e["orientation"] and (use_curves or e["object_type"] != "curve_edge")
+    ]
     merged = pdfplumber.table.merge_edges(edges, 0.1, 0.1, 3, 3)
     horizontal = [e for e in merged if e["orientation"] == "h" and e["x1"] - e["x0"] >= MIN_LINE]
     vertical = [e for e in merged if e["orientation"] == "v" and e["bottom"] - e["top"] >= MIN_LINE]
@@ -386,7 +393,7 @@ def run(doc_id: str) -> tuple[list[Table], list[Issue]]:
             if number in FORM_PAGES.get(doc_id, ()):
                 continue
             plumber_page = pdf.pages[number - 1]
-            horizontal, vertical = straight_edges(plumber_page)
+            horizontal, vertical = straight_edges(plumber_page, doc_id not in HWP_DOC_IDS)
             lines = text_lines(doc[number - 1])
             groups = line_groups(horizontal, vertical, plumber_page.height)
             found = pdfplumber_tables(plumber_page, number, groups, lines)
@@ -403,6 +410,18 @@ def run(doc_id: str) -> tuple[list[Table], list[Issue]]:
             tables += found
             plumber_page.close()  # 쪽마다 쌓이는 캐시를 비운다
     return tables, issues
+
+
+def draw_cells(doc_id: str, tables: list[Table], number: int) -> bytes:
+    """원본 쪽 위에 추출한 칸을 빨간 네모로 겹쳐 그린 PNG. 원본 파일은 바꾸지 않는다."""
+    doc, pdf = open_upright(doc_id)
+    with doc, pdf:
+        page = doc[number - 1]
+        for table in tables:
+            if table.page == number:
+                for box, _ in table.cells:
+                    page.draw_rect(pymupdf.Rect(box) + (1, 1, -1, -1), color=(1, 0, 0), width=0.8)
+        return page.get_pixmap(dpi=100).tobytes("png")
 
 
 def summary(doc_id: str, tables: list[Table], issues: list[Issue]) -> str:
