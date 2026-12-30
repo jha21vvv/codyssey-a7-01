@@ -1,0 +1,10 @@
+# Mac과 Windows에서 줄바꿈을 LF로 통일
+* text=auto eol=lf
+
+# Git이 내용을 바꾸면 안 되는 파일
+*.pdf binary
+*.xlsx binary
+*.hwp binary
+*.hwpx binary
+*.png binary
+*.jpg binary
