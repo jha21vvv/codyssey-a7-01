@@ -35,9 +35,11 @@ uv run jupyter lab
 ## 폴더 구조
 
 ```text
-data/raw/          원본 PDF (수정 금지)
+data/raw/          원본 공고문 PDF (수정 금지)
+data/raw/housing_lists/  매입임대 주택목록 첨부 원본 (수정 금지)
 data/processed/    코드로 만든 청크와 표
 data/metadata.jsonl  공고 50개의 기본 정보
+data/housing_lists.jsonl  주택목록 22개의 출처와 파일 정보
 src/preprocessing/ 추출, 정제, 청킹 코드
 notebooks/         개인 실험
 eval/              평가 질문과 정답

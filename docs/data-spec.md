@@ -11,6 +11,26 @@
 - `page`는 인쇄된 쪽 번호가 아니라 **PDF 파일의 몇 번째 쪽인지**이며 1부터 셉니다.
 - 공고명, 기관, 유형, 날짜는 `data/metadata.jsonl`에서 `doc_id`로 찾습니다.
 
+## 주택목록 원본: `data/raw/housing_lists/`
+
+매입임대 공고 22개의 주택별 소재지, 면적, 보증금, 월임대료가 담긴 첨부 파일입니다. 공고문 PDF에는 주택별 금액이 없거나 평균만 있어 따로 받았습니다([#18](https://github.com/jha21vvv/codyssey-a7-01/issues/18)).
+
+- 파일 이름은 `{doc_id}_{기관}_housing_list.{확장자}`입니다. LH 15개는 `xlsx`, SH 7개는 `pdf`입니다.
+- 파일 정보는 `data/housing_lists.jsonl`에 한 줄에 하나씩 있으며, `doc_id`로 `data/metadata.jsonl`과 연결합니다.
+- 33번은 최종 목록이 아니라 공급예정(참고용) 목록입니다.
+
+| 필드 | 설명 |
+|---|---|
+| `doc_id`, `agency` | 공고 번호, 기관 |
+| `file` | `data/` 기준 파일 경로 |
+| `original_name` | 게시글에 올라온 원래 파일 이름 |
+| `download_url`, `source_url` | 파일 주소, 공고 게시글 주소 |
+| `listed_units` | 목록에 실린 호수 |
+| `is_final` | 최종 목록이면 `true`, 공급예정 목록이면 `false` |
+| `note` | 참고 사항. 없으면 `null` |
+| `collected_date` | 받은 날짜 |
+| `sha256` | 원본이 바뀌지 않았는지 확인하는 값 |
+
 ## 청크: `data/processed/chunks/{doc_id}.jsonl`
 
 글과 표를 한 줄에 하나씩 저장합니다. 표는 제목, 단위, 각주를 붙인 Markdown으로 씁니다.
@@ -53,3 +73,4 @@
 - [ ] 여러 쪽에 걸친 청크와 표의 페이지 표시 방법
 - [ ] CSV로 구조화할 표와 컬럼
 - [ ] 표 검수 방법
+- [ ] 쪽 번호가 없는 엑셀 주택목록의 근거 위치 표시 방법
