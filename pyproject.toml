@@ -1,0 +1,26 @@
+[project]
+name = "housing-notice-qa"
+version = "0.1.0"
+description = "공공임대주택 공고문을 근거로 답하는 QA 서비스"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "docling",
+    "pdfplumber",
+    "pymupdf",
+]
+
+[dependency-groups]
+dev = [
+    "jupyterlab",
+    "ruff",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
