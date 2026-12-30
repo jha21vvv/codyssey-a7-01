@@ -5,7 +5,7 @@
 
 import json
 from collections import Counter
-from dataclasses import asdict, dataclass, field
+from dataclasses import dataclass, field
 from pathlib import Path
 
 import pdfplumber
@@ -174,10 +174,3 @@ def crossed_cells(page, table: Table) -> list[str]:
             if text.strip():
                 found.append(text)
     return found
-
-
-def save(tables: list[Table], path: Path) -> None:
-    path.write_text(
-        "".join(json.dumps(asdict(t), ensure_ascii=False) + "\n" for t in tables),
-        encoding="utf-8",
-    )
