@@ -1,0 +1,422 @@
+"""SH 디자인 편집 공고의 표 추출과 자동 검사 (#13).
+
+1. 쪽에서 가로선과 세로선만 뽑는다. 점선은 잇고, 삽화와 로고의 짧은 선은 버린다.
+2. 표 좌우에 테두리가 없으면 양 끝 칸이 빠지므로, 가로선의 양 끝을 세로로 이어 넣는다.
+3. 맞닿은 선끼리 묶은 뒤 묶음마다 pdfplumber가 칸을 찾고, 칸의 글은 PyMuPDF의 글자 좌표로 채운다.
+   pdfplumber의 글은 `가 구원수는`처럼 띄어쓰기가 깨지는 곳이 있다.
+4. 같은 선으로 PyMuPDF도 칸을 찾게 해서 두 결과가 다른 칸을 의심 목록에 올린다.
+
+실행: uv run python notebooks/stevenkim18/sh_extract.py [공고 번호 ...]
+"""
+
+import io
+import json
+import sys
+from concurrent.futures import ProcessPoolExecutor
+from dataclasses import dataclass
+from pathlib import Path
+
+import pdfplumber
+import pymupdf
+
+ROOT = Path(__file__).resolve().parents[2]
+DOC_IDS = ["45", "01", "02", "03", "04", "05", "46", "47", "48", "49"]
+
+# 제출 양식 쪽 (PDF 기준, 1부터). 양식 뒤에 주택목록이 이어지므로 양식만 뺀다.
+FORM_PAGES = {"48": range(38, 50), "49": range(40, 52)}
+
+TOL = 4  # 같은 위치로 볼 좌표 차이 (pt)
+MIN_LINE = 8  # 표의 선으로 볼 최소 길이 (pt). 글 한 줄 높이보다 짧다.
+SAME_END = 1.5  # 가로선의 끝이 같다고 볼 차이 (pt). 안쪽 표는 3pt쯤 들어가 있다(48번 9쪽).
+PAGE_EDGE = 100  # 표가 다음 쪽으로 이어지는지 볼 쪽 위아래 범위 (pt)
+Box = tuple[float, float, float, float]
+
+
+@dataclass
+class Table:
+    page: int
+    bbox: Box
+    rows: list[list[str | None]]  # 병합된 칸은 첫 칸에만 글이 있고 나머지는 None
+    cells: list[tuple[Box, str]]  # 칸의 좌표와 글
+
+
+@dataclass
+class Issue:
+    page: int
+    kind: str  # 누락, 합쳐진 행, 밀린 경계, 잘린 단어, 도구 불일치
+    text: str
+
+
+def pdf_path(doc_id: str) -> Path:
+    for line in (ROOT / "data" / "metadata.jsonl").read_text(encoding="utf-8").splitlines():
+        meta = json.loads(line)
+        if meta["doc_id"] == doc_id:
+            return ROOT / "data" / meta["file"]
+    raise KeyError(doc_id)
+
+
+def open_upright(doc_id: str) -> tuple[pymupdf.Document, pdfplumber.PDF]:
+    """옆으로 돌아간 쪽(48·49번 주택목록)을 바로 세워 연다. 원본 파일은 바꾸지 않는다."""
+    doc = pymupdf.open(pdf_path(doc_id))
+    if not any(page.rotation for page in doc):
+        return doc, pdfplumber.open(pdf_path(doc_id))
+    for page in doc:
+        page.remove_rotation()
+    data = doc.tobytes()
+    return pymupdf.open(stream=data, filetype="pdf"), pdfplumber.open(io.BytesIO(data))
+
+
+def squash(text: str | None) -> str:
+    """비교용. 공백과 제어문자를 빼고, 도구마다 다르게 읽는 가운뎃점을 맞춘다."""
+    return "".join(c for c in text or "" if c.isprintable() and c != " ").replace("・", "·")
+
+
+def inside(x: float, y: float, box: Box) -> bool:
+    return box[0] <= x < box[2] and box[1] <= y < box[3]
+
+
+def straight_edges(page) -> tuple[list[dict], list[dict]]:
+    """표를 이루는 가로선과 세로선.
+
+    거의 같은 위치의 조각만 이어 점선을 살린 뒤, 삽화와 글자 장식의 짧은 선을 버린다.
+    곡선은 방향이 없어 pdfplumber가 오류를 내므로 뺀다.
+    """
+    edges = [e for e in page.edges if e["orientation"]]
+    merged = pdfplumber.table.merge_edges(edges, 0.1, 0.1, 3, 3)
+    horizontal = [e for e in merged if e["orientation"] == "h" and e["x1"] - e["x0"] >= MIN_LINE]
+    vertical = [e for e in merged if e["orientation"] == "v" and e["bottom"] - e["top"] >= MIN_LINE]
+    return sorted(horizontal, key=lambda e: e["top"]), vertical
+
+
+def text_lines(page) -> list[tuple[Box, list[tuple[float, float, float, str]]]]:
+    """쪽의 줄마다 좌표와 글자(가운데 x, 가운데 y, 높이, 글자)를 PDF에 적힌 순서로 모은다."""
+    out = []
+    for block in page.get_text("rawdict", flags=pymupdf.TEXTFLAGS_WORDS)["blocks"]:
+        for line in block.get("lines", []):
+            chars = [
+                ((x0 + x1) / 2, (y0 + y1) / 2, y1 - y0, c["c"])
+                for span in line["spans"]
+                for c in span["chars"]
+                for x0, y0, x1, y1 in [c["bbox"]]
+            ]
+            out.append((line["bbox"], chars))
+    return out
+
+
+def cell_text(lines, box: Box) -> str:
+    """가운데가 칸 안에 있는 글자를 단어로 묶고, 위에서 아래로, 왼쪽에서 오른쪽으로 잇는다.
+
+    표 추출 기능의 글은 InDesign 들여쓰기 문자(\\x07) 때문에 `가 구원수는`처럼 깨진다.
+    단어 단위로 나누면 좁은 표에서 옆 칸 글자가 붙어 오므로(46번 8쪽) 글자로 나눈다.
+    """
+    words = []  # (가운데 y, 높이, 시작 x, 글)
+    for (lx0, ly0, lx1, ly1), chars in lines:
+        if lx1 < box[0] or lx0 > box[2] or ly1 < box[1] or ly0 > box[3]:
+            continue
+        joined = False
+        for x, y, height, char in chars:
+            if char.isspace() or not inside(x, y, box):
+                joined = False
+            elif char.isprintable():
+                if joined:
+                    words[-1][3] += char
+                else:
+                    words.append([y, height, x, char])
+                joined = True
+    rows: list[list] = []
+    for word in sorted(words):
+        # 줄의 첫 단어와 높이가 절반 넘게 겹치면 같은 줄로 본다.
+        if rows and word[0] - rows[-1][0][0] < rows[-1][0][1] / 2:
+            rows[-1].append(word)
+        else:
+            rows.append([word])
+    return "\n".join(" ".join(w[3] for w in sorted(row, key=lambda w: w[2])) for row in rows)
+
+
+def row_bands(horizontal: list[dict]) -> list[Box]:
+    """양 끝이 같은 위아래 가로선 사이의 영역."""
+    bands = []
+    for i, upper in enumerate(horizontal):
+        for lower in horizontal[i + 1 :]:
+            if (
+                abs(lower["x0"] - upper["x0"]) < TOL
+                and abs(lower["x1"] - upper["x1"]) < TOL
+                and lower["top"] - upper["top"] > TOL
+            ):
+                bands.append((upper["x0"], upper["top"], upper["x1"], lower["top"]))
+                break
+    return bands
+
+
+def make_line(x0: float, top: float, x1: float, bottom: float) -> dict:
+    return {
+        "object_type": "line", "x0": x0, "x1": x1, "top": top, "bottom": bottom,
+        "width": x1 - x0, "height": bottom - top, "orientation": "h" if top == bottom else "v",
+    }  # fmt: skip
+
+
+def page_break_lines(horizontal: list[dict], vertical: list[dict], height: float) -> list[dict]:
+    """다음 쪽으로 이어져 위나 아래가 열린 표를 닫는 가로선을 만든다(01번 49~50쪽).
+
+    세로선의 끝에 가로선이 없으면, 그 세로선과 만나는 가장 가까운 가로선을 옮겨 온다.
+    """
+    lines = []
+    for v in vertical:
+        crossing = [h for h in horizontal if h["x1"] - h["x0"] > 100 and touches(h, v)]
+        for y in (v["top"], v["bottom"]):
+            if not crossing or PAGE_EDGE < y < height - PAGE_EDGE:
+                continue
+            near = min(crossing, key=lambda h: abs(h["top"] - y))
+            closed = [h for h in horizontal + lines if touches(h, v) and abs(h["top"] - y) < TOL]
+            # 왼쪽 칸만 닫혀 있는 표도 있어(01번 61쪽) 양쪽을 따로 본다.
+            left = near["x0"] > v["x0"] - TOL or any(h["x0"] < v["x0"] - TOL for h in closed)
+            right = near["x1"] < v["x0"] + TOL or any(h["x1"] > v["x0"] + TOL for h in closed)
+            if not (left and right):
+                lines.append(make_line(near["x0"], y, near["x1"], y))
+    return lines
+
+
+def side_borders(horizontal: list[dict], vertical: list[dict]) -> list[dict]:
+    """왼쪽 끝이 같은 위아래 가로선은 왼쪽을, 오른쪽 끝이 같으면 오른쪽을 세로로 잇는다.
+
+    같은 끝을 가진 가로선과 만나는 세로선이 위아래를 지날 때만 표의 행으로 본다. 그 세로선은
+    표 안의 작은 표 바깥에 있을 수도 있다(49번 13쪽).
+    """
+    lines = []
+    for side in ("x0", "x1"):
+        for i, upper in enumerate(horizontal):
+            top, x = upper["top"], upper[side]
+            same_end = [h for h in horizontal if abs(h[side] - x) < SAME_END]
+            inner = [
+                v
+                for v in vertical
+                if abs(v["x0"] - x) > TOL and any(touches(h, v) for h in same_end)
+            ]
+            for lower in horizontal[i + 1 :]:
+                bottom = lower["top"]
+                if bottom - top <= TOL:
+                    continue
+                if lower["x0"] < x - TOL and lower["x1"] > x + TOL:
+                    break  # 이 자리를 가로지르는 선이 있으면 표의 끝이 아니다 (05번 66쪽)
+                if abs(lower[side] - x) >= SAME_END:
+                    continue
+                if any(v["top"] < top + TOL and v["bottom"] > bottom - TOL for v in inner):
+                    lines.append(make_line(x, top, x, bottom))
+                break
+    return lines
+
+
+def line_groups(
+    horizontal: list[dict], vertical: list[dict], height: float
+) -> list[tuple[list, list]]:
+    """좌우 테두리를 더한 뒤, 맞닿은 가로선과 세로선끼리 묶는다. 묶음 하나가 표 하나다.
+
+    도구는 쪽 전체에서 x좌표가 가까운 세로선을 하나로 합친다. 한꺼번에 넘기면 쪽 아래
+    삽화의 선이 표의 세로선을 끌고 가 칸 경계가 밀린다(03번 7쪽, 05번 9쪽).
+    """
+    # 세로선과 닿지 않는 가로선은 본문 밑줄이다. 남겨 두면 표의 오른쪽 끝으로 오해한다(48번 30쪽).
+    horizontal = [h for h in horizontal if any(touches(h, v) for v in vertical)]
+    rest_h = sorted(
+        horizontal + page_break_lines(horizontal, vertical, height), key=lambda e: e["top"]
+    )
+    rest_v = vertical + side_borders(rest_h, vertical)
+    groups = []
+    while rest_h:
+        group_h, group_v, queue = [], [], [rest_h.pop()]
+        while queue:
+            line = queue.pop()
+            is_h = line["orientation"] == "h"
+            (group_h if is_h else group_v).append(line)
+            others = rest_v if is_h else rest_h
+            near = [o for o in others if (touches(line, o) if is_h else touches(o, line))]
+            for o in near:
+                others.remove(o)
+            queue += near
+        if len(group_h) >= 2 and len(group_v) >= 2:
+            groups.append((group_h, group_v))
+    return groups
+
+
+def touches(h: dict, v: dict) -> bool:
+    return h["x0"] - TOL < v["x0"] < h["x1"] + TOL and v["top"] - TOL < h["top"] < v["bottom"] + TOL
+
+
+def make_table(number: int, bbox: Box, boxes: list[list[Box | None]], lines) -> Table:
+    rows = [[cell_text(lines, box) if box else None for box in row] for row in boxes]
+    cells = [
+        (tuple(box), text)
+        for row, texts in zip(boxes, rows, strict=True)
+        for box, text in zip(row, texts, strict=True)
+        if box
+    ]
+    return Table(number, tuple(bbox), rows, cells)
+
+
+def pdfplumber_tables(page, number: int, groups, lines) -> list[Table]:
+    return [
+        make_table(number, t.bbox, [row.cells for row in t.rows], lines)
+        for horizontal, vertical in groups
+        for t in page.find_tables(
+            {
+                "vertical_strategy": "explicit",
+                "horizontal_strategy": "explicit",
+                "explicit_vertical_lines": vertical,
+                "explicit_horizontal_lines": horizontal,
+            }
+        )
+    ]
+
+
+def pymupdf_tables(page, number: int, groups, lines) -> list[Table]:
+    out = []
+    for horizontal, vertical in groups:
+        given = [((e["x0"], e["top"]), (e["x1"], e["bottom"])) for e in horizontal + vertical]
+        # paths=[]는 쪽에 그려진 선을 쓰지 않고 넘긴 선만 쓰게 한다.
+        for t in page.find_tables(paths=[], add_lines=given, use_layout=False).tables:
+            out.append(make_table(number, t.bbox, [row.cells for row in t.rows], lines))
+    return out
+
+
+def table_bands(horizontal: list[dict], vertical: list[dict]) -> list[Box]:
+    """안쪽 세로선이 높이의 절반 이상을 지나는 영역. 세로선이 없는 본문은 뺀다."""
+    return [
+        (x0, top, x1, bottom)
+        for x0, top, x1, bottom in row_bands(horizontal)
+        if any(
+            x0 + TOL < v["x0"] < x1 - TOL
+            and min(v["bottom"], bottom) - max(v["top"], top) > (bottom - top) / 2
+            for v in vertical
+        )
+    ]
+
+
+def find_missing(lines, bands: list[Box], tables: list[Table]) -> list[str]:
+    """표 영역에 있는데 어느 칸에도 들어가지 못한 글자를 줄마다 모은다.
+
+    도구가 찾은 표가 아니라 가로선으로 영역을 잡아야 통째로 빠진 양 끝 칸도 찾을 수 있다.
+    """
+    cells = [box for t in tables for box, _ in t.cells]
+    regions = bands + [t.bbox for t in tables]
+    out = []
+    for _, chars in lines:
+        lost = [
+            char
+            for x, y, _, char in chars
+            if any(inside(x, y, r) for r in regions) and not any(inside(x, y, c) for c in cells)
+        ]
+        if squash("".join(lost)):
+            out.append("".join(lost).strip())
+    return out
+
+
+def find_merged_rows(horizontal: list[dict], tables: list[Table]) -> list[str]:
+    """가로선이 칸을 끝에서 끝까지 지나는데도 나뉘지 않은 칸."""
+    return [
+        text
+        for t in tables
+        for (x0, top, x1, bottom), text in t.cells
+        if text.strip()
+        and any(
+            top + TOL < e["top"] < bottom - TOL and e["x0"] < x0 + TOL and e["x1"] > x1 - TOL
+            for e in horizontal
+        )
+    ]
+
+
+def find_shifted(groups, tables: list[Table]) -> list[str]:
+    """칸의 좌우 경계에 원본의 세로선이 없는 칸. 선이 합쳐지며 경계가 밀리면 걸린다."""
+    drawn = [v for _, vertical in groups for v in vertical]
+    return [
+        text
+        for t in tables
+        for (x0, top, x1, bottom), text in t.cells
+        if text
+        and not all(
+            any(abs(v["x0"] - x) < 1.5 and v["top"] < bottom and v["bottom"] > top for v in drawn)
+            for x in (x0, x1)
+        )
+    ]
+
+
+def find_cut_words(lines, tables: list[Table]) -> list[str]:
+    """한 단어의 글자가 같은 표의 서로 다른 칸에 들어간 경우.
+
+    원본에서 두 칸의 글이 바짝 붙어 한 단어로 읽힌 경우도 걸리므로 눈으로 확인한다.
+    """
+    out = []
+    for t in tables:
+        for (x0, y0, x1, y1), chars in lines:
+            if x1 < t.bbox[0] or x0 > t.bbox[2] or y1 < t.bbox[1] or y0 > t.bbox[3]:
+                continue
+            word, last = "", None
+            for x, y, _, char in [*chars, (0, 0, 0, " ")]:
+                if char.isspace():
+                    if "|" in word:
+                        out.append(word)
+                    word, last = "", None
+                    continue
+                cell = next((i for i, (box, _) in enumerate(t.cells) if inside(x, y, box)), None)
+                word += ("|" if word and cell != last else "") + char
+                last = cell
+    return out
+
+
+def find_disagreement(tables: list[Table], others: list[Table]) -> list[str]:
+    """PyMuPDF에는 같은 자리, 같은 글의 칸이 없는 경우."""
+    other_cells = [c for t in others for c in t.cells]
+    return [
+        text
+        for t in tables
+        if len(t.rows) > 1 and len(t.rows[0]) > 1  # 글상자는 비교하지 않는다
+        for box, text in t.cells
+        if text.strip()
+        and not any(
+            all(abs(a - b) < TOL for a, b in zip(box, other, strict=True))
+            and sorted(squash(text)) == sorted(squash(other_text))
+            for other, other_text in other_cells
+        )
+    ]
+
+
+def run(doc_id: str) -> tuple[list[Table], list[Issue]]:
+    tables, issues = [], []
+    doc, pdf = open_upright(doc_id)
+    with doc, pdf:
+        for number in range(1, len(doc) + 1):
+            if number in FORM_PAGES.get(doc_id, ()):
+                continue
+            plumber_page = pdf.pages[number - 1]
+            horizontal, vertical = straight_edges(plumber_page)
+            lines = text_lines(doc[number - 1])
+            groups = line_groups(horizontal, vertical, plumber_page.height)
+            found = pdfplumber_tables(plumber_page, number, groups, lines)
+            found = [t for t in found if any(text for _, text in t.cells)]  # 삽화의 네모
+            others = pymupdf_tables(doc[number - 1], number, groups, lines)
+            checks = {
+                "누락": find_missing(lines, table_bands(horizontal, vertical), found),
+                "합쳐진 행": find_merged_rows(horizontal, found),
+                "밀린 경계": find_shifted(groups, found),
+                "잘린 단어": find_cut_words(lines, found),
+                "도구 불일치": find_disagreement(found, others),
+            }
+            issues += [Issue(number, kind, text) for kind, v in checks.items() for text in v]
+            tables += found
+            plumber_page.close()  # 쪽마다 쌓이는 캐시를 비운다
+    return tables, issues
+
+
+def summary(doc_id: str, tables: list[Table], issues: list[Issue]) -> str:
+    pages = sorted({t.page for t in tables})
+    lines = [f"## {doc_id}번: 표 {len(tables)}개 ({len(pages)}쪽), 의심 {len(issues)}건"]
+    for page, kind in sorted({(i.page, i.kind) for i in issues}):
+        texts = [i.text for i in issues if (i.page, i.kind) == (page, kind)]
+        sample = " / ".join(" ".join(t.split())[:20] for t in texts[:4])
+        lines.append(f"  {page}쪽 {kind} {len(texts)}: {sample}")
+    return "\n".join(lines)
+
+
+if __name__ == "__main__":
+    doc_ids = sys.argv[1:] or DOC_IDS
+    with ProcessPoolExecutor(max_workers=4) as pool:
+        for doc_id, result in zip(doc_ids, pool.map(run, doc_ids), strict=True):
+            print(summary(doc_id, *result), flush=True)
