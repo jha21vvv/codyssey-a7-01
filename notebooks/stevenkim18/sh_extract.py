@@ -5,9 +5,10 @@
 3. 맞닿은 선끼리 묶은 뒤 묶음마다 pdfplumber가 칸을 찾고, 칸의 글은 PyMuPDF의 글자 좌표로 채운다.
    pdfplumber의 글은 `가 구원수는`처럼 띄어쓰기가 깨지는 곳이 있다.
 4. 표가 아닌 제목 막대와 밑줄 친 본문을 뺀다(#23). 뺀 글은 page_body.py가 본문으로 모은다.
-5. 칸 안에 다른 표가 있으면 안쪽 표의 글을 바깥 칸에서 빼고 그 자리에 `[표 2]`라고 적는다.
+5. 잘못 붙거나 떨어진 표를 고친다(#24). restructure에 경우마다 적었다.
+6. 칸 안에 다른 표가 있으면 안쪽 표의 글을 바깥 칸에서 빼고 그 자리에 `[표 2]`라고 적는다.
    번호는 쪽마다 위에서부터 1로 시작한다(Table.number).
-6. 같은 선으로 PyMuPDF도 칸을 찾게 해서 두 결과가 다른 칸을 의심 목록에 올린다.
+7. 같은 선으로 PyMuPDF도 칸을 찾게 해서 두 결과가 다른 칸을 의심 목록에 올린다.
 
 실행: uv run python notebooks/stevenkim18/sh_extract.py [공고 번호 ...]
 """
@@ -59,6 +60,7 @@ TITLE_HEIGHT = 45  # 제목 막대로 볼 최대 높이 (pt)
 TITLE_NUMBER = re.compile(r"\d{1,2}|별[표첨] ?\d{1,2}")  # 제목 막대의 번호 칸
 TITLE_TEXT = re.compile(r"\d{1,2}-\d{1,2}\. ?\S.*")  # 번호 칸이 비어 있고 제목에 번호가 있는 막대
 TIGHT = 1.2  # 행 높이가 글자 높이의 이 배수 이하면 칸이 아니라 밑줄 사이다
+HEADER_GAP = 12  # 머리글 행과 아래 표가 떨어져 있어도 한 표로 볼 최대 간격 (pt). 실제는 9pt다
 Box = tuple[float, float, float, float]
 
 
@@ -427,6 +429,119 @@ def without_tables(edges: list[dict], removed: list[Table]) -> list[dict]:
     ]
 
 
+def contains(outer: Box, box: Box) -> bool:
+    """box가 outer 안에 있는지. 선 굵기만큼(1pt)만 봐준다."""
+    return (
+        outer[0] - 1 <= box[0]
+        and outer[1] - 1 <= box[1]
+        and box[2] <= outer[2] + 1
+        and box[3] <= outer[3] + 1
+        and area(outer) > area(box) * LARGER
+    )
+
+
+def middle_inside(box: Box, outer: Box) -> bool:
+    return inside((box[0] + box[2]) / 2, (box[1] + box[3]) / 2, outer)
+
+
+def table_from(page: int, boxes: list[Box], lines) -> Table:
+    """칸의 좌표만으로 표를 다시 만든다. 왼쪽 끝이 같으면 같은 열, 위쪽 끝이 같으면 같은 행이다."""
+
+    def starts(axis: int) -> list[float]:
+        out: list[float] = []
+        for value in sorted(box[axis] for box in boxes):
+            if not out or value - out[-1] > TOL:
+                out.append(value)
+        return out
+
+    xs, ys = starts(0), starts(1)
+    grid: list[list[Box | None]] = [[None] * len(xs) for _ in ys]
+    for box in boxes:
+        row = max(i for i, y in enumerate(ys) if y <= box[1])
+        grid[row][max(i for i, x in enumerate(xs) if x <= box[0])] = box
+    x0, y0, x1, y1 = zip(*boxes, strict=True)
+    return make_table(page, (min(x0), min(y0), max(x1), max(y1)), grid, lines)
+
+
+def separate_nested(table: Table, lines) -> list[Table]:
+    """한 표의 칸 안에 같은 표의 다른 칸들이 있으면 안쪽 표로 떼어 낸다(42번 9쪽).
+
+    안쪽 칸이 하나뿐이면 테두리를 두 겹으로 그린 상자이므로 안쪽 칸만 버린다(05번 51쪽).
+    안쪽 칸에 글이 없으면 겹쳐 그린 테두리의 틈이므로 건드리지 않는다.
+    """
+    boxes = [box for box, _ in table.cells]
+    if not any(text and any(contains(o, box) for o in boxes) for box, text in table.cells):
+        return [table]
+    groups: dict[Box | None, list[Box]] = {}
+    for box in boxes:
+        around = [other for other in boxes if contains(other, box)]
+        groups.setdefault(min(around, key=area) if around else None, []).append(box)
+    return [
+        table_from(table.page, group, lines)
+        for outer, group in groups.items()
+        if outer is None or len(group) > 1
+    ]
+
+
+def split_by_outer(table: Table, tables: list[Table], lines) -> list[Table]:
+    """바깥 표의 위아래 두 칸에 걸쳐 하나로 합쳐진 안쪽 표를 칸마다 나눈다(44번 31쪽)."""
+    boxes = [box for box, _ in table.cells]
+    for outer in tables:
+        if outer is table or any(contains(box, table.bbox) for box, _ in outer.cells):
+            continue
+        parts = [[b for b in boxes if middle_inside(b, cell)] for cell, _ in outer.cells]
+        parts = [part for part in parts if part]
+        if len(parts) > 1 and sum(map(len, parts)) == len(boxes):
+            return [table_from(table.page, part, lines) for part in parts]
+    return [table]
+
+
+def split_at_heading(table: Table, lines) -> list[Table]:
+    """가운데에 `■ 입주순위` 같은 제목 행이 있으면 위아래 두 표로 나눈다(40번 2쪽)."""
+    boxes = [box for box, _ in table.cells]
+    for box, text in table.cells:
+        wide = box[2] - box[0] > (table.bbox[2] - table.bbox[0]) * 0.9
+        above = [b for b in boxes if b[3] <= box[1] + TOL]
+        below = [b for b in boxes if b[1] >= box[3] - TOL]
+        if (
+            wide
+            and text.startswith("■")
+            and "\n" not in text
+            and above
+            and below
+            and len(above) + len(below) + 1 == len(boxes)
+        ):
+            return [table_from(table.page, part, lines) for part in (above, below)]
+    return [table]
+
+
+def join_headers(tables: list[Table], lines) -> list[Table]:
+    """바로 아래에 폭이 같은 표가 있는 1행 표는 떨어진 머리글이므로 붙인다(12번 22쪽)."""
+    out = sorted(tables, key=lambda t: t.bbox[1])
+    for header in list(out):
+        if len(header.rows) > 1 or not all(text for _, text in header.cells):
+            continue
+        for body in out:
+            if (
+                0 <= body.bbox[1] - header.bbox[3] < HEADER_GAP
+                and abs(body.bbox[0] - header.bbox[0]) < TOL
+                and abs(body.bbox[2] - header.bbox[2]) < TOL
+            ):
+                boxes = [box for t in (header, body) for box, _ in t.cells]
+                out[out.index(body)] = table_from(header.page, boxes, lines)
+                out.remove(header)
+                break
+    return out
+
+
+def restructure(tables: list[Table], lines) -> list[Table]:
+    """잘못 붙거나 떨어진 표를 고친다. 해당하지 않는 표는 그대로 돌려준다."""
+    tables = [part for t in tables for part in separate_nested(t, lines)]
+    tables = [part for t in tables for part in split_by_outer(t, tables, lines)]
+    tables = [part for t in tables for part in split_at_heading(t, lines)]
+    return join_headers(tables, lines)
+
+
 def area(box: Box) -> float:
     return (box[2] - box[0]) * (box[3] - box[1])
 
@@ -573,6 +688,7 @@ def run(doc_id: str) -> tuple[list[Table], list[Issue]]:
                 horizontal = without_tables(horizontal, removed)
                 vertical = without_tables(vertical, removed)
                 bands = table_bands(horizontal, vertical)
+            found = restructure(found, lines)
             others = pymupdf_tables(doc[number - 1], number, groups, lines)
             checks = {
                 "누락": find_missing(lines, bands, found),
