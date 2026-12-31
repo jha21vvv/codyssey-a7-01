@@ -4,7 +4,9 @@
 2. 표 좌우에 테두리가 없으면 양 끝 칸이 빠지므로, 가로선의 양 끝을 세로로 이어 넣는다.
 3. 맞닿은 선끼리 묶은 뒤 묶음마다 pdfplumber가 칸을 찾고, 칸의 글은 PyMuPDF의 글자 좌표로 채운다.
    pdfplumber의 글은 `가 구원수는`처럼 띄어쓰기가 깨지는 곳이 있다.
-4. 같은 선으로 PyMuPDF도 칸을 찾게 해서 두 결과가 다른 칸을 의심 목록에 올린다.
+4. 칸 안에 다른 표가 있으면 안쪽 표의 글을 바깥 칸에서 빼고 그 자리에 `[표 2]`라고 적는다.
+   번호는 쪽마다 위에서부터 1로 시작한다(Table.number).
+5. 같은 선으로 PyMuPDF도 칸을 찾게 해서 두 결과가 다른 칸을 의심 목록에 올린다.
 
 실행: uv run python notebooks/stevenkim18/sh_extract.py [공고 번호 ...]
 """
@@ -13,7 +15,7 @@ import io
 import json
 import sys
 from concurrent.futures import ProcessPoolExecutor
-from dataclasses import dataclass
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 import pdfplumber
@@ -37,6 +39,7 @@ FORM_PAGES = {
 TOL = 4  # 같은 위치로 볼 좌표 차이 (pt)
 MIN_LINE = 8  # 표의 선으로 볼 최소 길이 (pt). 글 한 줄 높이보다 짧다.
 SAME_END = 1.5  # 가로선의 끝이 같다고 볼 차이 (pt). 안쪽 표는 3pt쯤 들어가 있다(48번 9쪽).
+LARGER = 1.02  # 바깥 칸은 안쪽 표보다 이만큼 넓어야 한다. 겹쳐 그린 같은 네모를 뺀다.
 PAGE_EDGE = 100  # 표가 다음 쪽으로 이어지는지 볼 쪽 위아래 범위 (pt)
 # 일부 한글 문서는 띄어쓰기를 \x01로, 줄표를 화면에 안 나오는 문자(\xad)로 저장한다.
 # 버리면 단어가 붙고(25번 3쪽) 빼기 기호가 사라진다(50번 12쪽).
@@ -59,6 +62,8 @@ class Table:
     bbox: Box
     rows: list[list[str | None]]  # 병합된 칸은 첫 칸에만 글이 있고 나머지는 None
     cells: list[tuple[Box, str]]  # 칸의 좌표와 글
+    number: int = 0  # 쪽 안에서의 표 번호. 위에서부터 1, 2, 3
+    inner: dict[Box, list["Table"]] = field(default_factory=dict)  # 칸의 좌표와 그 안의 표
 
 
 @dataclass
@@ -130,19 +135,26 @@ def text_lines(page) -> list[tuple[Box, list[tuple[float, float, float, str]]]]:
     return out
 
 
-def cell_text(lines, box: Box) -> str:
+def in_inner(x: float, y: float, inner: list[Table]) -> bool:
+    """안쪽 표의 칸에 들어간 글자인지. 안쪽 표에도 없는 글자는 바깥 칸에 남겨 잃어버리지 않는다."""
+    return any(inside(x, y, box) for table in inner for box, _ in table.cells)
+
+
+def cell_text(lines, box: Box, inner: list[Table] = ()) -> str:
     """가운데가 칸 안에 있는 글자를 단어로 묶고, 위에서 아래로, 왼쪽에서 오른쪽으로 잇는다.
 
     표 추출 기능의 글은 InDesign 들여쓰기 문자(\\x07) 때문에 `가 구원수는`처럼 깨진다.
     단어 단위로 나누면 좁은 표에서 옆 칸 글자가 붙어 오므로(46번 8쪽) 글자로 나눈다.
+    안쪽 표(inner)의 글은 빼고, 표가 시작하는 높이에 번호를 넣는다.
     """
-    words = []  # (가운데 y, 높이, 시작 x, 글)
+    # (가운데 y, 높이, 시작 x, 글). 번호는 높이를 0으로 두어 옆의 글과 같은 줄로 묶이지 않게 한다.
+    words = [[t.bbox[1], 0, t.bbox[0], f"[표 {t.number}]"] for t in inner]
     for (lx0, ly0, lx1, ly1), chars in lines:
         if lx1 < box[0] or lx0 > box[2] or ly1 < box[1] or ly0 > box[3]:
             continue
         joined = False
         for x, y, height, char in chars:
-            if char.isspace() or not inside(x, y, box):
+            if char.isspace() or not inside(x, y, box) or in_inner(x, y, inner):
                 joined = False
             elif char.isprintable():
                 if joined:
@@ -366,6 +378,46 @@ def find_tables(
     return found
 
 
+def area(box: Box) -> float:
+    return (box[2] - box[0]) * (box[3] - box[1])
+
+
+def link_inner_tables(tables: list[Table], lines) -> list[Table]:
+    """한 쪽의 표에 번호를 매기고, 다른 표의 칸 안에 있는 표를 그 칸과 잇는다.
+
+    그대로 두면 바깥 칸에 안쪽 표의 글이 줄 순서로 뒤섞여 들어간다(45번 18쪽).
+    여러 겹이면 가장 작은 칸, 곧 바로 바깥 칸에만 잇는다.
+    """
+    ordered = sorted(tables, key=lambda t: (round(t.bbox[1]), t.bbox[0], -area(t.bbox)))
+    linked = [replace(t, number=i, inner={}) for i, t in enumerate(ordered, 1)]
+    for table in linked:
+        x0, top, x1, bottom = table.bbox
+        around = [
+            (area(box), outer.number, box)
+            for outer in linked
+            if outer is not table
+            for box, _ in outer.cells
+            if box[0] - TOL <= x0
+            and box[1] - TOL <= top
+            and x1 <= box[2] + TOL
+            and bottom <= box[3] + TOL
+            and area(box) > area(table.bbox) * LARGER
+        ]
+        if around:
+            _, number, box = min(around)
+            linked[number - 1].inner.setdefault(box, []).append(table)
+    for table in linked:
+        if table.inner:
+            texts = [
+                cell_text(lines, box, table.inner[box]) if box in table.inner else text
+                for box, text in table.cells
+            ]
+            table.cells = [(box, new) for (box, _), new in zip(table.cells, texts, strict=True)]
+            rest = iter(texts)
+            table.rows = [[None if c is None else next(rest) for c in row] for row in table.rows]
+    return linked
+
+
 def find_merged_rows(horizontal: list[dict], tables: list[Table]) -> list[str]:
     """가로선이 칸을 끝에서 끝까지 지나는데도 나뉘지 않은 칸."""
     return [
@@ -475,8 +527,16 @@ def run(doc_id: str) -> tuple[list[Table], list[Issue]]:
                 "잘린 단어": find_cut_words(lines, found),
                 "도구 불일치": find_disagreement(found, others),
             }
-            issues += [Issue(number, kind, text) for kind, v in checks.items() for text in v]
-            tables += found
+            linked = link_inner_tables(found, lines)
+            # 검사는 잇기 전의 글로 하고(두 도구를 같은 조건으로 비교), 걸린 글은 바뀐 글로 적는다.
+            after = {box: text for t in linked for box, text in t.cells}
+            renamed = {text: after[box] for t in found for box, text in t.cells}
+            issues += [
+                Issue(number, kind, renamed.get(text, text))
+                for kind, v in checks.items()
+                for text in v
+            ]
+            tables += linked
             plumber_page.close()  # 쪽마다 쌓이는 캐시를 비운다
     return tables, issues
 

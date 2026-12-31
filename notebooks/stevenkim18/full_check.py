@@ -23,6 +23,7 @@ from sh_extract import (
     Issue,
     Table,
     cell_text,
+    in_inner,
     inside,
     open_upright,
     run,
@@ -86,7 +87,13 @@ def side_by_side(page_words, tables: list[Table]) -> list[str]:
     out = []
     for t in tables:
         for box, text in t.cells:
-            own = sorted(w for w in numbers if inside((w[0] + w[1]) / 2, w[2], box))
+            inner = t.inner.get(box, [])  # 안쪽 표의 숫자는 안쪽 표에서 따로 검사한다
+            own = sorted(
+                w
+                for w in numbers
+                for x in [(w[0] + w[1]) / 2]
+                if inside(x, w[2], box) and not in_inner(x, w[2], inner)
+            )
             if any(
                 abs(a[2] - b[2]) < a[3] / 2 and b[0] - a[1] > 2.5 * a[3]
                 for a, b in zip(own, own[1:], strict=False)
@@ -128,13 +135,19 @@ def differently_read(plumber_page, tables: list[Table]) -> list[str]:
         ((c["x0"] + c["x1"]) / 2, (c["top"] + c["bottom"]) / 2, REPLACE.get(c["text"], c["text"]))
         for c in plumber_page.dedupe_chars().chars
     ]
-    return [
-        text
-        for t in tables
-        for box, text in t.cells
-        if Counter(squash("".join(c for x, y, c in chars if inside(x, y, box))))
-        != Counter(squash(text))
-    ]
+    out = []
+    for t in tables:
+        for box, text in t.cells:
+            inner = t.inner.get(box, [])
+            again = "".join(
+                c for x, y, c in chars if inside(x, y, box) and not in_inner(x, y, inner)
+            )
+            # 안쪽 표의 번호는 원본에 없는 글이라 넣은 개수만큼 빼고 비교한다.
+            for table in inner:
+                text = text.replace(f"[표 {table.number}]", "", 1)
+            if Counter(squash(again)) != Counter(squash(text)):
+                out.append(dict(t.cells)[box])
+    return out
 
 
 def rows_without_sides(horizontal, vertical, lines, tables: list[Table]) -> list[str]:
