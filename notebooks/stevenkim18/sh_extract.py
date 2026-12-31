@@ -1,4 +1,4 @@
-"""표 추출과 자동 검사. SH 공고(#13~#15)와 LH 행복주택 공고(#16)에 쓴다.
+"""표 추출과 자동 검사. SH 공고(#13~#15, #17)와 LH 행복주택 공고(#16)에 쓴다.
 
 1. 쪽에서 가로선과 세로선만 뽑는다. 점선은 잇고, 삽화와 로고의 짧은 선은 버린다.
 2. 표 좌우에 테두리가 없으면 양 끝 칸이 빠지므로, 가로선의 양 끝을 세로로 이어 넣는다.
@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DOC_IDS = ["45", "01", "02", "03", "04", "05", "46", "47", "48", "49"]
 HWP_DOC_IDS = ["41", "31", "33", "40"]
 HWP_CONTROL_DOC_IDS = ["25", "23", "24", "50"]
+INDESIGN_DOC_IDS = ["08", "06", "07", "42", "43", "44"]
 
 # 제출 양식 쪽 (PDF 기준, 1부터). 양식 뒤에 주택목록이 이어지므로 양식만 뺀다.
 FORM_PAGES = {"48": range(38, 50), "49": range(40, 52), "33": range(30, 42)}
@@ -39,6 +40,9 @@ REPLACE = {"\x01": " ", "\xad": "-"}
 # 표가 달라진다.
 NARROW = {"snap_tolerance": 1, "intersection_tolerance": 1.5}
 MANY_MISSING = 100  # 다시 찾을 만큼 많이 빠졌다고 볼 글자 수
+# 안쪽 표의 마지막 행과 바깥 테두리가 3pt 간격이면, 도구가 합친 가로선이 세로선 끝에서 3.1pt
+# 떨어져 그 행의 열이 모두 한 칸이 된다(42번 25쪽). 그런 쪽만 만나는 범위를 넓혀 다시 찾는다.
+WIDE = {"intersection_tolerance": 4}
 MAX_COLUMNS = 40  # 칸이 이보다 많은 행은 가는 네모로 그린 제목 배경이다(50번 4쪽).
 Box = tuple[float, float, float, float]
 
@@ -54,7 +58,7 @@ class Table:
 @dataclass
 class Issue:
     page: int
-    kind: str  # 누락, 합쳐진 행, 밀린 경계, 잘린 단어, 도구 불일치
+    kind: str  # 누락, 합쳐진 행, 합쳐진 열, 밀린 경계, 잘린 단어, 도구 불일치
     text: str
 
 
@@ -329,8 +333,10 @@ def find_missing(lines, bands: list[Box], tables: list[Table]) -> list[str]:
     return out
 
 
-def find_tables(page, number: int, groups, lines, bands: list[Box]) -> list[Table]:
-    """표를 찾고, 글이 많이 빠졌으면 선을 좁게 합쳐 다시 찾는다. 절반 이하로 줄 때만 바꾼다."""
+def find_tables(
+    page, number: int, groups, lines, bands: list[Box], horizontal: list[dict], vertical: list[dict]
+) -> list[Table]:
+    """표를 찾고, 글이 많이 빠졌거나 열이 합쳐졌으면 설정을 바꿔 다시 찾는다. 나아질 때만 바꾼다."""
 
     def count_missing(tables: list[Table]) -> int:
         return sum(len(squash(text)) for text in find_missing(lines, bands, tables))
@@ -340,6 +346,16 @@ def find_tables(page, number: int, groups, lines, bands: list[Box]) -> list[Tabl
     if missing >= MANY_MISSING:
         retried = pdfplumber_tables(page, number, groups, lines, NARROW)
         if count_missing(retried) <= missing / 2:
+            return retried
+    merged = len(find_merged_columns(vertical, found))
+    if merged:
+        retried = pdfplumber_tables(page, number, groups, lines, WIDE)
+        if (
+            len(find_merged_columns(vertical, retried)) < merged
+            and count_missing(retried) <= missing
+            and len(find_merged_rows(horizontal, retried))
+            <= len(find_merged_rows(horizontal, found))
+        ):
             return retried
     return found
 
@@ -354,6 +370,24 @@ def find_merged_rows(horizontal: list[dict], tables: list[Table]) -> list[str]:
         and any(
             top + TOL < e["top"] < bottom - TOL and e["x0"] < x0 + TOL and e["x1"] > x1 - TOL
             for e in horizontal
+        )
+    ]
+
+
+def find_merged_columns(vertical: list[dict], tables: list[Table]) -> list[str]:
+    """세로선이 칸을 위에서 아래까지 지나는데도 나뉘지 않은 칸.
+
+    글은 칸 안에 있어 누락으로 잡히지 않는다. 열이 하나인 표는 밑줄 친 본문이라 뺀다(40번 23쪽).
+    """
+    return [
+        text
+        for t in tables
+        if len(t.rows[0]) > 1
+        for (x0, top, x1, bottom), text in t.cells
+        if text.strip()
+        and any(
+            x0 + TOL < e["x0"] < x1 - TOL and e["top"] < top + TOL and e["bottom"] > bottom - TOL
+            for e in vertical
         )
     ]
 
@@ -425,11 +459,12 @@ def run(doc_id: str) -> tuple[list[Table], list[Issue]]:
             lines = text_lines(doc[number - 1])
             groups = line_groups(horizontal, vertical, plumber_page.height)
             bands = table_bands(horizontal, vertical)
-            found = find_tables(plumber_page, number, groups, lines, bands)
+            found = find_tables(plumber_page, number, groups, lines, bands, horizontal, vertical)
             others = pymupdf_tables(doc[number - 1], number, groups, lines)
             checks = {
                 "누락": find_missing(lines, bands, found),
                 "합쳐진 행": find_merged_rows(horizontal, found),
+                "합쳐진 열": find_merged_columns(vertical, found),
                 "밀린 경계": find_shifted(groups, found),
                 "잘린 단어": find_cut_words(lines, found),
                 "도구 불일치": find_disagreement(found, others),
