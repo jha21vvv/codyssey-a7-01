@@ -4,15 +4,17 @@
 2. 표 좌우에 테두리가 없으면 양 끝 칸이 빠지므로, 가로선의 양 끝을 세로로 이어 넣는다.
 3. 맞닿은 선끼리 묶은 뒤 묶음마다 pdfplumber가 칸을 찾고, 칸의 글은 PyMuPDF의 글자 좌표로 채운다.
    pdfplumber의 글은 `가 구원수는`처럼 띄어쓰기가 깨지는 곳이 있다.
-4. 칸 안에 다른 표가 있으면 안쪽 표의 글을 바깥 칸에서 빼고 그 자리에 `[표 2]`라고 적는다.
+4. 표가 아닌 제목 막대와 밑줄 친 본문을 뺀다(#23). 뺀 글은 page_body.py가 본문으로 모은다.
+5. 칸 안에 다른 표가 있으면 안쪽 표의 글을 바깥 칸에서 빼고 그 자리에 `[표 2]`라고 적는다.
    번호는 쪽마다 위에서부터 1로 시작한다(Table.number).
-5. 같은 선으로 PyMuPDF도 칸을 찾게 해서 두 결과가 다른 칸을 의심 목록에 올린다.
+6. 같은 선으로 PyMuPDF도 칸을 찾게 해서 두 결과가 다른 칸을 의심 목록에 올린다.
 
 실행: uv run python notebooks/stevenkim18/sh_extract.py [공고 번호 ...]
 """
 
 import io
 import json
+import re
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from dataclasses import dataclass, field, replace
@@ -53,6 +55,10 @@ MANY_MISSING = 100  # 다시 찾을 만큼 많이 빠졌다고 볼 글자 수
 # 떨어져 그 행의 열이 모두 한 칸이 된다(42번 25쪽). 그런 쪽만 만나는 범위를 넓혀 다시 찾는다.
 WIDE = {"intersection_tolerance": 4}
 MAX_COLUMNS = 40  # 칸이 이보다 많은 행은 가는 네모로 그린 제목 배경이다(50번 4쪽).
+TITLE_HEIGHT = 45  # 제목 막대로 볼 최대 높이 (pt)
+TITLE_NUMBER = re.compile(r"\d{1,2}|별[표첨] ?\d{1,2}")  # 제목 막대의 번호 칸
+TITLE_TEXT = re.compile(r"\d{1,2}-\d{1,2}\. ?\S.*")  # 번호 칸이 비어 있고 제목에 번호가 있는 막대
+TIGHT = 1.2  # 행 높이가 글자 높이의 이 배수 이하면 칸이 아니라 밑줄 사이다
 Box = tuple[float, float, float, float]
 
 
@@ -378,6 +384,49 @@ def find_tables(
     return found
 
 
+def is_title_bar(table: Table) -> bool:
+    """`2 | 입주자 선정기준`처럼 번호와 한 줄짜리 제목만 있는 막대인지."""
+    if table.bbox[3] - table.bbox[1] > TITLE_HEIGHT:
+        return False
+    texts = [text for _, text in table.cells if text]
+    if len(texts) == 1:
+        return bool(TITLE_TEXT.fullmatch(texts[0]))
+    return len(texts) == 2 and bool(TITLE_NUMBER.fullmatch(texts[0])) and "\n" not in texts[1]
+
+
+def is_underline(table: Table, lines) -> bool:
+    """밑줄을 가로선으로 잘못 본 표인지. 진짜 표는 글이 좌우 경계를 넘지 않고 행에 여백이 있다."""
+    heights = []
+    for _, chars in lines:
+        shown = [c for c in chars if not c[3].isspace() and c[3].isprintable()]
+        within = [inside(x, y, table.bbox) for x, y, _, _ in shown]
+        heights += [c[2] for c, is_in in zip(shown, within, strict=True) if is_in]
+        for i in range(1, len(shown)):
+            (x0, y0, height, _), (x1, y1, _, _) = shown[i - 1], shown[i]
+            # 띄어쓰기 하나를 사이에 둔 이웃 글자가 경계의 안과 밖에 나뉘어 있다.
+            if within[i - 1] != within[i] and abs(y1 - y0) < 2 and abs(x1 - x0) < 1.6 * height:
+                return True
+    if not heights or (len(table.rows) > 1 and len(table.rows[0]) > 1):
+        return False
+    limit = TIGHT * sorted(heights)[len(heights) // 2]
+    return any(text and box[3] - box[1] <= limit for box, text in table.cells)
+
+
+def without_tables(edges: list[dict], removed: list[Table]) -> list[dict]:
+    """표에서 뺀 것의 선을 지운다. 남기면 아래 표와의 사이를 표 영역으로 본다(40번 21쪽)."""
+    return [
+        e
+        for e in edges
+        if not any(
+            t.bbox[0] - TOL < e["x0"]
+            and e["x1"] < t.bbox[2] + TOL
+            and t.bbox[1] - TOL < e["top"]
+            and e["bottom"] < t.bbox[3] + TOL
+            for t in removed
+        )
+    ]
+
+
 def area(box: Box) -> float:
     return (box[2] - box[0]) * (box[3] - box[1])
 
@@ -518,6 +567,12 @@ def run(doc_id: str) -> tuple[list[Table], list[Issue]]:
             groups = line_groups(horizontal, vertical, plumber_page.height)
             bands = table_bands(horizontal, vertical)
             found = find_tables(plumber_page, number, groups, lines, bands, horizontal, vertical)
+            removed = [t for t in found if is_title_bar(t) or is_underline(t, lines)]
+            if removed:
+                found = [t for t in found if t not in removed]
+                horizontal = without_tables(horizontal, removed)
+                vertical = without_tables(vertical, removed)
+                bands = table_bands(horizontal, vertical)
             others = pymupdf_tables(doc[number - 1], number, groups, lines)
             checks = {
                 "누락": find_missing(lines, bands, found),

@@ -26,10 +26,11 @@ RED, ORANGE, BLUE = (1, 0, 0), (1, 0.55, 0), (0.1, 0.4, 0.9)
 
 # 두 칸의 글이 바짝 붙어 있거나 본문에 금액이 있으면 걸려서 대부분 정상이다. 이것만 걸린 쪽은
 # `참고`로 나눈다. 드물게 진짜 오류도 있어 버리지는 않는다.
-MOSTLY_FINE = {"잘린 단어", "표 밖 금액"}
+MOSTLY_FINE = {"잘린 단어", "표 밖 금액", "표 위아래 글"}
 
 MEANING = {
     "누락": "표 영역에 있는데 어느 칸에도 들어가지 못한 글. 본문에는 있음",
+    "표 위아래 글": "표의 위나 아래에 있어 본문으로 넣은 글. 드물게 표에서 빠진 행일 수 있음",
     "합쳐진 행": "원본에 가로선이 있는데 나뉘지 않은 칸",
     "합쳐진 열": "원본에 세로선이 있는데 나뉘지 않은 칸",
     "밀린 경계": "칸의 좌우 경계가 원본의 선과 다름",
@@ -161,6 +162,20 @@ def locate(issue: Issue, tables: list[Table], lines) -> Found:
     return out
 
 
+def soften(found: Found) -> Found:
+    """표의 위나 아래에만 있는 `누락`은 이름을 바꾼다. 폭이 같은 두 표 사이의 본문이 대부분이다.
+
+    표의 옆이나 안쪽에 있으면 열이 빠진 것일 수 있어 `누락`으로 남긴다.
+    """
+    if (
+        found.issue.kind == "누락"
+        and found.places
+        and all(p.endswith((" 위", " 아래")) for p in found.places)
+    ):
+        found.issue = Issue(found.issue.page, "표 위아래 글", found.issue.text)
+    return found
+
+
 def draw(page: pymupdf.Page, content: list, tables: list[Table], found: list[Found]) -> bytes:
     """본문은 파란 네모, 칸은 빨간 네모, 걸린 곳은 주황색으로 칠한다. 원본 파일은 바꾸지 않는다."""
     for block in content:
@@ -196,15 +211,14 @@ def page_reports(result: Result) -> list[PageReport]:
             issues = [i for i in result.issues + result.extra if i.page == number]
             lines = text_lines(doc[number - 1])
             content = page_content(lines, tables)
-            found = [locate(issue, tables, lines) for issue in issues]
+            found = [soften(locate(issue, tables, lines)) for issue in issues]
             for kind, text in zip(
                 ("본문 누락", "글자 중복"), compare_text(lines, tables, content), strict=True
             ):
                 if text:
-                    issues.append(Issue(number, kind, text))
-                    found.append(Found(issues[-1], places=["쪽 전체"]))
+                    found.append(Found(Issue(number, kind, text), places=["쪽 전체"]))
             image = draw(doc[number - 1], content, tables, found)
-            group = group_of(tables, issues)
+            group = group_of(tables, [f.issue for f in found])
             reports.append(PageReport(number, group, tables, found, image, content))
     return reports
 
