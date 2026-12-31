@@ -50,7 +50,7 @@ docs/              확정된 내용
 |---|---|---|
 | 언어, 패키지 관리 | Python 3.12, uv | 확정 |
 | 코드 검사, 포맷 | Ruff | 확정 |
-| PDF 추출 | PyMuPDF, pdfplumber, Docling | [#7](https://github.com/jha21vvv/codyssey-a7-01/issues/7)에서 비교 중 |
+| PDF 추출 | pdfplumber(표), PyMuPDF(글) | 제안, 팀 합의 필요 ([002](docs/decisions/002-extraction-method.md)) |
 | 임베딩, 검색, LLM, 화면 | - | 미정 |
 
 ## 팀원과 역할
