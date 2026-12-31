@@ -7,8 +7,9 @@
 | 파일 | 내용 |
 |---|---|
 | `sh_extract.py` | 50개 공고의 표를 추출하고 자동으로 검사 |
+| `page_body.py` | 표에 들어가지 않은 글을 본문으로 모으고 표와 함께 읽는 순서로 놓음 (#22) |
 | `full_check.py` | 합계 계산 등 다른 방법으로 한 번 더 검사 |
-| `page_check.py` | 공고 하나를 쪽마다 검사하고 원본과 나란히 보는 HTML을 만듦 (#21). `uv run python notebooks/stevenkim18/page_check.py 38` |
+| `page_check.py` | 공고 하나를 쪽마다 검사하고 본문과 표를 원본과 나란히 보는 HTML을 만듦 (#21, #22). `uv run python notebooks/stevenkim18/page_check.py 38` |
 | `stevenkim18_01-50_full-check.ipynb` | 50개 전체 점검 결과. **이 노트북부터 보세요** |
 
 ## 확인 기록

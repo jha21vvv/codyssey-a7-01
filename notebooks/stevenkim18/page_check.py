@@ -1,4 +1,4 @@
-"""공고 하나의 표 추출 결과를 쪽마다 검사하고, 원본과 나란히 보는 HTML을 만든다 (#21).
+"""공고 하나의 표와 본문 추출 결과를 쪽마다 검사하고, 원본과 나란히 보는 HTML을 만든다 (#21, #22).
 
 검사는 full_check.py의 것을 그대로 쓴다. 이 파일은 걸린 글이 원본의 어디에 있는지 찾아 보여 준다.
 "정상"은 자동 검사에 걸린 것이 없다는 뜻이며, 원본과 같다고 보장하지는 않는다.
@@ -15,20 +15,21 @@ from pathlib import Path
 
 import pymupdf
 from full_check import Result, check_sums, doc_ids, full_check
+from page_body import Body, compare_text, page_content
 from sh_extract import FORM_PAGES, Box, Issue, Table, inside, open_upright, squash, text_lines
 
 OUTPUT = Path(__file__).resolve().parent / "check_output"
 GROUPS = ("확인 필요", "참고", "정상", "표 없음")
 OUTSIDE = {"누락", "표 밖 금액", "세로선 없는 행"}  # 칸 밖에 있는 글을 찾는 검사
 MIN_LOOSE = 10  # 글자가 빠진 글로 찾을 최소 길이. 짧으면 엉뚱한 줄과 맞는다
-RED, ORANGE = (1, 0, 0), (1, 0.55, 0)
+RED, ORANGE, BLUE = (1, 0, 0), (1, 0.55, 0), (0.1, 0.4, 0.9)
 
 # 두 칸의 글이 바짝 붙어 있거나 본문에 금액이 있으면 걸려서 대부분 정상이다. 이것만 걸린 쪽은
 # `참고`로 나눈다. 드물게 진짜 오류도 있어 버리지는 않는다.
 MOSTLY_FINE = {"잘린 단어", "표 밖 금액"}
 
 MEANING = {
-    "누락": "표 영역에 있는데 어느 칸에도 들어가지 못한 글",
+    "누락": "표 영역에 있는데 어느 칸에도 들어가지 못한 글. 본문에는 있음",
     "합쳐진 행": "원본에 가로선이 있는데 나뉘지 않은 칸",
     "합쳐진 열": "원본에 세로선이 있는데 나뉘지 않은 칸",
     "밀린 경계": "칸의 좌우 경계가 원본의 선과 다름",
@@ -38,6 +39,8 @@ MEANING = {
     "나란한 숫자": "한 칸에 숫자가 떨어져 있음. 열이 합쳐졌을 수 있음",
     "합계 어긋남": "행의 합계가 맞지 않음. 원본의 오타일 수도 있음",
     "글 불일치": "두 도구가 읽은 글자가 다름",
+    "본문 누락": "PDF에는 있는데 본문과 표 어디에도 없는 글자",
+    "글자 중복": "본문과 표에 두 번 이상 들어간 글자. 겹쳐 잡힌 표가 있으면 생김",
     "세로선 없는 행": "표 바로 아래에 있지만 표에 없는 글. 주석이면 정상",
 }
 
@@ -68,6 +71,7 @@ class PageReport:
     tables: list[Table]  # 번호 순서
     found: list[Found]
     image: bytes
+    content: list[Body | Table]  # 본문과 표를 읽는 순서로. 표 안의 표는 뺀다
 
 
 def positions(table: Table) -> list[tuple[int, int, Box, str]]:
@@ -157,8 +161,11 @@ def locate(issue: Issue, tables: list[Table], lines) -> Found:
     return out
 
 
-def draw(page: pymupdf.Page, tables: list[Table], found: list[Found]) -> bytes:
-    """칸은 빨간 네모로, 걸린 곳은 주황색으로 칠한다. 원본 파일은 바꾸지 않는다."""
+def draw(page: pymupdf.Page, content: list, tables: list[Table], found: list[Found]) -> bytes:
+    """본문은 파란 네모, 칸은 빨간 네모, 걸린 곳은 주황색으로 칠한다. 원본 파일은 바꾸지 않는다."""
+    for block in content:
+        if isinstance(block, Body):
+            page.draw_rect(pymupdf.Rect(block.bbox) + (-2, -3, 2, 3), color=BLUE, width=0.6)
     for item in found:
         for box in item.boxes:
             page.draw_rect(pymupdf.Rect(box), color=ORANGE, fill=ORANGE, fill_opacity=0.3)
@@ -188,9 +195,17 @@ def page_reports(result: Result) -> list[PageReport]:
             tables = [t for t in result.tables if t.page == number]
             issues = [i for i in result.issues + result.extra if i.page == number]
             lines = text_lines(doc[number - 1])
+            content = page_content(lines, tables)
             found = [locate(issue, tables, lines) for issue in issues]
-            image = draw(doc[number - 1], tables, found)
-            reports.append(PageReport(number, group_of(tables, issues), tables, found, image))
+            for kind, text in zip(
+                ("본문 누락", "글자 중복"), compare_text(lines, tables, content), strict=True
+            ):
+                if text:
+                    issues.append(Issue(number, kind, text))
+                    found.append(Found(issues[-1], places=["쪽 전체"]))
+            image = draw(doc[number - 1], content, tables, found)
+            group = group_of(tables, issues)
+            reports.append(PageReport(number, group, tables, found, image, content))
     return reports
 
 
@@ -213,6 +228,8 @@ td, th { border: 1px solid var(--line); padding: 3px 7px; vertical-align: top; t
   white-space: pre-wrap; }
 th { background: var(--soft); font-weight: normal; }
 .merged { background: var(--soft); } .hit { background: var(--mark); }
+.body { white-space: pre-wrap; margin: 10px 0;
+  padding-left: 10px; border-left: 3px solid #1a66e688; }
 .muted { opacity: .7; } li { margin-bottom: 6px; } ul { padding-left: 20px; }
 @media (max-width: 900px) { .pair { grid-template-columns: 1fr; } .pair img { position: static; } }
 """
@@ -275,7 +292,12 @@ def counts(report: PageReport) -> str:
 def page_html(report: PageReport) -> str:
     marked = {box for f in report.found for box in f.boxes}
     inner = [x.number for t in report.tables for found in t.inner.values() for x in found]
-    tables = "".join(table_html(t, marked) for t in report.tables if t.number not in inner)
+    content = "".join(
+        f"<div class=body>{escape(block.text)}</div>"
+        if isinstance(block, Body)
+        else table_html(block, marked)
+        for block in report.content
+    )
     image = base64.b64encode(report.image).decode("ascii")
     title = f"<b>{report.number}쪽</b> 표 {len(report.tables)}개"
     if inner:
@@ -286,7 +308,7 @@ def page_html(report: PageReport) -> str:
         f'<details id="p{report.number}"{" open" if report.group == GROUPS[0] else ""}>'
         f"<summary>{title}</summary><div class=pair>"
         f'<img alt="{report.number}쪽 원본" src="data:image/jpeg;base64,{image}">'
-        f"<div>{issues_html(report.found)}{tables or '<p>추출한 표가 없습니다.</p>'}</div>"
+        f"<div>{issues_html(report.found)}{content or '<p>추출한 글과 표가 없습니다.</p>'}</div>"
         "</div></details>"
     )
 
@@ -299,14 +321,15 @@ def build_html(result: Result, reports: list[PageReport]) -> str:
         nav += f"<p><b>{group}</b> {len(pages)}쪽<br>{links}</p>"
         if pages:
             body += f"<h2>{group}</h2>{''.join(map(page_html, pages))}"
-    title = f"{result.doc_id}번 표 추출 확인"
+    title = f"{result.doc_id}번 본문과 표 추출 확인"
     return (
         f'<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><title>{title}</title>'
         f"<style>{STYLE}</style><h1>{title}</h1>"
         f"<p>{result.pages}쪽 검사, 표 {len(result.tables)}개 (제출 양식 제외)</p>"
-        "<p>그림의 <b>빨간 네모</b>는 추출한 칸, <b>주황색</b>은 검사에 걸린 곳, "
-        "빨간 숫자는 표 번호입니다. 표의 회색 칸은 병합되어 비어 있는 자리입니다. "
+        "<p>그림의 <b>파란 네모</b>는 본문, <b>빨간 네모</b>는 표의 칸, <b>주황색</b>은 "
+        "검사에 걸린 곳, 빨간 숫자는 표 번호입니다. 표의 회색 칸은 병합되어 비어 있는 자리입니다. "
         "표 안의 표는 바깥 칸 안에 그대로 보여 줍니다. "
+        "오른쪽은 본문(파란 줄)과 표를 읽는 순서로 놓은 것입니다. "
         "'정상'은 자동 검사에 걸린 것이 없다는 뜻입니다.</p>"
         f"<nav>{nav}</nav>{body}<script>{SCRIPT}</script></html>"
     )
