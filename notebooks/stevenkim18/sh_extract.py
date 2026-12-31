@@ -1,4 +1,4 @@
-"""SH 공고의 표 추출과 자동 검사. 디자인 편집 공고(#13)와 한글 문서(#14, #15)에 쓴다.
+"""표 추출과 자동 검사. SH 공고(#13~#15)와 LH 행복주택 공고(#16)에 쓴다.
 
 1. 쪽에서 가로선과 세로선만 뽑는다. 점선은 잇고, 삽화와 로고의 짧은 선은 버린다.
 2. 표 좌우에 테두리가 없으면 양 끝 칸이 빠지므로, 가로선의 양 끝을 세로로 이어 넣는다.
@@ -34,6 +34,11 @@ PAGE_EDGE = 100  # 표가 다음 쪽으로 이어지는지 볼 쪽 위아래 범
 # 일부 한글 문서는 띄어쓰기를 \x01로, 줄표를 화면에 안 나오는 문자(\xad)로 저장한다.
 # 버리면 단어가 붙고(25번 3쪽) 빼기 기호가 사라진다(50번 12쪽).
 REPLACE = {"\x01": " ", "\xad": "-"}
+# 안쪽 표가 바깥 칸의 모서리에 3pt 안으로 붙어 있으면, 도구가 두 선을 합쳐 바깥 칸이 사라진다
+# (09번 30쪽). 글이 많이 빠진 쪽만 선을 좁게 합쳐 다시 찾는다. 모든 쪽에 쓰면 이중선으로 그린
+# 표가 달라진다.
+NARROW = {"snap_tolerance": 1, "intersection_tolerance": 1.5}
+MANY_MISSING = 100  # 다시 찾을 만큼 많이 빠졌다고 볼 글자 수
 MAX_COLUMNS = 40  # 칸이 이보다 많은 행은 가는 네모로 그린 제목 배경이다(50번 4쪽).
 Box = tuple[float, float, float, float]
 
@@ -264,8 +269,8 @@ def make_table(number: int, bbox: Box, boxes: list[list[Box | None]], lines) -> 
     return Table(number, tuple(bbox), rows, cells)
 
 
-def pdfplumber_tables(page, number: int, groups, lines) -> list[Table]:
-    return [
+def pdfplumber_tables(page, number: int, groups, lines, settings=None) -> list[Table]:
+    found = [
         make_table(number, t.bbox, [row.cells for row in t.rows], lines)
         for horizontal, vertical in groups
         for t in page.find_tables(
@@ -274,9 +279,12 @@ def pdfplumber_tables(page, number: int, groups, lines) -> list[Table]:
                 "horizontal_strategy": "explicit",
                 "explicit_vertical_lines": vertical,
                 "explicit_horizontal_lines": horizontal,
+                **(settings or {}),
             }
         )
     ]
+    # 삽화의 네모와, 가는 네모로 그린 제목 배경을 뺀다.
+    return [t for t in found if any(x for _, x in t.cells) and len(t.rows[0]) <= MAX_COLUMNS]
 
 
 def pymupdf_tables(page, number: int, groups, lines) -> list[Table]:
@@ -319,6 +327,21 @@ def find_missing(lines, bands: list[Box], tables: list[Table]) -> list[str]:
         if squash("".join(lost)):
             out.append("".join(lost).strip())
     return out
+
+
+def find_tables(page, number: int, groups, lines, bands: list[Box]) -> list[Table]:
+    """표를 찾고, 글이 많이 빠졌으면 선을 좁게 합쳐 다시 찾는다. 절반 이하로 줄 때만 바꾼다."""
+
+    def count_missing(tables: list[Table]) -> int:
+        return sum(len(squash(text)) for text in find_missing(lines, bands, tables))
+
+    found = pdfplumber_tables(page, number, groups, lines)
+    missing = count_missing(found)
+    if missing >= MANY_MISSING:
+        retried = pdfplumber_tables(page, number, groups, lines, NARROW)
+        if count_missing(retried) <= missing / 2:
+            return retried
+    return found
 
 
 def find_merged_rows(horizontal: list[dict], tables: list[Table]) -> list[str]:
@@ -401,12 +424,11 @@ def run(doc_id: str) -> tuple[list[Table], list[Issue]]:
             horizontal, vertical = straight_edges(plumber_page, doc_id not in HWP_DOC_IDS)
             lines = text_lines(doc[number - 1])
             groups = line_groups(horizontal, vertical, plumber_page.height)
-            found = pdfplumber_tables(plumber_page, number, groups, lines)
-            found = [t for t in found if any(text for _, text in t.cells)]  # 삽화의 네모
-            found = [t for t in found if len(t.rows[0]) <= MAX_COLUMNS]
+            bands = table_bands(horizontal, vertical)
+            found = find_tables(plumber_page, number, groups, lines, bands)
             others = pymupdf_tables(doc[number - 1], number, groups, lines)
             checks = {
-                "누락": find_missing(lines, table_bands(horizontal, vertical), found),
+                "누락": find_missing(lines, bands, found),
                 "합쳐진 행": find_merged_rows(horizontal, found),
                 "밀린 경계": find_shifted(groups, found),
                 "잘린 단어": find_cut_words(lines, found),
