@@ -260,6 +260,7 @@ data/processed/                     코드로 만든 블록, 표, 색인의 기�
 src/preprocessing/                  PDF와 주택목록에서 글·표 뽑기, 정규화, 청킹
 src/notice_rag/                     색인, 찾기, 되묻기와 답, 화면, MCP
 tests/, eval/, experiments/         시험, 문항과 채점, 실험마다의 결과
+notebooks/kjs83036/                 전체 실행과 실험의 결과를 보는 노트북
 docs/                               팀의 문서. 이 구현의 설계와 결정은 docs/kjs83036/
 ```
 
@@ -267,4 +268,4 @@ docs/                               팀의 문서. 이 구현의 설계와 결�
 
 ## 더 읽을 것
 
-과제의 기획서는 [PROPOSAL](PROPOSAL.md), 발표 자료는 [presentation.pptx](presentation.pptx)입니다. 목표 수치와 구조는 [DESIGN](DESIGN.md), 고른 것과 버린 것의 까닭은 [DECISIONS](DECISIONS.md)에 있습니다. `D-010` 같은 것은 결정의 번호입니다. 문서와 도구에 적힌 `b82b994` 같은 커밋 번호와 `kjs83036_plan_final` 브랜치는 하나로 묶기 전의 개발 이력에 있던 것이라 이 저장소에서는 열리지 않습니다. 규칙을 결과보다 먼저 정했다는 기록도 그 이력에 있습니다. 문항과 채점은 [eval](../../eval/README.md), 실험마다의 결과와 다시 돌리는 법은 [experiments](../../experiments)의 폴더마다 있는 README에 있습니다.
+과제의 기획서는 [PROPOSAL](PROPOSAL.md), 발표 자료는 [presentation.pptx](presentation.pptx)입니다. 목표 수치와 구조는 [DESIGN](DESIGN.md), 고른 것과 버린 것의 까닭은 [DECISIONS](DECISIONS.md)에 있습니다. `D-010` 같은 것은 결정의 번호입니다. 문서와 도구에 적힌 `b82b994` 같은 커밋 번호와 `kjs83036_plan_final` 브랜치는 하나로 묶기 전의 개발 이력에 있던 것이라 이 저장소에서는 열리지 않습니다. 규칙을 결과보다 먼저 정했다는 기록도 그 이력에 있습니다. 문항과 채점은 [eval](../../eval/README.md), 실험마다의 결과와 다시 돌리는 법은 [experiments](../../experiments)의 폴더마다 있는 README에 있습니다. 표와 그림으로 훑어보려면 [노트북](../../notebooks/kjs83036/README.md)을 엽니다.

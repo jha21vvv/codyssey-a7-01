@@ -1,0 +1,33 @@
+# 전체 실행과 실험의 결과 보기 (#3)
+
+공고 하나로 처음부터 답까지 돌려 보는 노트북 하나와, `experiments/`의 결과를 주제별로 모아 보는 노트북 다섯이다.
+
+**[전체 실행](kjs83036_10_full-run.ipynb)부터 본다.** 나머지는 궁금한 것만 따로 열어도 된다.
+
+| 노트북 | 보는 것 | 모은 실험 |
+|---|---|---|
+| [전체 실행](kjs83036_10_full-run.ipynb) | 10번 공고의 PDF → 표와 글 → 청크 → 찾기 → 답 | `src/`의 코드 |
+| [표 추출](kjs83036_01-50_table-extraction.ipynb) | 원본 쪽과 뽑은 표, 도구별 차이, 원문 대조, 값 정리 | [pdf_tables](../../experiments/pdf_tables/README.md), [extraction](../../experiments/extraction/README.md), [table_source](../../experiments/table_source/README.md), [normalization](../../experiments/normalization/README.md) |
+| [청킹과 검색](kjs83036_01-50_chunking-search.ipynb) | 자르는 방법마다 찾은 근거, 벡터와 BM25 | [chunking](../../experiments/chunking/README.md), [search](../../experiments/search/README.md), [notices_50](../../experiments/notices_50/README.md), [embedding](../../experiments/embedding/README.md) |
+| [조건과 되묻기](kjs83036_01-50_conditions-asking.ipynb) | 뽑은 조건, 되묻는 말, 대화의 기억 | [understanding](../../experiments/understanding/README.md), [asking](../../experiments/asking/README.md), [memory](../../experiments/memory/README.md) |
+| [답과 평가](kjs83036_01-50_answers-eval.ipynb) | 평가마다의 점수, 문항별 답과 채점, 틀린 까닭 | [answering](../../experiments/answering/README.md), [retry](../../experiments/retry/README.md), [final](../../experiments/final/README.md), [fresh](../../experiments/fresh/README.md), [again](../../experiments/again/README.md), [last](../../experiments/last/README.md) |
+| [LLM 비교](kjs83036_01-50_llm-comparison.ipynb) | 모델별 정확도, 지어낸 답, 시간 | [llm_choice](../../experiments/llm_choice/README.md) |
+
+노트북은 출력을 지우고 커밋하므로, 결과를 보려면 전체 실행을 한다. 실행하지 않고 수만 보려면 위의 실험 README를 읽는다.
+
+## 여는 법
+
+[설치](../../docs/setup.md)를 마친 뒤 저장소의 뿌리에서 연다.
+
+```sh
+uv run jupyter lab notebooks/kjs83036
+```
+
+- **API 키가 필요 없고 토큰을 쓰지 않는다.** 답은 실험 때 받아 둔 것을 읽는다. 직접 물어보는 칸은 전체 실행의 마지막에 하나 있고 꺼 두었다.
+- 색인을 미리 만들지 않아도 된다.
+- 전체 실행과 청킹 노트북은 처음에 임베딩 모델을 내려받는다. 전체 실행은 PDF를 읽느라 처음에 몇 분 걸리고, 나머지는 1분 안팎이다.
+- 점수는 다시 재지 않고 저장된 판정을 센다. 표 추출의 도구 채점과 PC의 벡터 비교만 그 자리에서 다시 돌린다.
+
+[helpers.py](helpers.py)는 여섯이 함께 쓰는 함수다. 파일을 읽고 표와 그림으로 보이는 일만 한다.
+
+`experiments/install`(설치 확인)과 `experiments/agent`(화면과 MCP)는 수가 아니라 화면과 기록이라 노트북을 만들지 않았다. 각 폴더의 README를 본다.
