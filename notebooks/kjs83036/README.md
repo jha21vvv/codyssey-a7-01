@@ -1,8 +1,8 @@
 # 전체 실행과 실험의 결과 보기 (#3)
 
-공고 하나로 처음부터 답까지 돌려 보는 노트북 하나와, `experiments/`의 결과를 주제별로 모아 보는 노트북 다섯이다.
+공고 하나로 처음부터 답까지 돌려 보는 노트북 하나와, `experiments/`의 결과를 주제별로 모아 보는 노트북 여섯이다.
 
-**[전체 실행](1_kjs83036_10_full-run.ipynb)부터 본다.** 파일 이름 앞의 번호가 보는 순서이고, 답이 나오기까지의 차례와 같다(뽑기 → 자르고 찾기 → 조건과 되묻기 → 답). 앞의 노트북을 돌리지 않아도 뒤의 것이 돌므로 궁금한 것만 열어도 된다.
+**[전체 실행](1_kjs83036_10_full-run.ipynb)부터 본다.** 파일 이름 앞의 번호가 보는 순서이고, 답이 나오기까지의 차례와 같다(뽑기 → 자르고 찾기 → 조건과 되묻기 → 답). 7번은 나중에 더 견준 방법이다. 앞의 노트북을 돌리지 않아도 뒤의 것이 돌므로 궁금한 것만 열어도 된다.
 
 | 순서 | 노트북 | 보는 것 | 모은 실험 |
 |---:|---|---|---|
@@ -12,6 +12,7 @@
 | 4 | [조건과 되묻기](4_kjs83036_01-50_conditions-asking.ipynb) | 뽑은 조건, 되묻는 말, 대화의 기억 | [understanding](../../experiments/understanding/README.md), [asking](../../experiments/asking/README.md), [memory](../../experiments/memory/README.md) |
 | 5 | [답과 평가](5_kjs83036_01-50_answers-eval.ipynb) | 평가마다의 점수, 문항별 답과 채점, 틀린 까닭 | [answering](../../experiments/answering/README.md), [retry](../../experiments/retry/README.md), [final](../../experiments/final/README.md), [fresh](../../experiments/fresh/README.md), [again](../../experiments/again/README.md), [last](../../experiments/last/README.md) |
 | 6 | [LLM 비교](6_kjs83036_01-50_llm-comparison.ipynb) | 모델별 정확도, 지어낸 답, 시간 | [llm_choice](../../experiments/llm_choice/README.md) |
+| 7 | [멘토가 권한 방법](7_kjs83036_01-50_mentor-methods.ipynb) | grep과 앞뒤 읽기, 요약 붙이기, LLM이 도구 고르기, 점수 붙이기 | [grep_search](../../experiments/grep_search/README.md), [summary_chunks](../../experiments/summary_chunks/README.md), [agentic](../../experiments/agentic/README.md) |
 
 노트북은 출력을 지우고 커밋하므로, 결과를 보려면 전체 실행을 한다. 실행하지 않고 수만 보려면 위의 실험 README를 읽는다.
 
@@ -28,6 +29,6 @@ uv run jupyter lab notebooks/kjs83036
 - 전체 실행과 청킹 노트북은 처음에 임베딩 모델을 내려받는다. 전체 실행은 PDF를 읽느라 처음에 몇 분 걸리고, 나머지는 1분 안팎이다.
 - 점수는 다시 재지 않고 저장된 판정을 센다. 표 추출의 도구 채점과 PC의 벡터 비교만 그 자리에서 다시 돌린다.
 
-[helpers.py](helpers.py)는 여섯이 함께 쓰는 함수다. 파일을 읽고 표와 그림으로 보이는 일만 한다.
+[helpers.py](helpers.py)는 일곱이 함께 쓰는 함수다. 파일을 읽고 표와 그림으로 보이는 일만 한다.
 
 `experiments/install`(설치 확인)과 `experiments/agent`(화면과 MCP)는 수가 아니라 화면과 기록이라 노트북을 만들지 않았다. 각 폴더의 README를 본다.
