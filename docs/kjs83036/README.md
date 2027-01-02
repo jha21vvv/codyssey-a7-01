@@ -68,7 +68,7 @@ uv sync
 - 이 구현이 아직 `main`에 합쳐지지 않았으면 `git clone` 뒤에 `-b 브랜치_이름`을 붙여 이 구현의 브랜치를 받습니다.
 - `invalid peer certificate: UnknownIssuer`로 멈추면 `uv sync --system-certs`로 합니다. 개발한 PC에서 겪었습니다.
 - Google Drive처럼 동기화되는 폴더에 받았으면 먼저 가상환경의 자리를 밖으로 정합니다. Windows는 `$env:UV_PROJECT_ENVIRONMENT = "$HOME\venvs\a7-1"`, 맥은 `export UV_PROJECT_ENVIRONMENT="$HOME/venvs/a7-1"`입니다. 터미널을 새로 열 때마다 다시 정합니다.
-- **해 본 것:** Windows 11의 빈 환경에서만 설치하고 돌렸습니다([기록](../../experiments/install/README.md)). Apple 칩 맥(macOS 14부터)과 Intel 맥(macOS 13부터)은 깔 파일이 모두 있는 것만 시험으로 확인했고, **실제 맥의 설치는 `NOT_RUN`입니다.** Intel 맥은 새 판이 나오지 않는 패키지가 많아 옛 판을 씁니다(`torch` 2.2.2, `docling` 2.73.1 등). 그 판들을 Windows에 깔아 돌린 시험은 모두 통과했습니다.
+- **해 본 것:** Windows 11의 빈 환경에서 설치하고 돌렸습니다([기록](../../experiments/install/README.md)). Intel 맥(macOS 13부터)은 macOS 15.7.4 한 대에서 사람이 돌려 보고 잘 된다고 확인했습니다. 만든 색인은 청크가 저장소의 기록과 같고 벡터의 해시만 다릅니다. 맥에서 시험을 돌린 결과는 없습니다. Apple 칩 맥(macOS 14부터)은 깔 파일이 모두 있는 것만 시험으로 확인했고, **실제 설치는 `NOT_RUN`입니다.** Intel 맥은 새 판이 나오지 않는 패키지가 많아 옛 판을 씁니다(`torch` 2.2.2, `docling` 2.73.1 등). 그 판들을 Windows에 깔아 돌린 시험은 모두 통과했습니다.
 
 ### 2. 색인 만들기
 
@@ -85,7 +85,7 @@ uv run python -m notice_rag.index build
 uv run python -m notice_rag.index check
 ```
 
-`기록과 같음`이 나오면 된 것입니다. 그 뒤로는 내려받은 모델만 쓰게 하고, LLM 없이 글만 찾아 봅니다.
+`기록과 같음`이 나오면 만든 파일이 빠짐없이 있는 것입니다. `build`가 기록(`data/processed/index.csv`)도 새로 쓰므로, 저장소의 기록과 같다는 뜻은 아닙니다. 그 뒤로는 내려받은 모델만 쓰게 하고, LLM 없이 글만 찾아 봅니다.
 
 | Windows(PowerShell) | 맥(zsh) |
 |---|---|
@@ -95,35 +95,47 @@ uv run python -m notice_rag.index check
 uv run python -m notice_rag.search "예비입주자 순번은 언제까지 유효한가요?" --doc 08
 ```
 
-Windows에서는 만든 뒤 `git status`에 `data/processed/index.csv`가 바뀐 것으로 나올 수 있습니다. `git diff`에 나오는 내용이 없으면 줄바꿈만 다른 것입니다.
+만든 뒤 `git status`에 `data/processed/index.csv`가 바뀐 것으로 나올 수 있습니다. **이 파일은 커밋하지 않습니다.** 저장소의 기준이 그 PC의 값으로 바뀝니다. `git diff`로 까닭을 봅니다.
+
+- 나오는 내용이 없으면 줄바꿈만 다른 것입니다(Windows).
+- `vectors_sha256` 칸만 다르면 괜찮습니다. 벡터는 PC나 라이브러리 판에 따라 조금 다를 수 있고, Intel 맥에서는 공고 50개가 모두 달랐습니다.
+- `chunks_sha256` 같은 다른 칸이 다르면 글이나 코드가 저장소와 다른 것이라 살펴봐야 합니다.
 
 ### 3. 설정 파일
 
-LLM을 부르려면 아래 두 이름을 적은 글 파일이 필요합니다. **저장소 밖에 둡니다.** 안에 두려면 이름을 `.env`로 합니다. `.gitignore`가 그 이름만 막습니다. 물은 말과 조건, 찾은 근거가 외부 LLM으로 가므로 이름, 주민등록번호, 연락처는 적지 마세요.
+LLM을 부르려면 아래 두 이름을 적은 글 파일이 필요합니다. 저장소의 맨 위 폴더(`pyproject.toml`이 있는 곳)에 `.env`라는 이름으로 둡니다. `.gitignore`가 막아 Git에 올라가지 않습니다. 다른 이름을 쓰려면 저장소 밖에 둡니다.
 
 ```text
 ANTHROPIC_API_KEY=받은 키
 ANTHROPIC_BASE_URL=API의 주소
 ```
 
+물은 말과 조건, 찾은 근거가 외부 LLM으로 가므로 이름, 주민등록번호, 연락처는 적지 마세요.
+
 ### 4. 묻기
 
-`--as-of`는 접수가 끝났는지를 가르는 기준일이고, 빼면 오늘입니다. 아래의 예는 결과를 잴 때 쓴 기준일입니다. 부른 모델과 다른 모델이 답하면 답 대신 오류가 나옵니다([시행착오](#시행착오)). 공고 50개에서 모두 답합니다.
-
-설정 파일의 자리를 먼저 알려 줍니다.
+저장소의 맨 위 폴더에서 실행합니다. 터미널을 새로 열 때마다 아래를 다시 정합니다. `NOTICE_RAG_ENV_FILE`은 키가 아니라 **설정 파일의 자리**입니다. `.env`를 저절로 찾지 않으므로 꼭 알려 줍니다. 파일을 다른 곳에 두었으면 그 경로를 적습니다.
 
 | Windows(PowerShell) | 맥(zsh) |
 |---|---|
-| `$env:NOTICE_RAG_ENV_FILE = "저장소_밖의_설정_파일"` | `export NOTICE_RAG_ENV_FILE="저장소_밖의_설정_파일"` |
+| `$env:PYTHONPATH = "src"` | `export PYTHONPATH=src` |
+| `$env:HF_HUB_OFFLINE = "1"` | `export HF_HUB_OFFLINE=1` |
+| `$env:NOTICE_RAG_ENV_FILE = ".env"` | `export NOTICE_RAG_ENV_FILE=".env"` |
 
-```sh
-uv run python -m notice_rag.conversation --as-of 2027-01-01
-uv run python -m notice_rag.web --as-of 2027-01-01
-```
+둘 가운데 하나를 켭니다. 답을 만드는 방법은 같고, 둘 다 LLM을 불러 사용량이 듭니다.
 
-첫째는 명령줄 대화이고 빈 줄이면 끝납니다. 둘째는 화면입니다. 알려 주는 주소를 브라우저로 엽니다. 이 PC에서만 열리고 Ctrl+C로 끝냅니다.
+| | 명령줄 대화 | 화면 |
+|---|---|---|
+| 명령 | `uv run python -m notice_rag.conversation --as-of 2027-01-01` | `uv run python -m notice_rag.web --as-of 2027-01-01` |
+| 묻는 곳 | `>`가 나오면 질문을 적습니다 | 터미널에 나온 주소를 브라우저로 엽니다. 이 PC에서만 열립니다 |
+| 출처 | 공고 이름과 쪽이 나옵니다 | 쪽을 누르면 그 쪽의 글이 열립니다 |
+| 끝내기 | 빈 줄에서 Enter | 터미널에서 Ctrl+C |
 
-**MCP로 연결하기.** 에이전트의 MCP 설정에 아래를 넣고, 위의 `NOTICE_RAG_ENV_FILE`을 정한 터미널에서 에이전트를 켭니다. 가상환경의 파이썬(Windows는 `.venv\Scripts\python.exe`, 맥은 `.venv/bin/python`), 저장소의 `src`, 설정 파일의 자리는 모두 `C:`나 `/`부터 다 적은 경로로 씁니다. 도구는 `ask_notice`, `find_notices`, `get_source` 셋이고, Claude Code에서만 써 봤습니다([기록](../../experiments/agent/README.md)).
+`--as-of`는 접수가 끝났는지를 가르는 기준일이고, 빼면 오늘입니다. 위의 날짜는 결과를 잴 때 쓴 기준일입니다. 공고 50개에서 모두 답합니다.
+
+처음에는 `LH 관악봉천 행복주택 주소가 어디예요?`라고 물어보세요. 위의 [보기](#프로젝트-개요)와 견줄 수 있습니다. 답까지 걸린 시간은 중앙값이 7.5초였고([결과](../../experiments/last/README.md)), 첫 질문은 모델을 읽느라 더 걸릴 수 있습니다. 조건이 모자라면 답 대신 되묻습니다. 부른 모델과 다른 모델이 답하면 답 대신 오류가 나옵니다([시행착오](#시행착오)).
+
+**MCP로 연결하기.** 에이전트의 MCP 설정에 아래를 넣고, `NOTICE_RAG_ENV_FILE`을 전체 경로로 정한 터미널에서 에이전트를 켭니다. 가상환경의 파이썬(Windows는 `.venv\Scripts\python.exe`, 맥은 `.venv/bin/python`), 저장소의 `src`, 설정 파일의 자리는 모두 `C:`나 `/`부터 다 적은 경로로 씁니다. 도구는 `ask_notice`, `find_notices`, `get_source` 셋이고, Claude Code에서만 써 봤습니다([기록](../../experiments/agent/README.md)).
 
 ```json
 {"mcpServers": {"notice": {
