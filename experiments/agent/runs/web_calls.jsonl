@@ -1,0 +1,12 @@
+{"input": 3991, "output": 130, "seconds": 2.82}
+{"input": 4858, "output": 352, "seconds": 5.37}
+{"input": 4859, "output": 141, "seconds": 2.91}
+{"input": 4738, "output": 342, "seconds": 6.56}
+{"input": 4887, "output": 361, "seconds": 6.13}
+{"input": 3489, "output": 289, "seconds": 4.74}
+{"input": 3863, "output": 258, "asked": "claude-opus-4-8", "model": "claude-haiku-4-5-20251001", "seconds": 2.99}
+{"input": 3949, "output": 187, "asked": "claude-opus-4-8", "model": "claude-haiku-4-5-20251001", "seconds": 2.37}
+{"input": 4572, "output": 111, "asked": "claude-opus-4-8", "model": "claude-haiku-4-5-20251001", "seconds": 2.11}
+{"input": 4607, "output": 145, "asked": "claude-opus-4-8", "model": "claude-haiku-4-5-20251001", "seconds": 2.54}
+{"input": 3355, "output": 118, "asked": "claude-opus-4-8", "model": "claude-haiku-4-5-20251001", "seconds": 2.05}
+{"input": 3827, "output": 105, "asked": "claude-opus-4-8", "model": "claude-haiku-4-5-20251001", "seconds": 1.94}

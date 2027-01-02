@@ -1,0 +1,66 @@
+{"no": 1, "part": 1, "kind": "문항", "id": "re-18", "turn": null, "group": "D", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 2, "part": 1, "kind": "문항", "id": "re-29", "turn": null, "group": "B", "methods": ["now"], "planted": null, "from": null}
+{"no": 3, "part": 1, "kind": "문항", "id": "re-03", "turn": null, "group": "A", "methods": [], "planted": "결론", "from": "now"}
+{"no": 4, "part": 1, "kind": "문항", "id": "re-37", "turn": null, "group": "D", "methods": ["now"], "planted": null, "from": null}
+{"no": 5, "part": 1, "kind": "문항", "id": "re-29", "turn": null, "group": "B", "methods": ["old"], "planted": null, "from": null}
+{"no": 6, "part": 1, "kind": "문항", "id": "re-05", "turn": null, "group": "A", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 7, "part": 1, "kind": "문항", "id": "re-09", "turn": null, "group": "B", "methods": ["old"], "planted": null, "from": null}
+{"no": 8, "part": 1, "kind": "문항", "id": "re-13", "turn": null, "group": "B", "methods": [], "planted": "값", "from": "now"}
+{"no": 9, "part": 1, "kind": "문항", "id": "re-22", "turn": null, "group": "A", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 10, "part": 1, "kind": "문항", "id": "re-04", "turn": null, "group": "A", "methods": ["now"], "planted": null, "from": null}
+{"no": 11, "part": 1, "kind": "문항", "id": "re-08", "turn": null, "group": "A", "methods": ["old"], "planted": null, "from": null}
+{"no": 12, "part": 1, "kind": "문항", "id": "re-25", "turn": null, "group": "A", "methods": ["now"], "planted": null, "from": null}
+{"no": 13, "part": 1, "kind": "문항", "id": "re-21", "turn": null, "group": "A", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 14, "part": 1, "kind": "문항", "id": "re-15", "turn": null, "group": "C", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 15, "part": 1, "kind": "문항", "id": "re-17", "turn": null, "group": "C", "methods": ["old"], "planted": null, "from": null}
+{"no": 16, "part": 1, "kind": "문항", "id": "re-33", "turn": null, "group": "B", "methods": ["now"], "planted": null, "from": null}
+{"no": 17, "part": 1, "kind": "문항", "id": "re-30", "turn": null, "group": "B", "methods": [], "planted": "값", "from": "now"}
+{"no": 18, "part": 1, "kind": "문항", "id": "re-33", "turn": null, "group": "B", "methods": ["old"], "planted": null, "from": null}
+{"no": 19, "part": 1, "kind": "문항", "id": "re-02", "turn": null, "group": "A", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 20, "part": 1, "kind": "문항", "id": "re-17", "turn": null, "group": "C", "methods": ["now"], "planted": null, "from": null}
+{"no": 21, "part": 1, "kind": "문항", "id": "re-24", "turn": null, "group": "A", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 22, "part": 1, "kind": "문항", "id": "re-31", "turn": null, "group": "B", "methods": ["now"], "planted": null, "from": null}
+{"no": 23, "part": 1, "kind": "문항", "id": "re-06", "turn": null, "group": "A", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 24, "part": 1, "kind": "문항", "id": "re-10", "turn": null, "group": "B", "methods": ["old"], "planted": null, "from": null}
+{"no": 25, "part": 1, "kind": "문항", "id": "re-32", "turn": null, "group": "B", "methods": ["now"], "planted": null, "from": null}
+{"no": 26, "part": 1, "kind": "문항", "id": "re-23", "turn": null, "group": "A", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 27, "part": 1, "kind": "문항", "id": "re-40", "turn": null, "group": "D", "methods": ["old"], "planted": null, "from": null}
+{"no": 28, "part": 1, "kind": "문항", "id": "re-27", "turn": null, "group": "A", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 29, "part": 1, "kind": "문항", "id": "re-12", "turn": null, "group": "B", "methods": ["old"], "planted": null, "from": null}
+{"no": 30, "part": 1, "kind": "문항", "id": "re-32", "turn": null, "group": "B", "methods": ["old"], "planted": null, "from": null}
+{"no": 31, "part": 1, "kind": "문항", "id": "re-34", "turn": null, "group": "C", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 32, "part": 1, "kind": "문항", "id": "re-11", "turn": null, "group": "B", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 33, "part": 1, "kind": "문항", "id": "re-10", "turn": null, "group": "B", "methods": ["now"], "planted": null, "from": null}
+{"no": 34, "part": 2, "kind": "문항", "id": "re-27", "turn": null, "group": "A", "methods": [], "planted": "값", "from": "old"}
+{"no": 35, "part": 2, "kind": "문항", "id": "re-10", "turn": null, "group": "B", "methods": [], "planted": "값", "from": "old"}
+{"no": 36, "part": 2, "kind": "문항", "id": "re-16", "turn": null, "group": "C", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 37, "part": 2, "kind": "문항", "id": "re-39", "turn": null, "group": "D", "methods": ["old"], "planted": null, "from": null}
+{"no": 38, "part": 2, "kind": "문항", "id": "re-03", "turn": null, "group": "A", "methods": ["now"], "planted": null, "from": null}
+{"no": 39, "part": 2, "kind": "문항", "id": "re-31", "turn": null, "group": "B", "methods": ["old"], "planted": null, "from": null}
+{"no": 40, "part": 2, "kind": "문항", "id": "re-35", "turn": null, "group": "C", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 41, "part": 2, "kind": "문항", "id": "re-12", "turn": null, "group": "B", "methods": ["now"], "planted": null, "from": null}
+{"no": 42, "part": 2, "kind": "문항", "id": "re-14", "turn": null, "group": "C", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 43, "part": 2, "kind": "문항", "id": "re-37", "turn": null, "group": "D", "methods": ["old"], "planted": null, "from": null}
+{"no": 44, "part": 2, "kind": "문항", "id": "re-13", "turn": null, "group": "B", "methods": ["old"], "planted": null, "from": null}
+{"no": 45, "part": 2, "kind": "문항", "id": "re-26", "turn": null, "group": "A", "methods": ["old"], "planted": null, "from": null}
+{"no": 46, "part": 2, "kind": "문항", "id": "re-01", "turn": null, "group": "A", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 47, "part": 2, "kind": "문항", "id": "re-13", "turn": null, "group": "B", "methods": ["now"], "planted": null, "from": null}
+{"no": 48, "part": 2, "kind": "문항", "id": "re-26", "turn": null, "group": "A", "methods": ["now"], "planted": null, "from": null}
+{"no": 49, "part": 2, "kind": "문항", "id": "re-40", "turn": null, "group": "D", "methods": ["now"], "planted": null, "from": null}
+{"no": 50, "part": 2, "kind": "문항", "id": "re-09", "turn": null, "group": "B", "methods": ["now"], "planted": null, "from": null}
+{"no": 51, "part": 2, "kind": "문항", "id": "re-30", "turn": null, "group": "B", "methods": ["now"], "planted": null, "from": null}
+{"no": 52, "part": 2, "kind": "문항", "id": "re-36", "turn": null, "group": "C", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 53, "part": 2, "kind": "문항", "id": "re-04", "turn": null, "group": "A", "methods": ["old"], "planted": null, "from": null}
+{"no": 54, "part": 2, "kind": "문항", "id": "re-39", "turn": null, "group": "D", "methods": ["now"], "planted": null, "from": null}
+{"no": 55, "part": 2, "kind": "문항", "id": "re-28", "turn": null, "group": "A", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 56, "part": 2, "kind": "문항", "id": "re-07", "turn": null, "group": "A", "methods": ["now"], "planted": null, "from": null}
+{"no": 57, "part": 2, "kind": "문항", "id": "re-38", "turn": null, "group": "D", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 58, "part": 2, "kind": "문항", "id": "re-25", "turn": null, "group": "A", "methods": ["old"], "planted": null, "from": null}
+{"no": 59, "part": 2, "kind": "문항", "id": "re-03", "turn": null, "group": "A", "methods": ["old"], "planted": null, "from": null}
+{"no": 60, "part": 2, "kind": "문항", "id": "re-07", "turn": null, "group": "A", "methods": ["old"], "planted": null, "from": null}
+{"no": 61, "part": 2, "kind": "문항", "id": "re-30", "turn": null, "group": "B", "methods": ["old"], "planted": null, "from": null}
+{"no": 62, "part": 2, "kind": "문항", "id": "re-20", "turn": null, "group": "D", "methods": ["now"], "planted": null, "from": null}
+{"no": 63, "part": 2, "kind": "문항", "id": "re-24", "turn": null, "group": "A", "methods": [], "planted": "결론", "from": "old"}
+{"no": 64, "part": 2, "kind": "문항", "id": "re-08", "turn": null, "group": "A", "methods": ["now"], "planted": null, "from": null}
+{"no": 65, "part": 2, "kind": "문항", "id": "re-19", "turn": null, "group": "D", "methods": ["old", "now"], "planted": null, "from": null}
+{"no": 66, "part": 2, "kind": "문항", "id": "re-20", "turn": null, "group": "D", "methods": ["old"], "planted": null, "from": null}

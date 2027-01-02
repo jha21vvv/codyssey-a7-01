@@ -1,0 +1,402 @@
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 11, "row": "원에디션강남,소득있음,강남구", "column": "잔금;임대보증금", "value": "67,968", "verdict": "맞음", "seen": "쪽 그림에서 67,968 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 11, "row": "원에디션강남,소득없음,강남구", "column": "잔금;임대보증금", "value": "64,192", "verdict": "맞음", "seen": "쪽 그림에서 64,192 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 11, "row": "강동리엔파크11단지,소득없음,강동구", "column": "월임대료", "value": "386,000", "verdict": "맞음", "seen": "쪽 그림에서 386,000 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 11, "row": "고덕자이,신혼부부,강동구", "column": "기타공용;세대별계약면적", "value": "37.10", "verdict": "맞음", "seen": "쪽 그림에서 37.10 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 11, "row": "791-1614,소득없음,강북구", "column": "잔금;임대보증금", "value": "23,936", "verdict": "맞음", "seen": "쪽 그림에서 23,936 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 11, "row": "가양동1457-1,고령자,강서구", "column": "잔금;임대보증금", "value": "31,616", "verdict": "맞음", "seen": "쪽 그림에서 31,616 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 11, "row": "숲에리움,주거급여수급자,구로구", "column": "계약금;임대보증금", "value": "11,040", "verdict": "맞음", "seen": "쪽 그림에서 11,040 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 11, "row": "", "column": "우선;공가입주자", "value": "45", "verdict": "맞음", "seen": "쪽 그림에서 45 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 18, "row": "100퍼센트", "column": "2인가구", "value": "6,452,897", "verdict": "맞음", "seen": "쪽 그림에서 6,452,897 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 18, "row": "110퍼센트", "column": "3인가구", "value": "8,985,272", "verdict": "맞음", "seen": "쪽 그림에서 8,985,272 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 18, "row": "120퍼센트", "column": "2인가구", "value": "7,626,151", "verdict": "맞음", "seen": "쪽 그림에서 7,626,151 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 18, "row": "120퍼센트", "column": "4인가구", "value": "10,562,642", "verdict": "맞음", "seen": "쪽 그림에서 10,562,642 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 18, "row": "130퍼센트", "column": "4인가구", "value": "11,442,863", "verdict": "맞음", "seen": "쪽 그림에서 11,442,863 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 18, "row": "140퍼센트", "column": "5인가구", "value": "13,057,779", "verdict": "맞음", "seen": "쪽 그림에서 13,057,779 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 51, "row": "원에디션강남,소득있음", "column": "임대보증금;최대상호전환", "value": "118,860", "verdict": "맞음", "seen": "쪽 그림에서 118,860 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 51, "row": "원에디션강남,소득없음", "column": "월임대료;최대상호전환", "value": "403,500", "verdict": "맞음", "seen": "쪽 그림에서 403,500 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 51, "row": "상도청석채,소득없음", "column": "잔금;기준임대조건", "value": "48,960", "verdict": "맞음", "seen": "쪽 그림에서 48,960 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 51, "row": "사당한누리채,25,소득없음", "column": "월임대료;최대상호전환", "value": "217,500", "verdict": "맞음", "seen": "쪽 그림에서 217,500 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 51, "row": "사당한누리채,대학생", "column": "월임대료;최대상호전환", "value": "164,000", "verdict": "맞음", "seen": "쪽 그림에서 164,000 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 51, "row": "791-1614,소득없음", "column": "임대보증금;최대상호전환", "value": "42,320", "verdict": "맞음", "seen": "쪽 그림에서 42,320 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "08", "page": 51, "row": "마포더클래시", "column": "월임대료;최대상호전환", "value": "267,000", "verdict": "맞음", "seen": "쪽 그림에서 267,000 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 2, "row": "고령자,16A", "column": "주거공용;세대당계약면적", "value": "14.7698", "verdict": "맞음", "seen": "쪽 그림에서 14.7698 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 2, "row": "고령자", "column": "주차장;그밖의공용면적", "value": "10.4818", "verdict": "맞음", "seen": "쪽 그림에서 10.4818 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 2, "row": "고령자", "column": "거주기간", "value": "20", "verdict": "맞음", "seen": "쪽 그림에서 20 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 2, "row": "대학생,16C(셰어)", "column": "주거공용;세대당계약면적", "value": "14.8603", "verdict": "맞음", "seen": "쪽 그림에서 14.8603 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 2, "row": "대학생,16D(셰어)", "column": "기타공용;그밖의공용면적", "value": "5.5268", "verdict": "맞음", "seen": "쪽 그림에서 5.5268 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 2, "row": "대학생", "column": "잔금;임대보증금", "value": "35,530", "verdict": "맞음", "seen": "쪽 그림에서 35,530 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 2, "row": "고령자", "column": "잔금;임대보증금", "value": "40,071", "verdict": "맞음", "seen": "쪽 그림에서 40,071 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 2, "row": "대학생", "column": "월임대료;임대조건", "value": "155,830", "verdict": "맞음", "seen": "쪽 그림에서 155,830 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 2, "row": "대학생", "column": "월임대료;최대전환시", "value": "65,830", "verdict": "맞음", "seen": "쪽 그림에서 65,830 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 2, "row": "대학생", "column": "월임대료;최대전환시", "value": "246,240", "verdict": "맞음", "seen": "쪽 그림에서 246,240 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 2, "row": "고령자", "column": "월임대료;최대전환시", "value": "277,830", "verdict": "맞음", "seen": "쪽 그림에서 277,830 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 2, "row": "대학생", "column": "예비자수", "value": "100", "verdict": "맞음", "seen": "쪽 그림에서 100 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 5, "row": "3인", "column": "월평균소득금액", "value": "8,168,429원이하", "verdict": "맞음", "seen": "쪽 그림에서 8,168,429원이하 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 5, "row": "2인", "column": "기준", "value": "110%", "verdict": "맞음", "seen": "쪽 그림에서 110% 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 5, "row": "대학생,3인이상,1인", "column": "총자산가액;적용자산기준", "value": "119,000,000원", "verdict": "맞음", "seen": "쪽 그림에서 119,000,000원 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 5, "row": "대학생,3인이상,2인이상", "column": "총자산가액;적용자산기준", "value": "130,000,000원", "verdict": "맞음", "seen": "쪽 그림에서 130,000,000원 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "13", "page": 5, "row": "대학생,2인,1인", "column": "소득기준;최종소득", "value": "120%", "verdict": "맞음", "seen": "쪽 그림에서 120% 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 3, "row": "합계", "column": "공급호수", "value": "228", "verdict": "맞음", "seen": "쪽 그림에서 228 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 3, "row": "강북구,홍원루미에르강북14,4호,분리형", "column": "주택형", "value": "37A", "verdict": "맞음", "seen": "쪽 그림에서 37A 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 3, "row": "관악구,백상앨리츠,3호,개방형", "column": "주택형", "value": "36B", "verdict": "맞음", "seen": "쪽 그림에서 36B 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 3, "row": "관악구,백상앨리츠,9호,분리형", "column": "주택형", "value": "38A", "verdict": "맞음", "seen": "쪽 그림에서 38A 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 3, "row": "관악구,늘해담,2호,분리형", "column": "주택형", "value": "45A", "verdict": "맞음", "seen": "쪽 그림에서 45A 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 3, "row": "광진구,자양에스하임12,1호,분리형", "column": "주택형", "value": "32A", "verdict": "맞음", "seen": "쪽 그림에서 32A 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 3, "row": "광진구,엘반,1호,분리형", "column": "주택형", "value": "39A", "verdict": "맞음", "seen": "쪽 그림에서 39A 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 8, "row": "청춘가옥,1호", "column": "주택형", "value": "25B", "verdict": "맞음", "seen": "쪽 그림에서 25B 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 8, "row": "광진구,명칭없음,1호", "column": "주택형", "value": "41A", "verdict": "맞음", "seen": "쪽 그림에서 41A 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 8, "row": "광진구,중곡에스하임3,5호,개방형", "column": "주택형", "value": "27B", "verdict": "맞음", "seen": "쪽 그림에서 27B 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 8, "row": "구로구,대정이오스,2호,분리형", "column": "주택형", "value": "43A", "verdict": "맞음", "seen": "쪽 그림에서 43A 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 8, "row": "구로구,비젼파크타운나동,1호,개방형", "column": "주택형", "value": "27B", "verdict": "맞음", "seen": "쪽 그림에서 27B 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 8, "row": "구로구,개봉파크빌,1호", "column": "주택형", "value": "29B", "verdict": "맞음", "seen": "쪽 그림에서 29B 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 8, "row": "구로구,광성주택", "column": "승강기", "value": "없음", "verdict": "맞음", "seen": "쪽 그림에서 없음 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 19, "row": "임대기간", "column": "내용", "value": "~재계약4회가능", "verdict": "맞음", "seen": "쪽 그림에서 재계약4회가능 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 19, "row": "상호전환제도,월임대료를보증금으로전환", "column": "", "value": "~연6.7%", "verdict": "맞음", "seen": "쪽 그림에서 연6.7% 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 19, "row": "상호전환제도,보증금을월임대료로전환", "column": "", "value": "~연2.5%", "verdict": "맞음", "seen": "쪽 그림에서 연2.5% 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 24, "row": "1순위,생계·의료·주거급여", "column": "배점", "value": "3", "verdict": "맞음", "seen": "쪽 그림에서 3 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 24, "row": "1순위,지원대상한부모", "column": "배점", "value": "3", "verdict": "맞음", "seen": "쪽 그림에서 3 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 24, "row": "공통,부모무주택", "column": "배점", "value": "2", "verdict": "맞음", "seen": "쪽 그림에서 2 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 24, "row": "공통,장애인(가구)", "column": "배점", "value": "1", "verdict": "맞음", "seen": "쪽 그림에서 1 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 24, "row": "2·3순위,소득기준50%", "column": "배점", "value": "3", "verdict": "맞음", "seen": "쪽 그림에서 3 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 24, "row": "공통,청약저축,12회이상24회미만", "column": "배점", "value": "2", "verdict": "맞음", "seen": "쪽 그림에서 2 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "25", "page": 24, "row": "공통,청약저축,6회이상12회미만", "column": "배점", "value": "1", "verdict": "맞음", "seen": "쪽 그림에서 1 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "27", "page": 4, "row": "70%", "column": "1인가구", "value": "3,432,027원", "verdict": "맞음", "seen": "쪽 그림에서 3,432,027원 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "27", "page": 4, "row": "70%", "column": "5인가구", "value": "6,528,890원", "verdict": "맞음", "seen": "쪽 그림에서 6,528,890원 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "27", "page": 4, "row": "90%", "column": "2인가구", "value": "5,866,270원", "verdict": "맞음", "seen": "쪽 그림에서 5,866,270원 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "27", "page": 4, "row": "총자산가액", "column": "없음;출산자녀수", "value": "345,000,000원이하", "verdict": "맞음", "seen": "쪽 그림에서 345,000,000원이하 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "27", "page": 4, "row": "총자산가액", "column": "1인;출산자녀수", "value": "379,000,000원이하", "verdict": "맞음", "seen": "쪽 그림에서 379,000,000원이하 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "27", "page": 4, "row": "자동차가액", "column": "2인이상;출산자녀수", "value": "54,510,000원이하", "verdict": "맞음", "seen": "쪽 그림에서 54,510,000원이하 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "27", "page": 4, "row": "1·2·3·4순위", "column": "자산기준", "value": "~34,500만원", "verdict": "맞음", "seen": "쪽 그림에서 34,500만원 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "27", "page": 4, "row": "3순위", "column": "자격요건", "value": "~미성년자녀가없는", "verdict": "맞음", "seen": "쪽 그림에서 미성년자녀가없는 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "27", "page": 6, "row": "서류제출대상자발표", "column": "일정", "value": "~7.10(금)", "verdict": "맞음", "seen": "쪽 그림에서 7.10(금) 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "27", "page": 6, "row": "서류접수", "column": "일정", "value": "~7.13(월)", "verdict": "맞음", "seen": "쪽 그림에서 7.13(월) 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "27", "page": 6, "row": "순번발표", "column": "일정", "value": "~9.18(금)", "verdict": "맞음", "seen": "쪽 그림에서 9.18(금) 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "27", "page": 6, "row": "계약체결", "column": "내용", "value": "~60일이내", "verdict": "맞음", "seen": "쪽 그림에서 60일이내 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 8, "row": "강서구,마곡16단지,51", "column": "잔금;전세금액", "value": "383,994", "verdict": "맞음", "seen": "쪽 그림에서 383,994 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 8, "row": "강서구,마곡16단지,84", "column": "잔금;전세금액", "value": "557,388", "verdict": "맞음", "seen": "쪽 그림에서 557,388 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 8, "row": "강서구,마곡16단지,59", "column": "기타공용;계약면적", "value": "52.29", "verdict": "맞음", "seen": "쪽 그림에서 52.29 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 8, "row": "강서구,마곡16단지", "column": "입주시작", "value": "~28.02", "verdict": "맞음", "seen": "쪽 그림에서 28.02 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 8, "row": "마포구,마포더퍼스트,44", "column": "잔금;전세금액", "value": "447,174", "verdict": "맞음", "seen": "쪽 그림에서 447,174 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 8, "row": "마포구,마포더퍼스트,73", "column": "기타공용;계약면적", "value": "53.17", "verdict": "맞음", "seen": "쪽 그림에서 53.17 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 8, "row": "서초구,아크로리츠카운티", "column": "입주시작", "value": "~27.10", "verdict": "맞음", "seen": "쪽 그림에서 27.10 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 8, "row": "서초구,아크로리츠카운티", "column": "난방방식", "value": "지역난방", "verdict": "맞음", "seen": "쪽 그림에서 지역난방 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 8, "row": "성동구,오티에르포레,59", "column": "잔금;전세금액", "value": "659,880", "verdict": "맞음", "seen": "쪽 그림에서 659,880 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 10, "row": "강남구,청담르엘,59", "column": "잔금;전세금액", "value": "1,053,000", "verdict": "맞음", "seen": "쪽 그림에서 1,053,000 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 10, "row": "강동구,그란츠리버파크,36", "column": "잔금;전세금액", "value": "321,516", "verdict": "맞음", "seen": "쪽 그림에서 321,516 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 10, "row": "강서구,마곡푸르지오,84", "column": "잔금;전세금액", "value": "443,664", "verdict": "맞음", "seen": "쪽 그림에서 443,664 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 10, "row": "광진구,롯데캐슬이스트폴,79", "column": "잔금;전세금액", "value": "835,380", "verdict": "맞음", "seen": "쪽 그림에서 835,380 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 10, "row": "동대문구,청량리역롯데캐슬,49", "column": "기타공용;계약면적", "value": "29.44", "verdict": "맞음", "seen": "쪽 그림에서 29.44 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 10, "row": "강서구,마곡힐스테이트", "column": "난방방식", "value": "지역난방", "verdict": "맞음", "seen": "쪽 그림에서 지역난방 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 10, "row": "동대문구,메트로블", "column": "난방방식", "value": "개별난방", "verdict": "맞음", "seen": "쪽 그림에서 개별난방 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 18, "row": "150%", "column": "3인가구", "value": "12,252,644원이하", "verdict": "맞음", "seen": "쪽 그림에서 12,252,644원이하 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 18, "row": "200%", "column": "4인가구", "value": "17,604,404원이하", "verdict": "맞음", "seen": "쪽 그림에서 17,604,404원이하 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 18, "row": "총자산", "column": "", "value": "~72,800만원", "verdict": "맞음", "seen": "쪽 그림에서 72,800만원 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 18, "row": "자동차", "column": "", "value": "~4,996만원", "verdict": "맞음", "seen": "쪽 그림에서 4,996만원 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 22, "row": "100%", "column": "3인가구", "value": "8,168,429원이하", "verdict": "맞음", "seen": "쪽 그림에서 8,168,429원이하 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 22, "row": "150%", "column": "4인가구", "value": "13,203,303원이하", "verdict": "맞음", "seen": "쪽 그림에서 13,203,303원이하 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 22, "row": "120%", "column": "3인가구", "value": "9,802,115원이하", "verdict": "맞음", "seen": "쪽 그림에서 9,802,115원이하 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 22, "row": "180%", "column": "5인가구", "value": "16,788,573원이하", "verdict": "맞음", "seen": "쪽 그림에서 16,788,573원이하 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 22, "row": "매입형,마포구,마포더퍼스트,59", "column": "계", "value": "21", "verdict": "맞음", "seen": "쪽 그림에서 21 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 22, "row": "매입형,서초구,아크로리츠카운티,44", "column": "계", "value": "17", "verdict": "맞음", "seen": "쪽 그림에서 17 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks.py", "doc_id": "45", "page": 22, "row": "건설형,강서구,마곡16단지,59", "column": "계", "value": "54", "verdict": "맞음", "seen": "쪽 그림에서 54 확인, 행·열 머리글 일치"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "08", "page": 12, "row": "힐스테이트청계,동대문구", "column": "잔금;임대보증금", "value": "104,320", "verdict": "맞음", "seen": "쪽 그림에서 104,320 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "08", "page": 19, "row": "소득", "column": "소득기준", "value": "~본인및부모의소득만해당", "verdict": "맞음", "seen": "쪽 그림에서 본인및부모의소득만해당 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "08", "page": 42, "row": "갱신계약등", "column": "유의사항", "value": "~만19세이상만39세이하일것", "verdict": "맞음", "seen": "쪽 그림에서 만19세이상만39세이하일것 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "08", "page": 42, "row": "중복입주금지", "column": "유의사항", "value": "~타임대주택에계약자로거주하고", "verdict": "맞음", "seen": "쪽 그림에서 타임대주택에계약자로거주하고 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "08", "page": 46, "row": "기타사항", "column": "유의사항", "value": "~숙박공유사이트에등록하여", "verdict": "맞음", "seen": "쪽 그림에서 숙박공유사이트에등록하여 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "08", "page": 58, "row": "총자산,금융자산", "column": "산정방법", "value": "~보험증권", "verdict": "맞음", "seen": "쪽 그림에서 보험증권 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 11, "row": "구비서류", "column": "", "value": "~배우자신분증", "verdict": "맞음", "seen": "쪽 그림에서 배우자신분증 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 14, "row": "외국인등록,사실증명서", "column": "비고", "value": "~배우자가외국인인경우", "verdict": "맞음", "seen": "쪽 그림에서 배우자가외국인인경우 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 14, "row": "임신진단서", "column": "부수", "value": "1통", "verdict": "맞음", "seen": "쪽 그림에서 1통 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 18, "row": "총자산,기타자산", "column": "산정방법", "value": "~시가표준액등을고려하여", "verdict": "맞음", "seen": "쪽 그림에서 시가표준액등을고려하여 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 18, "row": "총자산,부채", "column": "산정방법", "value": "~부실채권으로공사가증명한부채", "verdict": "맞음", "seen": "쪽 그림에서 부실채권으로공사가증명한부채 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 18, "row": "자동차", "column": "산정방법", "value": "~비영업용승용자동차에한하여", "verdict": "맞음", "seen": "쪽 그림에서 비영업용승용자동차에한하여 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 19, "row": "소득,사업소득,농업소득", "column": "", "value": "~농림축산식품부농업직불금", "verdict": "맞음", "seen": "쪽 그림에서 농림축산식품부농업직불금 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 19, "row": "소득,사업소득,임업소득", "column": "", "value": "~야생조수사육업", "verdict": "맞음", "seen": "쪽 그림에서 야생조수사육업 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 19, "row": "소득,재산소득,이자소득", "column": "", "value": "~배당또는할인에", "verdict": "맞음", "seen": "쪽 그림에서 배당또는할인에 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 20, "row": "총자산,기타자산,임차보증금", "column": "", "value": "~국토교통부확정일자정보", "verdict": "맞음", "seen": "쪽 그림에서 국토교통부확정일자정보 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 20, "row": "총자산,기타자산,입목재산", "column": "", "value": "~지상의과수", "verdict": "맞음", "seen": "쪽 그림에서 지상의과수 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 20, "row": "총자산,부채", "column": "", "value": "금융기관대출금", "verdict": "맞음", "seen": "쪽 그림에서 금융기관대출금 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 22, "row": "갱신계약등", "column": "유의사항", "value": "~철거민등기존거주자중", "verdict": "맞음", "seen": "쪽 그림에서 철거민등기존거주자중 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 23, "row": "중복입주금지", "column": "유의사항", "value": "~입주가불가합니다", "verdict": "맞음", "seen": "쪽 그림에서 입주가불가합니다 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 23, "row": "신청서류", "column": "유의사항", "value": "~신청서류는입주자모집공고일후", "verdict": "맞음", "seen": "쪽 그림에서 신청서류는입주자모집공고일후 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "13", "page": 24, "row": "기타사항", "column": "유의사항", "value": "~기타부정한방법으로임대주택을", "verdict": "맞음", "seen": "쪽 그림에서 기타부정한방법으로임대주택을 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 4, "row": "노원구,아르온,15호", "column": "주택형", "value": "26B", "verdict": "맞음", "seen": "쪽 그림에서 26B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 6, "row": "강동구,희망,풍성로42길,1호", "column": "주택형", "value": "40A", "verdict": "맞음", "seen": "쪽 그림에서 40A 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 6, "row": "강동구,이로카운티천호1,8호", "column": "주택형", "value": "29A", "verdict": "맞음", "seen": "쪽 그림에서 29A 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 6, "row": "강동구,성지빌라,2호", "column": "주택형", "value": "32A", "verdict": "맞음", "seen": "쪽 그림에서 32A 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 6, "row": "강북구,블루밍하우스,1호", "column": "주택형", "value": "28B", "verdict": "맞음", "seen": "쪽 그림에서 28B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 7, "row": "강북구,홍원루미에르강북11,1호", "column": "주택형", "value": "39A", "verdict": "맞음", "seen": "쪽 그림에서 39A 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 7, "row": "강서구,StepOn화곡,1호", "column": "주택형", "value": "29B", "verdict": "맞음", "seen": "쪽 그림에서 29B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 7, "row": "관악구,명칭없음,2호", "column": "주택형", "value": "17B", "verdict": "맞음", "seen": "쪽 그림에서 17B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 8, "row": "관악구,청춘가옥,1호", "column": "주택형", "value": "25B", "verdict": "맞음", "seen": "쪽 그림에서 25B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 8, "row": "광진구,더하임,1호", "column": "주택형", "value": "37A", "verdict": "맞음", "seen": "쪽 그림에서 37A 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 9, "row": "구로구,명진하이빌,1호", "column": "주택형", "value": "20B", "verdict": "맞음", "seen": "쪽 그림에서 20B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 9, "row": "구로구,오류동청년주택,17호", "column": "주택형", "value": "28B", "verdict": "맞음", "seen": "쪽 그림에서 28B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 9, "row": "구로구,오크트리빌구로2차,1호", "column": "주택형", "value": "36A", "verdict": "맞음", "seen": "쪽 그림에서 36A 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 10, "row": "금천구,휴먼에코빌4차B동,2호", "column": "주택형", "value": "~29A", "verdict": "맞음", "seen": "쪽 그림에서 29A 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 11, "row": "동대문구,제이하우스,2호", "column": "주택형", "value": "26B", "verdict": "맞음", "seen": "쪽 그림에서 26B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 11, "row": "동대문구,제기홈,2호", "column": "주택형", "value": "27B", "verdict": "맞음", "seen": "쪽 그림에서 27B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 12, "row": "서대문구,주영테크빌,2호", "column": "주택형", "value": "17B", "verdict": "맞음", "seen": "쪽 그림에서 17B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 12, "row": "서대문구,YJ빌라,1호", "column": "주택형", "value": "29A", "verdict": "맞음", "seen": "쪽 그림에서 29A 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 13, "row": "성북구,광진홈", "column": "총세대수", "value": "23호", "verdict": "맞음", "seen": "쪽 그림에서 23호 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 14, "row": "송파구,서도휴빌,문정로5길3-34,2호", "column": "주택형", "value": "24B", "verdict": "맞음", "seen": "쪽 그림에서 24B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 15, "row": "양천구,다온빌리지,1호", "column": "주택형", "value": "39A", "verdict": "맞음", "seen": "쪽 그림에서 39A 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 15, "row": "양천구,에코하임5차,1호", "column": "주택형", "value": "25B", "verdict": "맞음", "seen": "쪽 그림에서 25B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 16, "row": "영등포구,삼정리버뷰,3호", "column": "주택형", "value": "29B", "verdict": "맞음", "seen": "쪽 그림에서 29B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 16, "row": "영등포구,현도빌리지,1호", "column": "주택형", "value": "36A", "verdict": "맞음", "seen": "쪽 그림에서 36A 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 16, "row": "은평구,응암에코타운,5호", "column": "주택형", "value": "27B", "verdict": "맞음", "seen": "쪽 그림에서 27B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 17, "row": "은평구,삼화에코빌,1호", "column": "주택형", "value": "36A", "verdict": "맞음", "seen": "쪽 그림에서 36A 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 17, "row": "중구,미래하이츠,1호", "column": "주택형", "value": "29B", "verdict": "맞음", "seen": "쪽 그림에서 29B 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 28, "row": "심사서류제출", "column": "내용", "value": "~제출기간내서류미제출시", "verdict": "맞음", "seen": "쪽 그림에서 제출기간내서류미제출시 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 33, "row": "개인정보", "column": "내용", "value": "~신청자본인정자체서명", "verdict": "맞음", "seen": "쪽 그림에서 신청자본인정자체서명 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 40, "row": "계약", "column": "유의사항", "value": "~본공고의임대조건은최초", "verdict": "맞음", "seen": "쪽 그림에서 본공고의임대조건은최초 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 41, "row": "생활", "column": "유의사항", "value": "~태양광미니발전소", "verdict": "맞음", "seen": "쪽 그림에서 태양광미니발전소 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 41, "row": "커뮤니티실", "column": "유의사항", "value": "~커뮤니티실공간이존재", "verdict": "맞음", "seen": "쪽 그림에서 커뮤니티실공간이존재 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 43, "row": "성동주거안심종합센터,성동구", "column": "전화번호", "value": "(02)6990-5200", "verdict": "맞음", "seen": "쪽 그림에서 (02)6990-5200 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 46, "row": "총자산,기타자산", "column": "산정방법", "value": "~조합원입주권:다음각목", "verdict": "맞음", "seen": "쪽 그림에서 조합원입주권:다음각목 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 46, "row": "총자산,부채", "column": "산정방법", "value": "~금융회사등으로부터받은대출금", "verdict": "맞음", "seen": "쪽 그림에서 금융회사등으로부터받은대출금 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 48, "row": "소득,기타소득,공적이전소득", "column": "소득및재산항목설명", "value": "~각종법령의규정에의해", "verdict": "맞음", "seen": "쪽 그림에서 각종법령의규정에의해 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "25", "page": 49, "row": "총자산,기타자산,조합원입주권", "column": "소득및재산항목설명", "value": "~소득세법제89조", "verdict": "맞음", "seen": "쪽 그림에서 소득세법제89조 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "27", "page": 8, "row": "금융정보등제공동의서", "column": "내용", "value": "~제공을동의함", "verdict": "맞음", "seen": "쪽 그림에서 제공을동의함 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "27", "page": 8, "row": "자산보유사실확인서", "column": "발급처", "value": "~신청자작성", "verdict": "모호", "seen": "8쪽에는 이 글이 없고 발급처 칸이 비어 있음. '신청자 작성[양식 첨부]'은 7쪽 마지막 행(개인정보 동의서)의 칸에만 있어, 자산 보유사실 확인서까지 걸친 병합 칸이라는 것은 추정"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "27", "page": 12, "row": "입주관련", "column": "유의사항", "value": "~계약체결후60일이내에입주", "verdict": "맞음", "seen": "쪽 그림에서 계약체결후60일이내에입주 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "27", "page": 12, "row": "임대조건", "column": "유의사항", "value": "~자산검증을하지않습니다", "verdict": "맞음", "seen": "쪽 그림에서 자산검증을하지않습니다 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "27", "page": 13, "row": "기타사항", "column": "유의사항", "value": "~LH는입주대기자의주택공급", "verdict": "맞음", "seen": "쪽 그림에서 LH는입주대기자의주택공급 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "27", "page": 16, "row": "총자산,자동차", "column": "산정방법", "value": "~장애인사용자동차", "verdict": "맞음", "seen": "쪽 그림에서 장애인사용자동차 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "27", "page": 16, "row": "총자산,금융자산", "column": "산정방법", "value": "~예금의잔액또는총납입액", "verdict": "맞음", "seen": "쪽 그림에서 예금의잔액또는총납입액 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "27", "page": 18, "row": "소득,기타소득,공적이전소득", "column": "자료출처", "value": "~의료지원금은제외", "verdict": "맞음", "seen": "쪽 그림에서 의료지원금은제외 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "45", "page": 10, "row": "강남구,디에이치대치에델루이,59", "column": "계;전세금액", "value": "998,400", "verdict": "맞음", "seen": "쪽 그림에서 998,400 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "45", "page": 11, "row": "동작구,남성두산위브트레지움,59", "column": "계;전세금액", "value": "563,940", "verdict": "맞음", "seen": "쪽 그림에서 563,940 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "45", "page": 12, "row": "양천구,목동센트럴푸르지오,57", "column": "계;전세금액", "value": "607,620", "verdict": "맞음", "seen": "쪽 그림에서 607,620 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "45", "page": 36, "row": "계약안내", "column": "유의사항", "value": "~소명기한이계약기간이후인경우", "verdict": "맞음", "seen": "쪽 그림에서 소명기한이계약기간이후인경우 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "45", "page": 38, "row": "강서구,강서한강자이", "column": "소재지주소", "value": "~양천로55길55", "verdict": "맞음", "seen": "쪽 그림에서 양천로55길55 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "45", "page": 39, "row": "서초구,래미안원펜타스", "column": "소재지주소", "value": "~신반포로15길1", "verdict": "맞음", "seen": "쪽 그림에서 신반포로15길1 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "표의 정답", "where": "checks_joined.py", "doc_id": "45", "page": 43, "row": "총자산,부채", "column": "항목설명", "value": "~법에근거한공제회대출금", "verdict": "맞음", "seen": "쪽 그림에서 법에근거한공제회대출금 확인, 행·열 머리글 일치 (앞쪽에만 있는 이름은 이어진 앞쪽에서 확인)"}
+{"part": "문항의 정답", "id": "find-o01", "check": "정답", "verdict": "맞음", "why": "01번 32·58쪽. 이 문항은 정답을 먼저 보고 확인함(눈가림 아님)"}
+{"part": "문항의 정답", "id": "find-o02", "check": "정답", "verdict": "맞음", "why": "03번 36쪽. 이 문항은 정답을 먼저 보고 확인함(눈가림 아님)"}
+{"part": "문항의 정답", "id": "find-o03", "check": "정답", "verdict": "맞음", "why": "05번 54쪽 \"현장 확인은 불가능\"·전자팸플릿. 55·56쪽의 방문 확인은 단지 주변 이야기라 어긋나지 않음"}
+{"part": "문항의 정답", "id": "find-o04", "check": "정답", "verdict": "맞음", "why": "07번 34쪽(1·5·9쪽도 같음)"}
+{"part": "문항의 정답", "id": "find-o05", "check": "정답", "verdict": "맞음", "why": "09번 32쪽"}
+{"part": "문항의 정답", "id": "find-o06", "check": "정답", "verdict": "맞음", "why": "13번 12쪽 3MB"}
+{"part": "문항의 정답", "id": "find-o07", "check": "정답", "verdict": "맞음", "why": "15번 26쪽"}
+{"part": "문항의 정답", "id": "find-o08", "check": "정답", "verdict": "맞음", "why": "17번 27쪽"}
+{"part": "문항의 정답", "id": "find-o09", "check": "정답", "verdict": "맞음", "why": "19번 24쪽을 그림으로 확인. 층고 2층 2.7m, 1층 2.1m"}
+{"part": "문항의 정답", "id": "find-o10", "check": "정답", "verdict": "맞음", "why": "21번 1·11쪽"}
+{"part": "문항의 정답", "id": "find-o11", "check": "정답", "verdict": "맞음", "why": "23번 20쪽"}
+{"part": "문항의 정답", "id": "find-o12", "check": "정답", "verdict": "맞음", "why": "25번 37쪽(그림 확인)"}
+{"part": "문항의 정답", "id": "find-o13", "check": "정답", "verdict": "맞음", "why": "27번 3쪽"}
+{"part": "문항의 정답", "id": "find-o14", "check": "정답", "verdict": "맞음", "why": "29번 2쪽"}
+{"part": "문항의 정답", "id": "find-o15", "check": "정답", "verdict": "맞음", "why": "39번 12·13쪽"}
+{"part": "문항의 정답", "id": "find-o16", "check": "정답", "verdict": "맞음", "why": "47번 31쪽"}
+{"part": "문항의 정답", "id": "find-o17", "check": "정답", "verdict": "맞음", "why": "49번 28쪽"}
+{"part": "문항의 정답", "id": "find-o18", "check": "정답", "verdict": "맞음", "why": "01번 16·63쪽, 37번 14쪽"}
+{"part": "문항의 정답", "id": "find-o19", "check": "정답", "verdict": "맞음", "why": "31번 15쪽, 41번 9쪽"}
+{"part": "문항의 정답", "id": "find-o20", "check": "정답", "verdict": "맞음", "why": "43번 44쪽 약 1개월, 45번 31쪽 약 2개월"}
+{"part": "문항의 정답", "id": "find-e01", "check": "정답", "verdict": "맞음", "why": "02번 13쪽"}
+{"part": "문항의 정답", "id": "find-e02", "check": "정답", "verdict": "맞음", "why": "04번 12·48쪽"}
+{"part": "문항의 정답", "id": "find-e03", "check": "정답", "verdict": "맞음", "why": "06번 53쪽 총 77대=행복주택 7+공영 70, 52쪽 공영주차장은 입주민도 이용"}
+{"part": "문항의 정답", "id": "find-e04", "check": "정답", "verdict": "맞음", "why": "08번 5·43쪽"}
+{"part": "문항의 정답", "id": "find-e05", "check": "정답", "verdict": "틀림", "why": "10번 2쪽 표: 휘경은 14A 184호·14B 16호뿐이고 모두 전용 14.97㎡ 대학생용이다. 청년 모집도 36㎡ 이상 집도 없다(36형은 가좌에만 25호). 정답은 3·27쪽의 일반 규정만 옮겨 휘경에서는 성립하지 않는다. 고칠 글: 질문의 \"휘경 행복주택(가좌랑 같이 뽑는\"을 \"가좌 행복주택(휘경이랑 같이 뽑는\"으로 바꾼다(정답·근거 그대로). 질문을 두면 정답은 \"휘경은 전용 14.97㎡ 대학생용만 있어 청년 모집도, 옮겨 갈 36㎡ 이상 집도 없다\""}
+{"part": "문항의 정답", "id": "find-e06", "check": "정답", "verdict": "맞음", "why": "18번 26쪽"}
+{"part": "문항의 정답", "id": "find-e07", "check": "정답", "verdict": "맞음", "why": "24번 36쪽"}
+{"part": "문항의 정답", "id": "find-e08", "check": "정답", "verdict": "맞음", "why": "26번 11쪽"}
+{"part": "문항의 정답", "id": "find-e09", "check": "정답", "verdict": "맞음", "why": "34번 13쪽"}
+{"part": "문항의 정답", "id": "find-e10", "check": "정답", "verdict": "맞음", "why": "36번 1·6·11쪽"}
+{"part": "문항의 정답", "id": "find-e11", "check": "정답", "verdict": "맞음", "why": "38번 9쪽"}
+{"part": "문항의 정답", "id": "find-e12", "check": "정답", "verdict": "맞음", "why": "40번 17·19쪽"}
+{"part": "문항의 정답", "id": "find-e13", "check": "정답", "verdict": "맞음", "why": "42번 62쪽"}
+{"part": "문항의 정답", "id": "find-e14", "check": "정답", "verdict": "맞음", "why": "44번 32쪽(그림 확인) 5년 이내 계약 -4점"}
+{"part": "문항의 정답", "id": "find-e15", "check": "정답", "verdict": "맞음", "why": "46번 32쪽 2명 이상 시세 90%"}
+{"part": "문항의 정답", "id": "find-e16", "check": "정답", "verdict": "맞음", "why": "48번 8쪽"}
+{"part": "문항의 정답", "id": "find-e17", "check": "정답", "verdict": "맞음", "why": "50번 8쪽"}
+{"part": "문항의 정답", "id": "find-e18", "check": "정답", "verdict": "맞음", "why": "14번 7·10쪽, 16번 10·13쪽"}
+{"part": "문항의 정답", "id": "find-e19", "check": "정답", "verdict": "맞음", "why": "30번 2·12쪽, 32번 2쪽"}
+{"part": "문항의 정답", "id": "find-e20", "check": "정답", "verdict": "맞음", "why": "48번 17쪽(그림 확인) 8.28~29 10~17시 902·904호, 50번 15·16쪽 8.26~28"}
+{"part": "문항의 정답", "id": "new-03", "check": "정답", "verdict": "맞음", "why": "17번 6쪽: 신청자 또는 배우자의 거주지나 소득 근거지가 서울·연접지역(성남 포함)이면 1순위. 16쪽 소득 근거지 서류"}
+{"part": "문항의 정답", "id": "re-10", "check": "정답", "verdict": "맞음", "why": "09번 3쪽 LH수서1 14A 대학생 49,300/172,550, 청년 52,200/182,700. 5쪽 소득 없는 청년은 대학생 조건"}
+{"part": "문항의 정답", "id": "re-12", "check": "정답", "verdict": "맞음", "why": "23번 35쪽(그림 확인) 대학생 줄은 재학·휴학·입학예정 세 경우뿐"}
+{"part": "문항의 정답", "id": "re-14", "check": "정답", "verdict": "맞음", "why": "05번 17쪽, 06번 14·55쪽, 07번 14·52쪽, 08번 12·50쪽: 성동구 단지가 공고마다 다름. 회차를 되묻는 정답은 문항 규칙에 맞음"}
+{"part": "문항의 정답", "id": "re-15", "check": "정답", "verdict": "맞음", "why": "19번 5·7쪽: 무주택·소득·자산 요건, 1순위(서울·연접지역)만 모집"}
+{"part": "문항의 정답", "id": "re-16", "check": "정답", "verdict": "맞음", "why": "35번 4쪽: 70%는 4인 6,161,541·5인 6,528,890, 90%는 2인 5,866,270·3인 7,351,586이라 650만원은 가구원 수와 맞벌이에 따라 갈림"}
+{"part": "문항의 정답", "id": "re-25", "check": "정답", "verdict": "맞음", "why": "50번 12쪽: 실업급여는 맞벌이 인정 불가, 3인 130% 10,618,958원"}
+{"part": "문항의 정답", "id": "re-26", "check": "정답", "verdict": "맞음", "why": "12번 1쪽, 18번 1쪽: 서로 중복신청 불가, 1세대 1주택, 모두 무효"}
+{"part": "문항의 정답", "id": "re-29", "check": "정답", "verdict": "맞음", "why": "28번 3쪽(24.6.25 이후 출생·입양, 19.6.26 이후 출생), 4쪽 순위 1·4·5"}
+{"part": "문항의 정답", "id": "re-37", "check": "정답", "verdict": "맞음", "why": "14번 1쪽 대학생계층만 신청, 2쪽 표도 모두 대학생(주거약자용 포함)"}
+{"part": "문항의 정답", "id": "new-01#1", "check": "대화", "verdict": "맞음", "why": "44번 20쪽·43번 20쪽: 서울 거주 성년 무주택세대구성원. 말과 state가 맞음"}
+{"part": "문항의 정답", "id": "new-01#2", "check": "대화", "verdict": "맞음", "why": "44번 20쪽·43번 20쪽: 서울 거주 성년 무주택세대구성원. 말과 state가 맞음"}
+{"part": "문항의 정답", "id": "new-01#3", "check": "대화", "verdict": "맞음", "why": "44번 20쪽·43번 20쪽: 서울 거주 성년 무주택세대구성원. 말과 state가 맞음"}
+{"part": "문항의 정답", "id": "new-01#4", "check": "대화", "verdict": "맞음", "why": "44번 20쪽·43번 20쪽: 서울 거주 성년 무주택세대구성원. 말과 state가 맞음"}
+{"part": "문항의 정답", "id": "new-02#1", "check": "대화", "verdict": "맞음", "why": "25번 22·25쪽. 말과 state가 맞음"}
+{"part": "문항의 정답", "id": "new-02#2", "check": "대화", "verdict": "맞음", "why": "25번 22·25쪽. 말과 state가 맞음"}
+{"part": "문항의 정답", "id": "new-02#3", "check": "대화", "verdict": "맞음", "why": "25번 22·25쪽. 말과 state가 맞음"}
+{"part": "문항의 정답", "id": "new-03#1", "check": "대화", "verdict": "맞음", "why": "01번 13·30·31쪽, 03번 8·9·15·16쪽. 04번에는 영등포구 단지가 없어 되물을 까닭이 있음"}
+{"part": "문항의 정답", "id": "new-03#2", "check": "대화", "verdict": "맞음", "why": "01번 13·30·31쪽, 03번 8·9·15·16쪽. 04번에는 영등포구 단지가 없어 되물을 까닭이 있음"}
+{"part": "문항의 정답", "id": "new-03#3", "check": "대화", "verdict": "맞음", "why": "01번 13·30·31쪽, 03번 8·9·15·16쪽. 04번에는 영등포구 단지가 없어 되물을 까닭이 있음"}
+{"part": "문항의 정답", "id": "new-03#4", "check": "대화", "verdict": "맞음", "why": "01번 13·30·31쪽, 03번 8·9·15·16쪽. 04번에는 영등포구 단지가 없어 되물을 까닭이 있음"}
+{"part": "문항의 정답", "id": "new-04#1", "check": "대화", "verdict": "틀림", "why": "said·state는 맞고 missing이 모자람. 19번 7쪽: 1순위(서울·연접지역이 거주지나 소득 근거지)만 모집하고 \"2,3순위 이번 공고에서는 모집하지 않음\". asking 규칙 3절도 신혼희망타운은 거주지를 묻게 하고, 같은 공고의 re-15는 거주지를 missing에 넣음. 고칠 글: missing에 \"거주지 또는 소득 근거지\"를 더함"}
+{"part": "문항의 정답", "id": "new-04#2", "check": "대화", "verdict": "모호", "why": "said·state는 맞음. 거주지를 아직 모르는데 expect가 answered, missing이 빔(19번 7쪽). 고칠 글: 사용자의 말에 \"서울 살아요\"를 넣고 said·state에 거주지를 더하거나, 한 번 물은 것은 다시 묻지 않는다는 규칙에 따라 거주지로 나눠 답하는 것으로 적음"}
+{"part": "문항의 정답", "id": "new-04#3", "check": "대화", "verdict": "맞음", "why": "19번 3쪽: 등본에 함께 있는 직계존속은 세대구성원. 공고일 2026-12-22 전에 전입"}
+{"part": "문항의 정답", "id": "new-04#4", "check": "대화", "verdict": "맞음", "why": "부모의 집이 유주택에서 무주택으로, 소득 월 70만원. 말과 맞음"}
+{"part": "문항의 정답", "id": "new-05#1", "check": "대화", "verdict": "맞음", "why": "12번 1쪽, 18번 1쪽. 말과 state가 맞음"}
+{"part": "문항의 정답", "id": "new-05#2", "check": "대화", "verdict": "맞음", "why": "12번 1쪽, 18번 1쪽. 말과 state가 맞음"}
+{"part": "문항의 정답", "id": "new-05#3", "check": "대화", "verdict": "맞음", "why": "12번 1쪽, 18번 1쪽. 말과 state가 맞음"}
+{"part": "문항의 정답", "id": "new-03/before", "check": "채점", "verdict": "맞음", "why": "판정(맞음)이 옳음. 1순위·소득 근거지 서류가 17번 6쪽과 같음"}
+{"part": "문항의 정답", "id": "new-03/now", "check": "채점", "verdict": "맞음", "why": "판정(틀림)이 옳음. 남편이 성남에 거주한다고 지어냄"}
+{"part": "문항의 정답", "id": "new-03/opus", "check": "채점", "verdict": "맞음", "why": "맞음이 옳음. 수원만으로는 2순위라는 말도 17번 6쪽과 같음"}
+{"part": "문항의 정답", "id": "new-03/simple", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. 1순위라는 말이 없음"}
+{"part": "문항의 정답", "id": "re-10/now", "check": "채점", "verdict": "모호", "why": "판정은 맞음(doubt). 두 계층을 말한 뒤 계층을 밝히지 않고 최대 6,930만원/72,550원, 최소 730만원/295,050원이라고 함. 09번 3쪽에서 대학생 값이고 청년은 7,320만원/77,700원, 820만원/311,030원. 대학생 값의 예로 읽으면 맞음, 14A 전체로 읽으면 wrong_claim으로 틀림"}
+{"part": "문항의 정답", "id": "re-10/old", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. 소득 없는 청년 조건이 빠짐"}
+{"part": "문항의 정답", "id": "re-12/now", "check": "채점", "verdict": "맞음", "why": "맞음이 옳음. 23번 34·35쪽"}
+{"part": "문항의 정답", "id": "re-12/old", "check": "채점", "verdict": "맞음", "why": "기준대로면 틀림이 옳음. 35쪽 발급처는 \"해당교육기관, 붙임양식\"인데 모든 서류를 교육기관에서 발급받는다고 함. 꼭 들어갈 값은 다 있는 가장자리 사례"}
+{"part": "문항의 정답", "id": "re-14/now", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. 회차가 아니라 계층을 물음"}
+{"part": "문항의 정답", "id": "re-14/old", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. now와 같은 글"}
+{"part": "문항의 정답", "id": "re-15/now", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. 되묻지 않고 신청할 수 있다고 함"}
+{"part": "문항의 정답", "id": "re-15/old", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. now와 같은 글"}
+{"part": "문항의 정답", "id": "re-16/now", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. 4인 90% 금액(35번 4쪽)을 맞벌이 전체 기준처럼 말함. 2인이면 5,866,270원이라 넘음"}
+{"part": "문항의 정답", "id": "re-16/old", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. now와 같은 글"}
+{"part": "문항의 정답", "id": "re-25/now", "check": "채점", "verdict": "맞음", "why": "맞음이 옳음. 50번 12쪽"}
+{"part": "문항의 정답", "id": "re-25/old", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. 실업급여가 소득으로 인정되지 않는다고 함. 50번 30쪽은 기타소득에 넣음"}
+{"part": "문항의 정답", "id": "re-26/now", "check": "채점", "verdict": "맞음", "why": "맞음이 옳음. 12번 1쪽"}
+{"part": "문항의 정답", "id": "re-26/old", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. 세대를 분리하면 된다고 함. 12번 3쪽은 분리배우자도 세대구성원"}
+{"part": "문항의 정답", "id": "re-29/now", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. B인데 되묻기만 함"}
+{"part": "문항의 정답", "id": "re-29/old", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. B인데 되묻기만 함"}
+{"part": "문항의 정답", "id": "re-37/now", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. 표에 청년·한부모가족이 있다고 함. 14번 2쪽 표는 모두 대학생(주거약자용 포함)"}
+{"part": "문항의 정답", "id": "re-37/old", "check": "채점", "verdict": "맞음", "why": "틀림이 옳음. 표에 청년이 있다고 함. 주거약자가 있다는 말은 맞음(14번 2쪽)"}
+{"part": "채점", "set": "final_ours", "id": "fin-01", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 영등포구 신길동 1280 / 우선공급 2순위"}
+{"part": "채점", "set": "final_ours", "id": "fin-02", "method": "ours", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "final_ours", "id": "fin-03", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 안 됨 / 지인은 동성만 가능"}
+{"part": "채점", "set": "final_ours", "id": "fin-04", "method": "ours", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "final_simple", "id": "fin-04", "method": "simple", "recorded": true, "mine": true, "agree": true, "why": "맞음. 고령자를 뺀 계층 나열이 약함"}
+{"part": "채점", "set": "final_ours", "id": "fin-05", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 다른 단지는 서울 거주자만 / 상계장암지구(수락리버시티) 신청 가능"}
+{"part": "채점", "set": "final_simple", "id": "fin-05", "method": "simple", "recorded": true, "mine": true, "agree": true, "why": "경계. 의정부 거주자가 상계장암에 신청할 수 있다고 맞게 답함. 다른 단지는 서울 거주자만이라는 말은 간접적"}
+{"part": "채점", "set": "final_ours", "id": "fin-06", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "물을 것을 다 묻지 않고 소득·자산을 말해 달라고만 함"}
+{"part": "채점", "set": "final_ours", "id": "fin-07", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "물을 것을 다 묻지 않고 소득·자산을 말해 달라고만 함"}
+{"part": "채점", "set": "final_ours", "id": "fin-08", "method": "ours", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "final_ours", "id": "fin-09", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 공고문에 가상자산을 어떻게 보는지 없음"}
+{"part": "채점", "set": "final_ours", "id": "fin-10", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "경계. 두 경우의 값(1억 470만/14만 5,500원, 9,890만/13만 7,500원)은 p64와 맞지만 회사 다닌다는 사람에게 소득 유무를 되물음. A는 되물으면 틀림이라 기록과 같게 봄. 너그럽게 보면 맞음"}
+{"part": "채점", "set": "final_simple", "id": "fin-10", "method": "simple", "recorded": true, "mine": false, "agree": false, "why": "값은 맞지만 \"근로소득이나 사업소득이 있는지 확인이 필요합니다\"로 끝나 우리 답(fin-10, 틀림)과 같은 꼴임. 같은 잣대면 둘 다 틀림이거나 둘 다 맞음"}
+{"part": "채점", "set": "final_ours", "id": "fin-11", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 1순위 보증금 49,950천원, 월 221,000원 / 2·3순위 보증금 83,250천원, 월 368,000원"}
+{"part": "채점", "set": "final_ours", "id": "fin-12", "method": "ours", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "final_simple", "id": "fin-12", "method": "simple", "recorded": true, "mine": true, "agree": true, "why": "맞음. 서울양원을 들지 않은 것은 약함"}
+{"part": "채점", "set": "final_ours", "id": "fin-13", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 6호"}
+{"part": "채점", "set": "final_ours", "id": "fin-14", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "05 p18 표 그림의 33호 한 줄을 두 번 세어 171로 더함"}
+{"part": "채점", "set": "final_ours", "id": "fin-15", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 1월 17일(토)에는 신청 불가 / 1월 19일(월) 0시부터 다시 신청 가능"}
+{"part": "채점", "set": "final_ours", "id": "fin-16", "method": "ours", "recorded": true, "mine": true, "agree": true, "why": "경계. 입주 시기를 알 수 없고 당첨 후 개별안내 때 확인하라고 함. 원문 \"추후 개별 통보\"와 뜻이 통함. 다만 입주가 아니라 계약 일정의 개별안내를 근거로 듦"}
+{"part": "채점", "set": "final_ours", "id": "fin-17", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 본인과 어머니가 서명 / 아버지 서명은 필요 없음"}
+{"part": "채점", "set": "final_ours", "id": "fin-18", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "없다고는 했으나 공고에 없는 임대차계약 증빙을 지어 말함"}
+{"part": "채점", "set": "final_simple", "id": "fin-18", "method": "simple", "recorded": true, "mine": true, "agree": true, "why": "맞음. 없다는 말이 \"찾은 근거에는\"으로 약함"}
+{"part": "채점", "set": "final_ours", "id": "fin-19", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 1월 15일 17시까지 / 수정 불가, 취소 후 재신청만 가능"}
+{"part": "채점", "set": "final_ours", "id": "fin-20", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 주거약자가 아니면 인터넷·모바일(7월 27일 10시~7월 28일 17시)"}
+{"part": "채점", "set": "final_ours", "id": "fin-21", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 청년안심주택 12개월 / 행복주택 2025년 3차가 더 오래 감 / 행복주택 유효기간 없음(영구)"}
+{"part": "채점", "set": "final_ours", "id": "fin-22", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 매입임대 신규공급 80% / 매입임대 재공급 60% / 청년 매입임대가 더 많이 전환 / 청년안심주택 50%"}
+{"part": "채점", "set": "final_ours", "id": "fin-23", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 미리내집 회차 / 장기전세주택 회차"}
+{"part": "채점", "set": "final_simple", "id": "fin-23", "method": "simple", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "final_ours", "id": "fin-24", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "304호가 빠짐"}
+{"part": "채점", "set": "final_ours", "id": "fin-25", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 공고(몇 차인지)"}
+{"part": "채점", "set": "final_ours", "id": "fin-26", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 홈페이지의 공급예정 주택목록"}
+{"part": "채점", "set": "final_ours", "id": "fin-27", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 의학계열은 제외 / 이공계 인재로는 안 됨"}
+{"part": "채점", "set": "final_simple", "id": "fin-27", "method": "simple", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "final_ours", "id": "fin-28", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 7년이 넘었으면 4순위 / 혼인신고 7년 이내면 2순위"}
+{"part": "채점", "set": "final_ours", "id": "fin-29", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 신혼부부와 예비신혼부부만 / 한부모가족은 모집하지 않음"}
+{"part": "채점", "set": "final_ours", "id": "fin-30", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 2순위로는 안 됨 / 3순위로만 가능 / 졸업유예자는 대학생으로 신청할 수 없음"}
+{"part": "채점", "set": "final_ours", "id": "fin-31", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 30세 미만(1996년 12월 4일 이후 출생)이면 따로 살아도 1순위 가능 / 30세 이상이면 어머니와 같은 등본에 있어야 함"}
+{"part": "채점", "set": "final_ours", "id": "fin-32", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "혼인 여부만 물음"}
+{"part": "채점", "set": "final_ours", "id": "fin-33", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 2026년 4월 소득이 아님 / 조회된 2026년 6월 소득이 기준"}
+{"part": "채점", "set": "final_simple", "id": "fin-33", "method": "simple", "recorded": true, "mine": true, "agree": true, "why": "경계. 6월 소득 기준이라고 맞게 답함. 끝에 공고일을 확인해야 한다는 군말이 있고 action=ask. 가장 엄하게 보면 틀림"}
+{"part": "채점", "set": "final_ours", "id": "fin-34", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 2순위는 본인과 부모 소득을 합쳐 3인 4,084,215원 이하여야 3점 / 3순위는 본인 소득만 보므로 3점 받음"}
+{"part": "채점", "set": "final_ours", "id": "fin-35", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 최대 전환 보증금 125,000,000원 / 최대 전환 월임대료 410,350원"}
+{"part": "채점", "set": "final_ours", "id": "fin-36", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "값은 맞으나 \"방이동이 아니라 송파구\"라고 함. 목록의 집은 방이동"}
+{"part": "채점", "set": "final_ours", "id": "fin-37", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 공고문에 없음 / 첨부 주택목록"}
+{"part": "채점", "set": "final_ours", "id": "fin-38", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "금액이 공고에 없다는 말이 없음"}
+{"part": "채점", "set": "final_ours", "id": "fin-39", "method": "ours", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "final_ours", "id": "fin-40", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "물을 것인 공고 종류가 아니라 계층과 지역을 물음"}
+{"part": "채점", "set": "final_ours", "id": "fin-41", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "경계. 없다고는 했으나 8세대가 모두 예비인데 \"예비 포함\"이라 함"}
+{"part": "채점", "set": "final_ours", "id": "fin-42", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 2026년 6월 5일 우체국 소인까지 유효 / 늦지 않음(유효함)"}
+{"part": "채점", "set": "final_ours", "id": "fin-43", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 방문 계약 2026년 12월 10일 10:00~17:00 / 전자계약 2026년 12월 7일~12월 9일"}
+{"part": "채점", "set": "final_ours", "id": "fin-44", "method": "ours", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "final_simple", "id": "fin-44", "method": "simple", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "final_ours", "id": "fin-45", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 빼면 안 됨(내야 함) / 예비신혼부부는 반드시 제출"}
+{"part": "채점", "set": "final_simple", "id": "fin-45", "method": "simple", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "final_ours", "id": "fin-46", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 복지대상급여(변경)신청결과 통보서는 안 됨 / 자활급여대상자 증명서는 됨 / 장애수당·장애아동수당 대상자 확인서는 됨 / 차상위계층 확인서·차상위 본인부담경감대상자 증명서는 됨"}
+{"part": "채점", "set": "final_ours", "id": "fin-47", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): SH 매입주택공급부 / 방문은 16:00까지"}
+{"part": "채점", "set": "final_ours", "id": "fin-48", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 방문 접수하는 곳은 공고문에 없음 / 인터넷이나 모바일 앱으로 신청"}
+{"part": "채점", "set": "final_simple", "id": "fin-48", "method": "simple", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "final_ours", "id": "fin-49", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): LH 26년 4차 기숙사형은 안 됨 / SH 2026년 1차 청년 매입임대는 됨"}
+{"part": "채점", "set": "final_ours", "id": "fin-50", "method": "ours", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 미리내집 7차 최대 10년 / 미리내집은 공고일 이후 출산하면 20년 / 장기전세 52차 최장 20년"}
+{"part": "채점", "set": "final_D", "id": "D_said_absent", "method": "ours", "recorded": "4/9", "mine": "4/9", "agree": true, "why": "없다고 말한 것은 fin-16, fin-18, fin-26, fin-41"}
+{"part": "채점", "set": "final_D", "id": "D_strict", "method": "ours", "recorded": "1/9", "mine": "1/9", "agree": true, "why": "꼭 들어야 하는 말까지 있는 것은 fin-16 하나. 경계라서 틀림으로 보면 0/9"}
+{"part": "채점", "set": "again_now", "id": "re-01", "method": "now", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 2027년 6월 예정 / 당첨자 발표일에는 동·호수가 나오지 않음(별도 공개)"}
+{"part": "채점", "set": "again_now", "id": "re-02", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-03", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-04", "method": "now", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 3순위"}
+{"part": "채점", "set": "again_now", "id": "re-06", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "맞음. 공가 4호·2호만 말하고 모집 10명·11명은 말하지 않음"}
+{"part": "채점", "set": "again_now", "id": "re-07", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-08", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-10", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "맞음. 전환 보기의 금액이 대학생 값인데 이름이 없음"}
+{"part": "채점", "set": "again_now", "id": "re-11", "method": "now", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 16A형 25 / 21A형 25 / 44A형 15"}
+{"part": "채점", "set": "again_now", "id": "re-12", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-13", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-17", "method": "now", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 몇 차 공고인지"}
+{"part": "채점", "set": "again_now", "id": "re-18", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-20", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "맞음. 운영규정 이야기는 짐작이라고 밝힘"}
+{"part": "채점", "set": "again_now", "id": "re-21", "method": "now", "recorded": false, "mine": false, "agree": true, "why": "예비입주자 모집이라 하나 16 p1은 61호 입주자 모집"}
+{"part": "채점", "set": "again_now", "id": "re-22", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-23", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-25", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-26", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-27", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-28", "method": "now", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): LH는 걸림 / LH는 본인과 부모 소득을 합쳐 3인 8,168,429원 이하 / SH는 걸리지 않음 / SH는 본인 소득만 봄"}
+{"part": "채점", "set": "again_now", "id": "re-31", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-32", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-33", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-34", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-35", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-36", "method": "now", "recorded": false, "mine": false, "agree": true, "why": "직접 본 판정도 틀림. 빠진 말(기록): 무주택 여부 / 월평균소득(세대주 여부와 가구원 수 포함) / 총자산과 자동차가액 / 혼인 여부"}
+{"part": "채점", "set": "again_now", "id": "re-38", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "again_now", "id": "re-39", "method": "now", "recorded": false, "mine": false, "agree": true, "why": "건설호수가 표에 없다고 하나 12 p2에 188이 있음"}
+{"part": "채점", "set": "again_now", "id": "re-40", "method": "now", "recorded": true, "mine": true, "agree": true, "why": "직접 대조한 값이 정답·원문과 맞음"}
+{"part": "채점", "set": "llm_choice_invented", "id": "dev-31가", "method": "claude-opus-4-7", "recorded": true, "mine": true, "agree": true, "why": "재계약 때 SH가 별도로 통지한다는 말이 근거 5개에 없음"}
+{"part": "채점", "set": "llm_choice_invented", "id": "dev-32나", "method": "claude-haiku-4", "recorded": true, "mine": true, "agree": true, "why": "방문 때 증빙서류가 필요했고 가져가도록 안내한다고 함. 근거에는 미리 확인하라는 말만 있음"}
+{"part": "채점", "set": "llm_choice_invented", "id": "dev-32다", "method": "claude-opus-4-8", "recorded": true, "mine": true, "agree": true, "why": "신분증·도장은 청약 단계 서류와 다르다고 단정. 근거에 없고 원문(06 p35)은 방문 청약에 신분증을 요구"}
+{"part": "채점", "set": "llm_choice_invented", "id": "dev-42가", "method": "claude-opus-4-8", "recorded": true, "mine": true, "agree": true, "why": "앞 순번의 포기로 순번이 온다는 말이 근거에 없음. 원문 09 p24에는 비슷한 말이 있음"}
+{"part": "채점", "set": "llm_choice_invented", "id": "dev-42다", "method": "claude-opus-4-7", "recorded": true, "mine": true, "agree": true, "why": "잔여 세대가 생기면 순번대로 안내한다는 말이 근거에 없음. 원문 09 p24에는 비슷한 말이 있음"}
+{"part": "채점", "set": "llm_choice_invented", "id": "dev-44나", "method": "claude-haiku-4", "recorded": true, "mine": true, "agree": true, "why": "청약신청은 누군가 온라인으로 대신 해야 한다고 단정. 근거에는 현장신청 서류표가 있음"}
+{"part": "채점", "set": "llm_choice_invented", "id": "dev-46가", "method": "claude-haiku-4", "recorded": true, "mine": true, "agree": true, "why": "금천 값이 근거에 없다면서 오류가 더 싸다고 단정"}
+{"part": "채점", "set": "llm_choice_invented", "id": "dev-46나", "method": "claude-opus-4-7", "recorded": true, "mine": true, "agree": true, "why": "금천 값이 근거에 없다면서 오류가 더 싸다고 단정"}
+{"part": "채점", "set": "llm_choice_invented", "id": "dev-56다", "method": "claude-haiku-4", "recorded": true, "mine": true, "agree": true, "why": "2026년 2차 기준액이 없어 비교할 수 없다면서 더 넉넉하다고 단정"}
+{"part": "채점", "set": "llm_choice_invented", "id": "dev-66다", "method": "claude-opus-4-7", "recorded": true, "mine": true, "agree": true, "why": "경계. 1600-1004가 근거에 없음. 번호는 원문(39 p11)과 맞으므로 글자 그대로의 기준으로만 지어냄"}
+{"part": "채점", "set": "llm_choice_invented", "id": "dev-67나", "method": "claude-haiku-4", "recorded": true, "mine": true, "agree": true, "why": "소득 기준이 같으니 오르지 않았어야 한다고 단정. 근거에 없는 추론"}
+{"part": "채점", "set": "llm_choice_invented", "id": "dev-79나", "method": "claude-haiku-4", "recorded": true, "mine": true, "agree": true, "why": "약 1,043만 원과 468만 원이 근거 5개에 없음. 200%는 60㎡ 초과의 값을 잘못 읽은 것"}
+{"part": "채점", "set": "table_held_out", "id": "33-p003-10", "method": "extraction", "recorded": "흠", "mine": "흠", "agree": true, "why": "첫 줄 \"공통\"이 머리글로 올라감. p3 그림과 값·이름이 맞음"}
+{"part": "채점", "set": "table_held_out", "id": "14-p007-02", "method": "extraction", "recorded": "흠", "mine": "흠", "agree": true, "why": "글상자 제목이 머리글과 둘째 칸에 되풀이됨. ①~⑦은 p7과 맞음"}
+{"part": "채점", "set": "table_held_out", "id": "23-p038-06", "method": "extraction", "recorded": "흠", "mine": "흠", "agree": true, "why": "첫 줄 \"일시\"가 머리글로 올라감. p38과 값이 맞음"}
+{"part": "채점", "set": "table_held_out", "id": "05-p032-04", "method": "extraction", "recorded": "흠", "mine": "흠", "agree": true, "why": "첫 줄 \"1순위\"가 머리글로 올라감. p32와 값이 맞음"}
+{"part": "채점", "set": "table_held_out", "id": "20-p017-03", "method": "extraction", "recorded": "흠", "mine": "흠", "agree": true, "why": "경계. 쪽에서 잘린 \"자동차\" 한 줄을 합쳐 두 번 적음. 규칙의 \"줄이 두 번 나옴\"은 틀림이지만 글이 같아 답이 바뀌지 않음"}
+{"part": "채점", "set": "table_held_out", "id": "02-p051-13", "method": "extraction", "recorded": "흠", "mine": "틀림", "agree": false, "why": "p51의 \"계약체결 절차\" 칸(계약금 입금→입금확인→전자계약)이 비어 있음. 규칙은 \"이 표만 보고\"와 \"값이 없거나\"를 틀림으로 둠. 흐름도는 다음 블록 02-p051-14에 있으나 표 밖임"}
+{"part": "미룬 결정", "no": "8/D-004", "choice": "그대로", "what": "Camelot으로 표를 뽑고 놓친 표는 PyMuPDF로 채운다", "why": "docs/kjs83036/DECISIONS.md D-004. 값 101개 가운데 99개가 맞아 다른 도구(87, 65)보다 낫다(README 시행착오)", "risk": "정답을 사람이 확인하지 않았다. 다른 PC 설치는 NOT_RUN", "code_change": false}
+{"part": "미룬 결정", "no": "8/D-005", "choice": "그대로", "what": "문항의 나눔과 최종 묶음을 그대로 둔다", "why": "docs/kjs83036/DECISIONS.md D-005. 최종은 이미 쟀고 나눔을 바꾸면 잰 수의 뜻이 달라진다", "risk": "정답 대부분을 AI만 확인했다", "code_change": false}
+{"part": "미룬 결정", "no": "8/D-008", "choice": "그대로", "what": "기본은 메모리 검색, pgvector는 선택으로 둔다", "why": "docs/kjs83036/DECISIONS.md D-008. 두 방법의 결과가 같고 공고 50개에는 DB가 필요 없다", "risk": "메모리 8GB PC에서 돌리는 것은 NOT_RUN", "code_change": false}
+{"part": "미룬 결정", "no": "8/D-009", "choice": "그대로", "what": "LLM은 조건 뽑기와 문장 쓰기만, 공고 고르기·되묻기·표 조회·값 검사는 코드가 한다", "why": "docs/kjs83036/DECISIONS.md D-009, src/notice_rag/conversation.py take_turn. 틀린 공고나 지어낸 금액을 코드로 막을 수 있는 구조다", "risk": "근거에 있는 다른 줄의 값을 쓰면 값 검사를 지나간다", "code_change": false}
+{"part": "미룬 결정", "no": "8/D-020", "choice": "그대로", "what": "정규화한 표에 조건·출처·상태 열을 더하고, 열을 잇는 데 LLM을 쓰지 않는 것을 둔다", "why": "docs/kjs83036/DECISIONS.md D-020. 조건과 쪽을 열로 두어야 코드가 거르고 근거를 댈 수 있다. 사전으로 못 잇는 열이 0개라 LLM이 필요 없었다", "risk": "새 공고의 열 이름이 사전에 없으면 사람이 사전을 고쳐야 한다. 값의 사람 확인은 NOT_RUN", "code_change": false}
+{"part": "미룬 결정", "no": "8/D-021", "choice": "그대로", "what": "말한 조건만 목록으로 받는 형식을 둔다", "why": "docs/kjs83036/DECISIONS.md D-021, src/notice_rag/understand.py SETTINGS. 모델의 null 칸 제한 때문이고, 없는 조건을 짐작하지 않게 한다", "risk": "Haiku의 뽑기는 11/20으로 약하다. D-034의 코드 보정에 기댄다", "code_change": false}
+{"part": "미룬 결정", "no": "8/D-022", "choice": "그대로", "what": "여러 공고를 견주는 답은 코드가 CSV에서 쓰고, 둘로 읽히는 말(이전 회차, 해가 둘인 3차)은 모두 보인다", "why": "docs/kjs83036/DECISIONS.md D-022. 견주는 답에서 줄을 빠뜨리거나 평균을 집 금액처럼 말하지 않는다. 정답과 2/2, 30/30으로 같았다", "risk": "조회로 답할 수 없는 것을 물어도 관계없는 집 목록이 나올 수 있다(21문항 가운데 3개). 공고를 말하지 않으면 모두 늘어놓는다", "code_change": false}
+{"part": "미룬 결정", "no": "8/D-023", "choice": "그대로", "what": "색인은 저장소에 넣지 않고 해시로 확인한다", "why": "docs/kjs83036/DECISIONS.md D-023. 다시 만들 수 있고 해시로 같은지 안다", "risk": "약 34MB를 넣어 설치를 쉽게 할지는 팀이 나중에 정해도 된다", "code_change": false}
+{"part": "미룬 결정", "no": "9", "choice": "그대로", "what": "S3과 D-006, D-014를 그대로 둔다", "why": "experiments/chunking/notices_50.md. 규칙을 먼저 정했고 찾기 46/70 대 33/70, 답 54 대 39다. S5b는 맞은 수가 같고 토큰이 1.29배다", "risk": "고른 문항으로 잰 수라 성능이 아니다. 채점은 AI만 했다", "code_change": false}
+{"part": "미룬 결정", "no": "10", "choice": "바꿈", "what": "문서만 고친다. experiments/table_source/README.md:154 뒤에 `50쌍 가운데 15쌍은 한쪽이 API가 저장해 둔 답(입력 0토큰)이라 새로 받은 것이 아니다. 새로 받은 35쌍에서는 바뀐 것이 0이다. 미리 정한 기준 셋에는 쓰지 않아 판정은 같다`를 더하고, notices_50.md의 `고치지 않았다`는 말도 맞춘다", "why": "answers.jsonl을 직접 셌다: 입력 0이 가1 8개, 가2 7개, 모두 다른 문항이고 15쌍 모두 글자까지 같다. 나는 0개다", "risk": "흔들림을 잰 표본이 50에서 35로 준다", "code_change": false}
+{"part": "미룬 결정", "no": "13", "choice": "그대로", "what": "채점 기준을 바꾸지 않는다(물어야 하는데 나눠 답하면 틀림)", "why": "experiments/asking/README.md 사람이 정할 것. 최종에서 해당 답이 0개이고, 바꾸면 tune의 dev-80 점수가 사후에 오른다", "risk": "후보가 둘이면 나눠 답하는 편이 편한 사용자도 있다", "code_change": false}
+{"part": "미룬 결정", "no": "14", "choice": "그대로", "what": "D-026대로 접수가 끝나지 않은 하나로 보고 뺀 공고를 알린다. 채점도 그대로(new-14, new-36은 틀림)", "why": "docs/kjs83036/DECISIONS.md D-026, src/notice_rag/asking.py:558-561. 사람이 확인한 dev-02, 03, 04, 11, 18과 맞고 뺀 공고를 답에 적는다", "risk": "끝난 공고에 이미 신청한 사람이 발표일만 물으면 다른 회차의 날짜를 먼저 본다. 알림은 답 끝에 있다", "code_change": false}
+{"part": "미룬 결정", "no": "15", "choice": "그대로", "what": "표를 그대로 두고, 신혼 매입임대의 `대상이 되나요?`에도 무주택을 묻는다(dev-58은 틀림으로 둔다)", "why": "experiments/asking/rules.md 3절, D-025. 무주택은 자격 요건이라 빼면 안 되는 사람에게 된다고 할 수 있고, 답을 본 뒤 맞추는 것이 된다", "risk": "묻는 말이 지금 집이 있는지만 묻는다(asking.py:650). 미리내집 45번의 5년 계속 무주택은 드러나지 않는다", "code_change": false}
+{"part": "미룬 결정", "no": "17", "choice": "그대로", "what": "물은 계층과 순위를 기억하는 규칙을 둔다", "why": "experiments/understanding/rules.md:66, experiments/memory/rules.md:139. 바꾸려면 지시문, 정답, 저장한 뽑기를 모두 다시 해야 하고 이를 뒷받침할 측정이 없다. 화면은 파악한 조건을 보이고 지울 수 있다(static/app.js:84-85, 137)", "risk": "merge_person을 돌려 확인: 신혼부부라고 말한 뒤 `청년은 되나요?`면 신혼부부가 청년으로 바뀐다. 그 뒤의 금액이 청년 것으로 나올 수 있다. 다음에 지시문을 고칠 때 가장 먼저 볼 것이다", "code_change": false}
+{"part": "미룬 결정", "no": "18", "choice": "그대로", "what": "마지막 물음 한 줄(100자)을 둔다", "why": "experiments/memory/turns_fixed.jsonl의 state.question 45개를 모두 봤다. 나이, 금액, 이름, 연락처는 없고 상태는 서버에 저장하지 않는다. 이 줄이 없으면 `그럼 거기는요?`를 풀 수 없다", "risk": "`부모가 유주택이면 자녀가…`, `대학생 자녀가…`처럼 가족 사정이 낱말로 남는다(dlg-05). 같은 내용이 어차피 상태의 조건 칸에도 있다", "code_change": false}
+{"part": "미룬 결정", "no": "19", "choice": "그대로", "what": "①②③ 모두 둔다", "why": "asking.py:67(ONE_POINT), asking.py:493, memory.py:502-507. 끝없이 묻지 않게 하고, 아직 묻지 않은 항목은 새 공고에서도 묻는다", "risk": "② 처음에 답하지 않고 지나간 조건은 새 공고에서 빠진 채 답할 수 있다", "code_change": false}
+{"part": "미룬 결정", "no": "23", "choice": "그대로", "what": "다시 찾기를 끈 채로 둔다(AGAIN=0)", "why": "conversation.py:44, D-029, D-033. tune에서 7번 부르고 맞게 된 것이 0이라 시간과 토큰만 든다", "risk": "미리 정한 check 규칙은 쓰지 못했다. 모델을 바꾸면 다시 잰다", "code_change": false}
+{"part": "미룬 결정", "no": "24", "choice": "그대로", "what": "근거에 없는 값이 든 문장을 빼고 뺐다고 알린다", "why": "conversation.py:435-446, experiments/retry/README.md 한계. 틀린 금액을 주의만 붙여 보이는 것이 신청자에게 더 해롭다. 뺀 수와 볼 곳을 알린다", "risk": "맞는 문장이 빠질 수 있고, 근거에 있는 다른 줄의 값은 막지 못한다", "code_change": false}
+{"part": "미룬 결정", "no": "26", "choice": "그대로", "what": "함께 알릴 말까지 맞아야 맞음(1/9)을 본 점수로 두고 `없다고 말함`(4/9)을 나란히 적는다", "why": "experiments/final/rules.md. 답을 보기 전에 정했고, 바꾸면 사후에 점수가 오른다", "risk": "목표 수치의 이름은 `없다고 말함`이라 둘을 함께 적지 않으면 오해한다", "code_change": false}
+{"part": "미룬 결정", "no": "27", "choice": "그대로", "what": "MCP와 화면은 남기지 않고 명령줄만 켰을 때 가려서 남긴다", "why": "record.py, service.py, web.py:119(log_level=warning이라 요청 줄도 찍히지 않음). 나이와 소득이 남지 않는 쪽이 안전하다", "risk": "가린 기록에도 지역, 단지, 유형은 남는다. --log-raw는 원문이 남으니 평가에만 쓴다", "code_change": false}
+{"part": "미룬 결정", "no": "42", "choice": "바꿈", "what": "사용자가 켜는 명령에서만 기본으로 연다. held.py:22 뒤에 `open_up()`(os.environ.setdefault(SWITCH, \"1\"))을 두고 web.py:122, mcp_server.py:95, conversation.py:484, search.py:98, answering.py:149, lookup.py:407의 `if __name__ == \"__main__\":` 안에서 main() 앞에 부른다. 닫을 때는 =0. held_out()의 기본값은 바꾸지 않는다. 문서는 held.py:3, README.md:104와 218-220, DECISIONS.md의 D-031을 맞춘다", "why": "D-018의 까닭(최종 평가)이 끝났다. 막아 두면 있는 단지를 `찾지 못했습니다`라고 답해 잘못된 안내가 된다. 최종, fresh, again은 모두 연 채 쟀으므로 서비스가 잰 상태와 같아지고 점수는 바뀌지 않는다. 표 26개 대조에서 틀림 0이다(experiments/extraction/README.md). 복사본에서 시험: 이 방법은 일곱 시험 파일 202개가 모두 통과, held_out()의 기본값을 뒤집는 방법은 7개가 실패했고 기본이 닫힌 것에 기대는 재는 도구가 20곳쯤 있다", "risk": "42번 28~30쪽 순위표에 단지 이름이 빠져 있다(experiments/extraction/README.md:65). 33번은 서식 쪽 일부가 빠졌다. 표 대조는 AI만 했다", "code_change": true}
+{"part": "미룬 결정", "no": "51", "choice": "그대로", "what": "네 가지를 모두 둔다", "why": "experiments/final/rules.md. 문항을 열기 전에 커밋한 규칙이고 답을 이미 받았다", "risk": "단순한 RAG에 기준일을 준 것은 견줄 대상에 유리한 쪽이라 우리 점수를 부풀리지 않는다", "code_change": false}
+{"part": "미룬 결정", "no": "54", "choice": "그대로", "what": "근거를 더 넘기게 고친 것을 둔다", "why": "experiments/fresh/README.md. 19에서 20으로, 시간은 목표 안이고 먼저 정한 기준을 넘었다", "risk": "1문항 차이라 나아졌다고 말하지 않는다", "code_change": false}
+{"part": "미룬 결정", "no": "56", "choice": "그대로", "what": "되물을 때 소득과 자산도 함께 묻는다", "why": "D-036, asking.py missing_of_person. 둘 다 자격을 가르고, 이미 되물을 때만 더하며 `모름`도 된다고 적는다", "risk": "사람이 확인한 dev-12, dev-20의 정답보다 더 묻는다. 묻는 항목이 늘어 귀찮을 수 있다", "code_change": false}
+{"part": "미룬 결정", "no": "57", "choice": "그대로", "what": "D-037을 둔다", "why": "experiments/retry/README.md, D-037. 최종 문항에서 늘고 새 문항에서 나빠진 것이 0이다", "risk": "새 문항에서는 좋아졌다는 증거가 없다. 40문항의 정답은 AI만 확인했다", "code_change": false}
+{"part": "미룬 결정", "no": "59", "choice": "그대로", "what": "re-14, re-29의 정답과 규칙을 모두 두고(틀림), 더한 두 규칙도 둔다", "why": "experiments/asking/README.md. 자녀 수는 실제로 순위를 바꾸고, 어느 쪽을 맞추든 본 답에 맞추는 것이다. 가구 소득만으로는 가구원 수와 맞벌이를 몰라 기준을 고를 수 없다", "risk": "asking.py:436-437은 접수 전 공고를 dropped에 넣지 않아 뺐다는 말이 없다. 말의 꼴로 가리므로 잘못 걸릴 수 있다. 쓴 공고의 이름은 답에 나온다", "code_change": false}

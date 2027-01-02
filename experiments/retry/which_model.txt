@@ -1,0 +1,6 @@
+고친 뒤의 tune (which_model.py)
+claude-opus-4-8로 센 수와 같음: 33개 dev-21, dev-22, dev-23, dev-23, dev-27, dev-29, dev-31, dev-31, dev-32, dev-37, dev-38, dev-39, dev-42, dev-42, dev-43, dev-44, dev-45, dev-45, dev-47, dev-51, dev-53, dev-53, dev-54, dev-54, dev-55, dev-56, dev-64, dev-66, dev-66, dev-68, dev-69, dev-72, dev-73
+claude-opus-4-8로 센 수와 다름: 6개 dev-73, dev-74, dev-75, dev-77, dev-78, dev-79
+
+고치기 전의 tune (which_model_before.py)
+고치기 전의 답 31개 가운데 claude-opus-4-8로 센 수와 같음 31개, 다름 0개

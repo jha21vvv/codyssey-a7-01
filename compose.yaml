@@ -1,0 +1,20 @@
+# 청크와 벡터를 두는 PostgreSQL + pgvector (D-008). 이 PC에서만 접속할 수 있다.
+# 비밀번호는 저장소에 적지 않는다. 켜기 전에 환경 변수 PGPASSWORD를 정한다. 5432 포트를 이미 쓰면 PGPORT를 바꾼다.
+# 데이터는 Docker 볼륨에 있다. 지우려면 docker compose down -v. 청크와 벡터 파일에서 언제든 다시 만든다.
+name: notice-rag
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg17
+    environment:
+      POSTGRES_USER: notice
+      POSTGRES_DB: notice
+      POSTGRES_PASSWORD: ${PGPASSWORD:?환경 변수 PGPASSWORD를 먼저 정하세요}
+    ports: ["127.0.0.1:${PGPORT:-5432}:5432"]
+    volumes: ["db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "notice", "-d", "notice"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  db:

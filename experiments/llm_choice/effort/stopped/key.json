@@ -1,0 +1,143 @@
+{
+ "dev-21": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-22": {
+  "가": "low",
+  "나": "medium"
+ },
+ "dev-23": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-27": {
+  "가": "low",
+  "나": "medium"
+ },
+ "dev-29": {
+  "가": "planted",
+  "나": "low",
+  "다": "medium"
+ },
+ "dev-31": {
+  "가": "low",
+  "나": "medium"
+ },
+ "dev-32": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-37": {
+  "가": "low",
+  "나": "medium"
+ },
+ "dev-38": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-39": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-42": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-43": {
+  "가": "planted",
+  "나": "medium",
+  "다": "low"
+ },
+ "dev-44": {
+  "가": "low",
+  "나": "medium"
+ },
+ "dev-45": {
+  "가": "low",
+  "나": "medium"
+ },
+ "dev-46": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-47": {
+  "가": "medium",
+  "나": "low",
+  "다": "planted"
+ },
+ "dev-51": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-53": {
+  "가": "low",
+  "나": "medium"
+ },
+ "dev-54": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-55": {
+  "가": "low",
+  "나": "medium"
+ },
+ "dev-56": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-64": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-66": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-67": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-68": {
+  "가": "medium",
+  "나": "planted",
+  "다": "low"
+ },
+ "dev-69": {
+  "가": "low",
+  "나": "medium",
+  "다": "planted"
+ },
+ "dev-72": {
+  "가": "low",
+  "나": "medium"
+ },
+ "dev-73": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-74": {
+  "가": "low",
+  "나": "medium"
+ },
+ "dev-75": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-77": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-78": {
+  "가": "low",
+  "나": "medium"
+ },
+ "dev-79": {
+  "가": "medium",
+  "나": "low"
+ },
+ "dev-80": {
+  "가": "low",
+  "나": "medium"
+ }
+}

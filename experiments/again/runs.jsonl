@@ -1,0 +1,4 @@
+{"what": "now", "model": "claude-haiku-4", "head": "a72ae57285", "at": "2027-01-01T21:34:58+09:00", "stopped": {}, "calls": 38, "tokens": 310226}
+{"what": "old", "model": "claude-haiku-4", "head": "934c3e51ce", "at": "2027-01-01T21:35:57+09:00", "stopped": {}, "calls": 10, "tokens": 141034}
+{"what": "now", "model": "claude-haiku-4", "head": "a72ae57285", "at": "2027-01-01T21:37:36+09:00", "stopped": {}, "calls": 38, "tokens": 279357}
+{"what": "old", "model": "claude-haiku-4", "head": "934c3e51ce", "at": "2027-01-01T21:38:30+09:00", "stopped": {}, "calls": 8, "tokens": 108460}

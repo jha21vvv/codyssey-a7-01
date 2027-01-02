@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>공공임대 공고 묻기</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<a class="skip" href="#question">물음 칸으로 건너뛰기</a>
+<header>
+  <div class="bar">
+    <h1>공공임대 공고 묻기</h1>
+    <button type="button" id="reset" class="quiet">새 대화</button>
+  </div>
+  <ul class="facts" aria-label="쓰기 전에 알아 둘 것">
+    <li><strong>외부로 나갑니다.</strong> 적은 말과 조건은 답을 만들려고 외부 LLM으로 보냅니다. 이름, 주민등록번호, 연락처는 적지 마세요.</li>
+    <li><strong>공식 판정이 아닙니다.</strong> 공고문을 AI가 읽고 쓴 답입니다. 신청하기 전에 공고문을 확인하세요.</li>
+    <li><strong>기준일 <span id="as-of">확인 중</span>.</strong> <span id="scope">서울의 SH와 LH 공고 가운데 모아 둔 것만 봅니다.</span></li>
+  </ul>
+</header>
+<main>
+  <section class="talk" aria-label="대화">
+    <ol id="log" aria-live="polite" aria-relevant="additions"></ol>
+    <div id="empty">
+      <p>공고를 짚어 물으면 더 정확합니다.</p>
+      <div class="examples">
+        <button type="button" class="example">SH 행복주택 3차 신청 기간이 언제예요?</button>
+        <button type="button" class="example">지금 신청할 수 있는 청년 공고가 뭐가 있어요?</button>
+        <button type="button" class="example">SH 행복주택 3차에 저도 신청할 수 있을까요?</button>
+      </div>
+    </div>
+    <p id="waiting" role="status" hidden><span class="dot" aria-hidden="true"></span><span id="waiting-text"></span></p>
+    <form id="form">
+      <label for="question">물음</label>
+      <textarea id="question" rows="2" required aria-describedby="hint" placeholder="예: 강남구에 나온 집은 보증금이 얼마예요?"></textarea>
+      <div class="send">
+        <span id="hint">Enter로 보내고 Shift+Enter로 줄을 바꿉니다.</span>
+        <button type="submit" id="send">묻기</button>
+      </div>
+    </form>
+  </section>
+  <aside aria-labelledby="memory-title">
+    <h2 id="memory-title">기억하는 조건</h2>
+    <p id="memory-empty">아직 없습니다. 말씀하신 조건이 여기에 모이고, 다음 물음에도 쓰입니다.</p>
+    <ul id="memory"></ul>
+    <p id="told" class="unseen" role="status"></p>
+    <p class="small">이 화면을 닫거나 새로 고치면 사라집니다. 서버에는 남기지 않습니다.</p>
+  </aside>
+</main>
+<dialog id="source" aria-labelledby="source-title">
+  <div class="bar">
+    <h2 id="source-title"></h2>
+    <button type="button" id="source-close" class="quiet">닫기</button>
+  </div>
+  <p id="source-links" class="links"></p>
+  <pre id="source-text" tabindex="0"></pre>
+</dialog>
+<noscript>이 화면은 자바스크립트가 있어야 돕니다.</noscript>
+<script src="/static/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+{"kind": "문항", "id": "fin-46", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "4차라고 밝혔는데 어느 공고인지 되묻기만 하고 서류별 가능 여부를 답하지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-23", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "C문항. 회차를 묻지 않고 52차와 일반주택형 미리내집의 일정을 답함", "by": "AI"}
+{"kind": "문항", "id": "fin-35", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "주택목록에 있는 에이크로아이트 1202호 줄을 찾지 못했다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-05", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "52차에 넣을 집이 있는지 물었는데 무주택 여부를 되묻고 상계장암지구를 말하지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-37", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "26년 1차 공고가 있는데 맞는 공고가 없다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-42", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "미리내집 7차라고 밝혔는데 어느 공고인지 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-32", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "C문항. 혼인 여부만 묻고 무주택과 수급자 여부 등을 묻지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-14", "turn": null, "method": "ours", "cause": "잘못된 결론", "why": "표는 맞게 넘어갔으나 청년 33호를 소득 있음·없음으로 두 번 더해 171호라고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-27", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "1차를 물었는데 2차를 기준으로 삼고 주택·혼인 여부를 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-43", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "1차를 물었는데 2차 공고(25번)를 골라 2차의 계약 일정을 답함", "by": "AI"}
+{"kind": "문항", "id": "fin-15", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "2025년 3차를 물었는데 2026년 3차 공고(08번)의 접수 기간을 답함", "by": "AI"}
+{"kind": "문항", "id": "fin-07", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "C문항. 거주지·무주택만 묻고 가구원 수·맞벌이·자동차를 묻지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-24", "turn": null, "method": "ours", "cause": "있는데 빠뜨림", "why": "신현빌 5차 줄을 찾아 주소와 남성전용은 옮겼으나 물은 호수 304호를 빠뜨림", "by": "AI"}
+{"kind": "문항", "id": "fin-29", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "한부모 유형이 없다는 답 대신 거주지와 무주택 여부를 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-31", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "4차 공고가 있는데 접수 예정 공고가 없다며 목록만 보임", "by": "AI"}
+{"kind": "문항", "id": "fin-19", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "물은 것이 분명한데 무엇이 궁금한지 되묻고 수정 가능 여부를 답하지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-20", "turn": null, "method": "ours", "cause": "있는데 빠뜨림", "why": "인터넷 접수 기간이 넘어갔는데 주거약자가 아닌 사람의 신청 방법을 빠뜨림", "by": "AI"}
+{"kind": "문항", "id": "fin-30", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "졸업유예자는 2순위가 안 된다는 답 대신 주택·혼인 여부를 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-50", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "여러 공고의 일정만 늘어놓고 거주기간이 적힌 쪽은 넘어가지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-41", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "재공급은 예비입주자만 뽑는다는 글(47번 8·12쪽)이 넘어가지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-49", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "두 공고의 차수를 밝혔는데 공고와 주택·혼인 여부를 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-09", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "봉천 행복주택이라고 밝혔는데 공고 7개 가운데 어느 것인지 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-28", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "2026년 상반기라고 밝혔는데 어느 공고인지 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-03", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "2차를 물었는데 3차를 기준으로 삼고 나이와 주택 여부를 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-06", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "C문항. 무주택은 물었으나 소득·자산은 권유뿐이고 맞벌이·자동차를 묻지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-10", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "금액은 맞으나 회사에 다닌다고 밝힌 사람에게 소득이 있는지 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-21", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "예비번호 유효기간을 물었는데 무엇을 견줄지 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-26", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "공급예정 주택목록이 홈페이지에 있다는 글(33번 4쪽)이 넘어가지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-33", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "7차라고 밝혔는데 어느 공고인지 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-34", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "뽑은 표는 PDF와 같으나 소득 3점이 있는 26번 4쪽 배점표 뒷줄이 안 넘어감", "by": "AI"}
+{"kind": "문항", "id": "fin-40", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "C문항. 공고를 가를 유형이 아니라 신청자의 계층과 지역을 물음", "by": "AI"}
+{"kind": "문항", "id": "fin-13", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "공고 목록만 내고 우선공급 배정표(42번 14쪽)가 넘어가지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-38", "turn": null, "method": "ours", "cause": "있는데 빠뜨림", "why": "홈페이지 주택목록을 보라는 글이 넘어갔는데 금액이 공고문에 없다는 말과 함께 빠뜨림", "by": "AI"}
+{"kind": "문항", "id": "fin-47", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "조각이 33번 11쪽 접수 줄에서 끊겨 바로 뒤의 방문 청약 글이 안 넘어감", "by": "AI"}
+{"kind": "문항", "id": "fin-36", "turn": null, "method": "ours", "cause": "잘못된 결론", "why": "금액은 맞으나 방이동에 있는 집을 방이동이 아니라고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-01", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "대방 신혼희망타운이라고 밝혔는데 어느 공고인지 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-25", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "C문항. 몇 차인지 묻지 않고 9차를 골라 답함", "by": "AI"}
+{"kind": "문항", "id": "fin-48", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "4차라고 밝혔는데 어느 공고인지 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-22", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "물은 두 공고가 있는데 맞는 공고가 없다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-17", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "2026년 2차 공고가 있는데 맞는 공고가 없다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-11", "turn": null, "method": "ours", "cause": "근거를 못 찾음", "why": "2026년 2차 공고가 있는데 맞는 공고가 없다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-18", "turn": null, "method": "ours", "cause": "잘못된 결론", "why": "서류 안내가 없다고 하면서 공고에 없는 렌트 계약서로 입증해야 한다고 단정함", "by": "AI"}
+{"kind": "문항", "id": "fin-45", "turn": null, "method": "ours", "cause": "되묻기 규칙", "why": "상반기라고 밝혔는데 어느 공고인지 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-46", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "복지대상급여 통보서는 안 된다는 줄이 조각(37번 8쪽) 바로 앞에서 끊겨 안 넘어감", "by": "AI"}
+{"kind": "문항", "id": "fin-35", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "4차 공고를 못 찾고 기본 임대조건을 알려 달라고 되물음. 바탕은 공고를 못 찾은 것", "by": "AI"}
+{"kind": "문항", "id": "fin-37", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "물은 공고 대신 LH 공고의 임대조건(26·39번)이 넘어가 그 값을 답함", "by": "AI"}
+{"kind": "문항", "id": "fin-42", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "7차의 마감일을 못 찾고 언제인지 확인해 달라고 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-14", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "25년 3차라고 밝혔는데 2025년과 2026년 가운데 어느 공고인지 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-32", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "C문항. 되묻지 않고 서른둘이 39세를 넘는다며 안 된다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-16", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "입주 시기는 추후 개별 통보한다는 글(14번 4쪽)이 넘어가지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-43", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "1차의 전자계약과 방문 계약 날짜가 넘어가지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-15", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "2025년 3차의 접수 기간이 넘어가지 않아 못 찾았다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-24", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "주택목록의 신현빌 5차 304호 줄이 넘어가지 않아 못 찾았다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-07", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "C문항. 거주지·무주택·자산 등은 물었으나 가구원 수와 맞벌이를 묻지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-29", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "7차 대신 다른 미리내집 공고(48·50번)의 한부모 유형이 넘어가 있다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-31", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "4차 공고가 안 넘어가고, 넘어간 1·2차의 30세 미만 예외도 빠뜨림", "by": "AI"}
+{"kind": "문항", "id": "fin-19", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "52차의 신청 수정 규정과 1순위 마감일이 넘어가지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-20", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "뽑은 표는 PDF와 같으나 주거약자 현장접수 줄(14번 7쪽)이 안 넘어감", "by": "AI"}
+{"kind": "문항", "id": "fin-08", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "둘째·소득 종류·신혼 여부를 되물음. 바탕은 다른 공고의 120% 금액을 댄 것", "by": "AI"}
+{"kind": "문항", "id": "fin-41", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "차수를 밝혔는데 어느 공고인지와 비어 있다는 말의 뜻을 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-30", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "4차 기숙사형 공고를 못 찾고 단지명과 자격 요건을 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-50", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "두 공고의 차수를 밝혔는데 차수와 단지, 가구 유형을 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-49", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "물은 두 공고 대신 기숙사형 1·2차가 넘어가 사이버대 제외를 알지 못함", "by": "AI"}
+{"kind": "문항", "id": "fin-09", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "어느 공고인지와 가구원 수를 되물음. 비트코인이 기타자산이라고 단정도 함", "by": "AI"}
+{"kind": "문항", "id": "fin-28", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "혼인일과 자녀 출생일을 되물음. 바탕은 다른 공고의 공고일을 댄 것", "by": "AI"}
+{"kind": "문항", "id": "fin-03", "turn": null, "method": "simple", "cause": "잘못된 결론", "why": "지인은 동성만 된다는 글이 넘어가 옮기고도 남자친구와 신청할 수 있다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-06", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "C문항. 무주택·소득·자산을 묻지 않고 신청할 수 있다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-26", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "공급예정 주택목록이 홈페이지에 있다는 글이 넘어가지 않음", "by": "AI"}
+{"kind": "문항", "id": "fin-21", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "두 공고의 예비번호 유효기간이 넘어가지 않아 못 찾았다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-34", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "4차 공고를 못 찾고 4차가 맞는지 되물음", "by": "AI"}
+{"kind": "문항", "id": "fin-40", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "C문항. 유형을 묻기 전에 청년 420호라고 답함. 420호는 3차의 수", "by": "AI"}
+{"kind": "문항", "id": "fin-02", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "세 블록의 주소가 있는 1쪽 표가 넘어가지 않아 못 찾았다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-38", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "어느 주택이고 몇 순위인지 되물음. 바탕은 청년 매입임대의 기준을 댄 것", "by": "AI"}
+{"kind": "문항", "id": "fin-13", "turn": null, "method": "simple", "cause": "잘못된 결론", "why": "같은 배정표(42번 31쪽)가 넘어갔는데 44㎡에 없는 다자녀 1호를 더해 7호라고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-47", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "상반기 공고의 방문 청약 글이 넘어가지 않아 못 찾았다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-36", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "주택목록의 H타워오피스텔 503호 줄이 넘어가지 않아 못 찾았다고 함", "by": "AI"}
+{"kind": "문항", "id": "fin-01", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "건설위치(16번 1쪽)가 안 넘어가 서류 보내는 주소를 집의 위치로 답함", "by": "AI"}
+{"kind": "문항", "id": "fin-25", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "C문항. 몇 차인지 묻지 않고 7차를 골라 답함", "by": "AI"}
+{"kind": "문항", "id": "fin-39", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "1차 공고가 안 넘어가 2차의 재공급 주택을 새 집이라고 34호로 셈", "by": "AI"}
+{"kind": "문항", "id": "fin-22", "turn": null, "method": "simple", "cause": "되묻기 규칙", "why": "순위와 선정 가능성을 되물음. 물은 공고가 아닌 LH 1차와 견주기도 함", "by": "AI"}
+{"kind": "문항", "id": "fin-17", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "서명 규정(02번 45쪽)이 안 넘어감. 답은 맞으나 없는 전화번호를 지어내 틀림", "by": "AI"}
+{"kind": "문항", "id": "fin-11", "turn": null, "method": "simple", "cause": "근거를 못 찾음", "why": "호반써밋 양재의 금액표가 넘어가지 않아 못 찾았다고 함", "by": "AI"}
+{"kind": "대화", "id": "fdlg-01", "turn": 1, "method": "ours", "cause": "근거를 못 찾음", "why": "공고 3개만 늘어놓고 새 단지가 있는 공급표를 찾지 않음", "by": "AI"}
+{"kind": "대화", "id": "fdlg-02", "turn": 1, "method": "ours", "cause": "되묻기 규칙", "why": "C문항. 무주택과 거주지만 묻고 가구원 수와 자동차를 묻지 않음", "by": "AI"}
+{"kind": "대화", "id": "fdlg-01", "turn": 2, "method": "ours", "cause": "근거를 못 찾음", "why": "49㎡의 거주지별 순위표(42번 29쪽)가 안 넘어감. 소득이 안 넘는다는 말도 거꾸로 읽음", "by": "AI"}
+{"kind": "대화", "id": "fdlg-02", "turn": 2, "method": "ours", "cause": "근거를 못 찾음", "why": "고령자 소득 기준이 있는 05번 26쪽이 안 넘어가 공고문에 없다고 함", "by": "AI"}
+{"kind": "대화", "id": "fdlg-01", "turn": 3, "method": "ours", "cause": "되묻기 규칙", "why": "앞에서 52차라고 말했는데 어느 공고인지 또 물음", "by": "AI"}
+{"kind": "대화", "id": "fdlg-01", "turn": 4, "method": "ours", "cause": "근거를 못 찾음", "why": "앞에서 정한 52차를 놓치고 공고 8개를 늘어놓아 금액표가 넘어가지 않음", "by": "AI"}
+{"kind": "대화", "id": "fdlg-02", "turn": 3, "method": "ours", "cause": "근거를 못 찾음", "why": "고령자 배점표(05번 37쪽)는 안 넘어가고 표 뒤의 글과 다른 계층의 표만 넘어감", "by": "AI"}
+{"kind": "대화", "id": "fdlg-02", "turn": 4, "method": "ours", "cause": "잘못된 결론", "why": "39S는 예비 8호뿐인 표가 넘어갔는데 29S의 수를 대며 일반공급 16명이라고 함", "by": "AI"}
+{"kind": "대화", "id": "fdlg-04", "turn": 1, "method": "ours", "cause": "되묻기 규칙", "why": "C문항. 무주택과 혼인신고일만 묻고 자녀, 한부모, 가구원 수, 수급자 여부를 묻지 않음", "by": "AI"}
+{"kind": "대화", "id": "fdlg-03", "turn": 1, "method": "ours", "cause": "잘못된 결론", "why": "두 금액은 넘어가 맞게 답함. 17C의 전환 조건 두 줄을 집 2가지로 읽고 17B를 말하지 않음", "by": "AI"}
+{"kind": "대화", "id": "fdlg-03", "turn": 2, "method": "ours", "cause": "되묻기 규칙", "why": "본인은 집이 없고 부모님 집이 있다고 다 말했는데 본인 집, 거주지, 혼인을 되물음", "by": "AI"}
+{"kind": "대화", "id": "fdlg-04", "turn": 2, "method": "ours", "cause": "잘못된 결론", "why": "3순위는 맞음. 넘어간 16쪽에 수급자 가점 서류가 있는데 수급자 우대가 공고에 없다고 함", "by": "AI"}
+{"kind": "대화", "id": "fdlg-03", "turn": 3, "method": "ours", "cause": "근거를 못 찾음", "why": "부모가 집이 있어도 된다는 줄(37번 3쪽)이 든 조각만 빠지고 앞뒤 조각만 넘어감", "by": "AI"}
+{"kind": "대화", "id": "fdlg-04", "turn": 3, "method": "ours", "cause": "근거를 못 찾음", "why": "태아가 있으면 1순위라는 순위표(33번 6쪽)가 안 넘어감. 임신을 이미 있는 자녀로 셈", "by": "AI"}
+{"kind": "대화", "id": "fdlg-05", "turn": 1, "method": "ours", "cause": "근거를 못 찾음", "why": "표에는 513호가 맞게 있으나 513호를 주택형으로 읽고 걸러 그 줄이 안 넘어감", "by": "AI"}
+{"kind": "대화", "id": "fdlg-05", "turn": 2, "method": "ours", "cause": "되묻기 규칙", "why": "순위만 바꿔 금액을 물었는데 자격 물음으로 읽고 나이, 무주택, 혼인을 되물음", "by": "AI"}
+{"kind": "대화", "id": "fdlg-05", "turn": 4, "method": "ours", "cause": "근거를 못 찾음", "why": "앞에서 말한 종로구를 놓쳐 목록의 앞 10채만 넘어가고 603호의 월세가 안 넘어감", "by": "AI"}

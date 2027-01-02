@@ -22,3 +22,9 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
+
+# 크고, 명령 하나로 다시 만들 수 있다: python -m notice_rag.index build
+# 저장소에는 해시를 적은 data/processed/index.csv만 둔다 (docs/kjs83036/DECISIONS.md의 D-023)
+data/processed/chunks/*
+!data/processed/chunks/.gitkeep
+data/processed/vectors/

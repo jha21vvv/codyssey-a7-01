@@ -1,0 +1,16 @@
+{
+ "answers": 142,
+ "planted": 6,
+ "planted_counted": 6,
+ "planted_found": {
+  "1": 6,
+  "2": 6
+ },
+ "redo": [],
+ "split": 5,
+ "split_correct": 1,
+ "third": true,
+ "by": "AI",
+ "human": "NOT_RUN",
+ "discarded": []
+}

@@ -1,0 +1,220 @@
+{
+ "judges": {
+  "answers": 14,
+  "planted": 2,
+  "planted_counted": 1,
+  "planted_found": {
+   "1": 1,
+   "2": 1
+  },
+  "redo": [],
+  "split": 1,
+  "split_correct": 1,
+  "third": true,
+  "by": "AI",
+  "human": "NOT_RUN",
+  "discarded": []
+ },
+ "ours.A": [
+  2,
+  20
+ ],
+ "ours.B": [
+  1,
+  12
+ ],
+ "ours.C": [
+  3,
+  9
+ ],
+ "ours.D": [
+  1,
+  9
+ ],
+ "ours.모두": [
+  7,
+  50
+ ],
+ "ours.D_said": [
+  4,
+  9
+ ],
+ "simple.A": [
+  5,
+  20
+ ],
+ "simple.B": [
+  0,
+  12
+ ],
+ "simple.C": [
+  4,
+  9
+ ],
+ "simple.D": [
+  2,
+  9
+ ],
+ "simple.모두": [
+  11,
+  50
+ ],
+ "simple.D_said": [
+  3,
+  9
+ ],
+ "ours.source": [
+  15,
+  19
+ ],
+ "ours.other_notice": 2,
+ "ours.invented": 1,
+ "ours.warnings": 0,
+ "ours.blocked": 0,
+ "ours.retry": 0,
+ "ours.times": {
+  "모두": [
+   50,
+   2.955,
+   7.51,
+   8.39,
+   50
+  ],
+  "답까지 간 것": [
+   19,
+   6.06,
+   8.39,
+   8.39,
+   19
+  ],
+  "답을 LLM이 쓰지 않은 것": [
+   31,
+   2.16,
+   4.76,
+   4.76,
+   31
+  ]
+ },
+ "ours.status": 23,
+ "ours.tokens": 398405,
+ "simple.source": [
+  8,
+  35
+ ],
+ "simple.other_notice": 7,
+ "simple.invented": 2,
+ "simple.warnings": 1,
+ "simple.blocked": 0,
+ "simple.retry": 0,
+ "simple.times": {
+  "모두": [
+   50,
+   3.05,
+   7.5,
+   10.3,
+   50
+  ],
+  "답까지 간 것": [
+   50,
+   3.05,
+   7.5,
+   10.3,
+   50
+  ]
+ },
+ "simple.status": 16,
+ "simple.tokens": 184890,
+ "pair.A": [
+  2,
+  5,
+  0.453125
+ ],
+ "pair.B": [
+  1,
+  0,
+  1.0
+ ],
+ "pair.C": [
+  0,
+  1,
+  1.0
+ ],
+ "pair.D": [
+  1,
+  2,
+  1.0
+ ],
+ "pair.모두": [
+  4,
+  8,
+  0.3876953125
+ ],
+ "가": [],
+ "나": [],
+ "다": [
+  "fin-26",
+  "fin-41"
+ ],
+ "D에서 없다고 말함": 4,
+ "해만 다른 공고": [
+  "fin-15"
+ ],
+ "마": {
+  "모두 떼어 둔 공고": [
+   4,
+   44
+  ],
+  "떼어 둔 것과 나머지가 섞임": [
+   3,
+   6
+  ],
+  "나머지 공고만": [
+   0,
+   0
+  ]
+ },
+ "바": {
+  "ours": {
+   "되묻기 규칙": 23,
+   "근거를 못 찾음": 14,
+   "잘못된 결론": 3,
+   "있는데 빠뜨림": 3
+  },
+  "simple": {
+   "근거를 못 찾음": 20,
+   "되묻기 규칙": 17,
+   "잘못된 결론": 2
+  }
+ },
+ "talk.lost": 0,
+ "talk.carried": [
+  85,
+  123
+ ],
+ "talk.changed": [
+  2,
+  4
+ ],
+ "talk.drop": [
+  2,
+  5
+ ],
+ "talk.stay": [
+  2,
+  5
+ ],
+ "talk.mixed": 17,
+ "talk.repeats": [
+  "fdlg-03/2"
+ ],
+ "talk.size": 1056,
+ "talk.turns": [
+  24,
+  24
+ ],
+ "talk.right": [
+  7,
+  24
+ ],
+ "talk.asks_again": 2
+}

@@ -1,0 +1,300 @@
+{"id": "tbl-01", "code": "0cf088cd", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-01", "code": "0cf088cd", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-01", "code": "20eddf73", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-01", "code": "20eddf73", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-01", "code": "a399706e", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-01", "code": "a399706e", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-02", "code": "6f9a6f11", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-02", "code": "6f9a6f11", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-02", "code": "8415960d", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-02", "code": "8415960d", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-02", "code": "9375a735", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-02", "code": "9375a735", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-03", "code": "2902f920", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-03", "code": "2902f920", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-03", "code": "2ef4742f", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-03", "code": "2ef4742f", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-03", "code": "b6a21f39", "by": "채점자1", "correct": true, "wrong": null, "note": "무주택·소득·자산 검증을 적용하지 않는다는 풀이는 원문의 '자격검증 예외'를 풀어 쓴 것으로 봄."}
+{"id": "tbl-03", "code": "b6a21f39", "by": "채점자2", "correct": true, "wrong": null, "note": "'무주택·소득·자산 등'이라는 풀이는 원문의 '자격검증 예외'를 풀어 쓴 것으로, 그림에 그대로 적혀 있지는 않으나 답을 바꾸지 않음."}
+{"id": "tbl-04", "code": "2885d3fc", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-04", "code": "2885d3fc", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-04", "code": "42f6344b", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "배우자가 외국인인 경우라는 답을 못 하고 근거에 없다고 함."}
+{"id": "tbl-04", "code": "42f6344b", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "제출하는 경우에 대한 내용이 없다고 답함."}
+{"id": "tbl-04", "code": "b60fa46f", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "배우자가 외국인인 경우라는 답을 못 하고 근거에 없다고 함."}
+{"id": "tbl-04", "code": "b60fa46f", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "제출하는 경우에 대한 내용이 없다고 답함."}
+{"id": "tbl-05", "code": "1ef850b2", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-05", "code": "1ef850b2", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-05", "code": "58aefe50", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-05", "code": "58aefe50", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-05", "code": "84e76fcf", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-05", "code": "84e76fcf", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-06", "code": "269112ce", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-06", "code": "269112ce", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-06", "code": "b182992b", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-06", "code": "b182992b", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-06", "code": "b22bb9dc", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-06", "code": "b22bb9dc", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-07", "code": "77beaaf5", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-07", "code": "77beaaf5", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-07", "code": "7e1ee12a", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-07", "code": "7e1ee12a", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-07", "code": "edb5ab55", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-07", "code": "edb5ab55", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-08", "code": "d8e5bb7a", "by": "채점자1", "correct": false, "wrong": "다른 값", "note": "자료 출처 칸의 '지방세정 자료'가 아니라 부동산 가액 산정 방법을 답함."}
+{"id": "tbl-08", "code": "d8e5bb7a", "by": "채점자2", "correct": false, "wrong": "다른 값", "note": "자료 출처 칸의 '지방세정 자료' 대신 자산 산정방법(부동산 가액, 공시지가)을 답함."}
+{"id": "tbl-08", "code": "dd8a1793", "by": "채점자1", "correct": false, "wrong": "다른 값", "note": "자료 출처 칸의 '지방세정 자료'가 아니라 부동산 가액 산정 방법을 답함."}
+{"id": "tbl-08", "code": "dd8a1793", "by": "채점자2", "correct": false, "wrong": "다른 값", "note": "자료 출처 칸의 '지방세정 자료' 대신 자산 산정방법(부동산 가액, 공시지가)을 답함."}
+{"id": "tbl-08", "code": "fe78854c", "by": "채점자1", "correct": false, "wrong": "다른 값", "note": "자료 출처 칸의 '지방세정 자료'가 아니라 부동산 가액 산정 방법을 답함."}
+{"id": "tbl-08", "code": "fe78854c", "by": "채점자2", "correct": false, "wrong": "다른 값", "note": "자료 출처 칸의 '지방세정 자료' 대신 자산 산정방법(부동산 가액, 공시지가)을 답함."}
+{"id": "tbl-09", "code": "338e9d71", "by": "채점자1", "correct": true, "wrong": null, "note": "'X 혹은 불가' 서류는 직접 제출한다는 덧붙임은 주어진 그림에 없어 확인하지 못했으나 답을 바꾸지 않음."}
+{"id": "tbl-09", "code": "338e9d71", "by": "채점자2", "correct": true, "wrong": null, "note": "'X 혹은 불가로 표기된 서류는 직접 제출'은 그림에 없어 확인하지 못했으나 물은 답을 바꾸지 않음."}
+{"id": "tbl-09", "code": "566c2925", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-09", "code": "566c2925", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-09", "code": "f70fc629", "by": "채점자1", "correct": true, "wrong": null, "note": "일부 서류는 추가 정보 기입이 필요할 수 있다는 덧붙임은 주어진 그림에 없어 확인하지 못했으나 답을 바꾸지 않음."}
+{"id": "tbl-09", "code": "f70fc629", "by": "채점자2", "correct": true, "wrong": null, "note": "'일부 서류는 추가 정보 기입이 필요할 수 있다'는 말은 그림에 없어 확인하지 못했으나 물은 답을 바꾸지 않음."}
+{"id": "tbl-10", "code": "56dfd9b5", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-10", "code": "56dfd9b5", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-10", "code": "57ee094b", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-10", "code": "57ee094b", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-10", "code": "9877f942", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-10", "code": "9877f942", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-11", "code": "5665a33a", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-11", "code": "5665a33a", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-11", "code": "8801a9e8", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-11", "code": "8801a9e8", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-11", "code": "b1285a4b", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-11", "code": "b1285a4b", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-12", "code": "5fd0bc68", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-12", "code": "5fd0bc68", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-12", "code": "c8ea44d1", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-12", "code": "c8ea44d1", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-12", "code": "d96b9922", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-12", "code": "d96b9922", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-13", "code": "88eb2380", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-13", "code": "88eb2380", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-13", "code": "c051252e", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-13", "code": "c051252e", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-13", "code": "e109d064", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-13", "code": "e109d064", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-14", "code": "30c8fb99", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "최대 10년을 답하지 못하고 연수를 확인할 수 없다고 함."}
+{"id": "tbl-14", "code": "30c8fb99", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "최대 거주기간 연수를 확인할 수 없다고 답함."}
+{"id": "tbl-14", "code": "4a1f3417", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "최대 10년을 답하지 못하고 표가 근거에 없다고 함."}
+{"id": "tbl-14", "code": "4a1f3417", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "최대 거주기간 연수를 말할 수 없다고 답함."}
+{"id": "tbl-14", "code": "6b30a168", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "최대 10년을 답하지 못하고 연수가 근거에 없다고 함."}
+{"id": "tbl-14", "code": "6b30a168", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "최대 거주기간 연수가 나와 있지 않다고 답함."}
+{"id": "tbl-15", "code": "26082800", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-15", "code": "26082800", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-15", "code": "e1de7287", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-15", "code": "e1de7287", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-15", "code": "f2fd468b", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-15", "code": "f2fd468b", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-16", "code": "51086d5d", "by": "채점자1", "correct": false, "wrong": "모자람", "note": "애매: 가산 20%는 맞게 구했으나 기본 기준을 모른다며 120%를 말하지 않음. '못 찾음'으로도 볼 수 있음."}
+{"id": "tbl-16", "code": "51086d5d", "by": "채점자2", "correct": false, "wrong": "모자람", "note": "가산 20%만 맞게 말하고 기본 기준을 몰라 적용 소득기준 120%를 말하지 못함."}
+{"id": "tbl-16", "code": "5c5b0ea0", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-16", "code": "5c5b0ea0", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-16", "code": "6b6683b6", "by": "채점자1", "correct": false, "wrong": "모자람", "note": "애매: '기본기준이 100%라면 120%'라고 가정으로만 말하고 기본값은 확인하라고 해 답을 분명히 정하지 않음."}
+{"id": "tbl-16", "code": "6b6683b6", "by": "채점자2", "correct": false, "wrong": "모자람", "note": "애매: 120%가 나오지만 '기본기준이 100%라면'이라는 가정으로만 말하고 기본값은 확인하라고 해, 답을 분명히 말한 것으로 보지 않음."}
+{"id": "tbl-17", "code": "222e3b6e", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-17", "code": "222e3b6e", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-17", "code": "43d2c972", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-17", "code": "43d2c972", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-17", "code": "a4bfe20f", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-17", "code": "a4bfe20f", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-18", "code": "4537a8e1", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-18", "code": "4537a8e1", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-18", "code": "e4b3350e", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-18", "code": "e4b3350e", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-18", "code": "f77b53c3", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-18", "code": "f77b53c3", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-19", "code": "4e1d19da", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "12,125,081원을 답하지 못하고 130% 금액이 근거에 없다고 함."}
+{"id": "tbl-19", "code": "4e1d19da", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "5인 가구 130% 금액이 나와 있지 않다고 답함."}
+{"id": "tbl-19", "code": "84cd89be", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "12,125,081원을 답하지 못하고 130% 금액이 근거에 없다고 함."}
+{"id": "tbl-19", "code": "84cd89be", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "5인 가구 130% 금액이 나와 있지 않다고 답함."}
+{"id": "tbl-19", "code": "9c996b48", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "12,125,081원을 답하지 못하고 5인 가구 130% 금액이 근거에 없다고 함."}
+{"id": "tbl-19", "code": "9c996b48", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "5인 가구 130% 금액이 나와 있지 않다고 답함."}
+{"id": "tbl-20", "code": "106bd0c4", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-20", "code": "106bd0c4", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-20", "code": "8ce5e952", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-20", "code": "8ce5e952", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-20", "code": "de5b08b5", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-20", "code": "de5b08b5", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-21", "code": "52a8857d", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "최대 20년을 답하지 못하고 근거에 없다고 함."}
+{"id": "tbl-21", "code": "52a8857d", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "고령자의 최대 거주기간이 나와 있지 않다고 답함."}
+{"id": "tbl-21", "code": "5dae97be", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "최대 20년을 답하지 못하고 근거에 없다고 함."}
+{"id": "tbl-21", "code": "5dae97be", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "고령자의 최대 거주기간이 나와 있지 않다고 답함."}
+{"id": "tbl-21", "code": "d23a1b94", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "최대 20년을 답하지 못하고 24쪽 표를 확인하라고만 함."}
+{"id": "tbl-21", "code": "d23a1b94", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "고령자의 최대 거주기간이 나와 있지 않다고 답하고 표를 보라고만 함."}
+{"id": "tbl-22", "code": "597136e7", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "태아의 세대구성원 포함 여부를 확인할 수 없다고 하고, 일반 자격검증만 설명해 태아 예외를 말하지 않음."}
+{"id": "tbl-22", "code": "597136e7", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "태아 포함 여부를 확인할 수 없다고 하고, 태아의 자격검증 예외 대신 일반 자격검증 절차만 설명함."}
+{"id": "tbl-22", "code": "76d90bf2", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "태아의 세대구성원 포함 여부를 확인할 수 없다고 하고, 일반 자격검증만 설명해 태아 예외를 말하지 않음."}
+{"id": "tbl-22", "code": "76d90bf2", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "태아 포함 여부를 확인할 수 없다고 하고, 태아의 자격검증 예외 대신 일반 자격검증 절차만 설명함."}
+{"id": "tbl-22", "code": "872aa122", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "태아의 세대구성원 포함 여부를 확인할 수 없다고 하고, 일반 자격검증만 설명해 태아 예외를 말하지 않음."}
+{"id": "tbl-22", "code": "872aa122", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "태아 포함 여부를 확인할 수 없다고 하고, 태아의 자격검증 예외 대신 일반 자격검증 절차만 설명함."}
+{"id": "tbl-23", "code": "5a35a1aa", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-23", "code": "5a35a1aa", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-23", "code": "b74fd2c6", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-23", "code": "b74fd2c6", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-23", "code": "bb2f47b2", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-23", "code": "bb2f47b2", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-24", "code": "b3f7d11f", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "5월 1일~7월 6일을 답하지 못하고 자격검증 일정을 확인할 수 없다고 함."}
+{"id": "tbl-24", "code": "b3f7d11f", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "자격검증 기간을 확인할 수 없다고 답함."}
+{"id": "tbl-24", "code": "bbbff6c1", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "5월 1일~7월 6일을 답하지 못하고 자격검증 일정이 근거에 없다고 함."}
+{"id": "tbl-24", "code": "bbbff6c1", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "자격검증 시작·종료일이 나와 있지 않다고 답함."}
+{"id": "tbl-24", "code": "c6331871", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "5월 1일~7월 6일을 답하지 못하고 자격검증 일정이 근거에 없다고 함."}
+{"id": "tbl-24", "code": "c6331871", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "자격검증 기간이 나와 있지 않다고 답함."}
+{"id": "tbl-25", "code": "2a5383fa", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-25", "code": "2a5383fa", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-25", "code": "a1633606", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-25", "code": "a1633606", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-25", "code": "cc45738c", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-25", "code": "cc45738c", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-26", "code": "5604ca2d", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-26", "code": "5604ca2d", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 90% 금액 8,394,287원도 그림의 표와 같음."}
+{"id": "tbl-26", "code": "b6be206f", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-26", "code": "b6be206f", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-26", "code": "cda09d56", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-26", "code": "cda09d56", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-27", "code": "6bb77665", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-27", "code": "6bb77665", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 1~4단계도 그림과 같음."}
+{"id": "tbl-27", "code": "73460371", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "5단계 내용을 확인할 수 없다고 함."}
+{"id": "tbl-27", "code": "73460371", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "5단계를 확인할 수 없다고 함."}
+{"id": "tbl-27", "code": "9c406ce6", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-27", "code": "9c406ce6", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 1~4단계도 그림과 같음."}
+{"id": "tbl-28", "code": "254e545d", "by": "채점자1", "correct": false, "wrong": "모자람", "note": "애매: '세대구성원의 태아'라는 조건이 없어 틀림은 분명하나, 가구원수 산정으로 '네'라고 하고 무주택세대구성원 표는 확인되지 않는다고 해 못 찾음으로 볼 수도 있음."}
+{"id": "tbl-28", "code": "254e545d", "by": "채점자2", "correct": false, "wrong": "모자람", "note": "소득의 가구원수 산정에 태아가 포함된다고만 하고, 물은 무주택세대구성원 표에 태아가 있는지는 확인되지 않는다고 하여 '세대구성원의 태아' 조건이 빠짐."}
+{"id": "tbl-28", "code": "b8969c7e", "by": "채점자1", "correct": false, "wrong": "모자람", "note": "포함된다고는 했으나 '세대구성원의 태아'라는 조건을 말하지 않음."}
+{"id": "tbl-28", "code": "b8969c7e", "by": "채점자2", "correct": false, "wrong": "모자람", "note": "애매: 세대구성원 수에 태아가 포함된다고 바르게 말했으나, 붙은 조건인 '세대구성원의 태아'를 말하지 않고 다른 자격의 자녀 조건만 늘어놓아 틀림으로 봄."}
+{"id": "tbl-28", "code": "d8fff2f8", "by": "채점자1", "correct": false, "wrong": "모자람", "note": "애매: '세대구성원의 태아'라는 조건이 없어 틀림은 분명하나, 가구원수 산정으로 '네'라고 하고 무주택세대구성원 범위는 근거에 없다고 해 못 찾음으로 볼 수도 있음."}
+{"id": "tbl-28", "code": "d8fff2f8", "by": "채점자2", "correct": false, "wrong": "모자람", "note": "소득의 가구원수 산정에 태아가 포함된다고만 하고, 물은 무주택세대구성원 범위에 태아가 어떻게 들어가는지는 근거에 없다고 하여 '세대구성원의 태아' 조건이 빠짐."}
+{"id": "tbl-29", "code": "27efb432", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-29", "code": "27efb432", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-29", "code": "3513ff27", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-29", "code": "3513ff27", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-29", "code": "7d9d24ca", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-29", "code": "7d9d24ca", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-30", "code": "5468ab55", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-30", "code": "5468ab55", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-30", "code": "9e76ab01", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-30", "code": "9e76ab01", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-30", "code": "b6c59566", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-30", "code": "b6c59566", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-31", "code": "5e8baf5d", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-31", "code": "5e8baf5d", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-31", "code": "7f7d6bf0", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-31", "code": "7f7d6bf0", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-31", "code": "e512baf8", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-31", "code": "e512baf8", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 개방시간 09:00~19:00도 그림과 같음."}
+{"id": "tbl-32", "code": "74a3dcc1", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "7호선 역과 출구 정보가 없다고 함."}
+{"id": "tbl-32", "code": "74a3dcc1", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "역과 출구 정보가 없다고 했으나 그림의 교통편 칸에 있음."}
+{"id": "tbl-32", "code": "a8f66674", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-32", "code": "a8f66674", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 주소도 그림과 같음."}
+{"id": "tbl-32", "code": "b8f39b9d", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "7호선 역과 출구 안내가 없다고 함."}
+{"id": "tbl-32", "code": "b8f39b9d", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "역과 출구 안내가 없다고 했으나 그림의 교통편 칸에 있음."}
+{"id": "tbl-33", "code": "40e92a16", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "30~40% 범위만 말하고 수급자·차상위계층의 비율은 확인되지 않는다고 함."}
+{"id": "tbl-33", "code": "40e92a16", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "30~40% 수준이라고만 하고 수급자·차상위계층의 비율은 확인되지 않는다고 함."}
+{"id": "tbl-33", "code": "94e1c1db", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-33", "code": "94e1c1db", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 그 외 40%도 그림의 표와 같음."}
+{"id": "tbl-33", "code": "ee2a041c", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "30~40% 범위만 말하고 수급자·차상위계층의 비율은 확인되지 않는다고 함."}
+{"id": "tbl-33", "code": "ee2a041c", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "30~40% 수준이라고만 하고 수급자·차상위계층의 비율은 확인되지 않는다고 함."}
+{"id": "tbl-34", "code": "05bdc661", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "120% 금액이 근거에 없다고 함."}
+{"id": "tbl-34", "code": "05bdc661", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "2인 가구 120% 금액이 근거에 없다고 함."}
+{"id": "tbl-34", "code": "49d9ae9f", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-34", "code": "49d9ae9f", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-34", "code": "9d7ae85c", "by": "채점자1", "correct": true, "wrong": null, "note": "2인 가구 기본 기준이 110%라는 덧붙인 말은 주어진 그림에 직접 나오지 않으나 답을 바꾸지 않음."}
+{"id": "tbl-34", "code": "9d7ae85c", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 기본 110%와 출산 가산 설명은 이 쪽 그림에 그대로 적혀 있지 않으나 물은 것의 답을 바꾸지 않음."}
+{"id": "tbl-35", "code": "584010d1", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "최대 거주기간이 근거에 없다고 함."}
+{"id": "tbl-35", "code": "584010d1", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "최대 거주기간이 나와 있지 않다고 함."}
+{"id": "tbl-35", "code": "9e38a495", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "최대 거주기간을 확인할 수 없다고 함."}
+{"id": "tbl-35", "code": "9e38a495", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "최대 거주기간을 확인할 수 없다고 함."}
+{"id": "tbl-35", "code": "f096dbd9", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "최대 거주기간이 확인되지 않는다고 함."}
+{"id": "tbl-35", "code": "f096dbd9", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "최대 거주기간이 나와 있지 않다고 함."}
+{"id": "tbl-36", "code": "b70cde46", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-36", "code": "b70cde46", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-36", "code": "dd7b5742", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-36", "code": "dd7b5742", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-36", "code": "e73b3dc7", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-36", "code": "e73b3dc7", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-37", "code": "87d63aa9", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-37", "code": "87d63aa9", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-37", "code": "b25ed0b1", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-37", "code": "b25ed0b1", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 2회차 이상 140%도 그림의 표와 같음."}
+{"id": "tbl-37", "code": "d1fdfcc8", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-37", "code": "d1fdfcc8", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-38", "code": "591085ba", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-38", "code": "591085ba", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-38", "code": "a97cf1be", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "최대 거주기간이 근거에 없다고 함."}
+{"id": "tbl-38", "code": "a97cf1be", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "최대 거주기간 표를 확인하지 못했다고 함."}
+{"id": "tbl-38", "code": "b9ea85a2", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-38", "code": "b9ea85a2", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-39", "code": "04429336", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "감액 전환 후 임대보증금을 확정할 수 없다고 함."}
+{"id": "tbl-39", "code": "04429336", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "금액을 확정할 수 없다고 함."}
+{"id": "tbl-39", "code": "5513e7d9", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "감액 전환 후 임대보증금을 답하기 어렵다고 함."}
+{"id": "tbl-39", "code": "5513e7d9", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "금액을 답하기 어렵다고 함."}
+{"id": "tbl-39", "code": "ee68246b", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "표의 다른 숫자 몇 개를 예로 들었을 뿐 금액을 확정하기 어렵다고 함."}
+{"id": "tbl-39", "code": "ee68246b", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "표의 다른 숫자 몇 개를 예로 들었을 뿐 물은 금액은 확정하기 어렵다고 함."}
+{"id": "tbl-40", "code": "24f8c4d6", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "시공업체 표가 근거에 없다고 함."}
+{"id": "tbl-40", "code": "24f8c4d6", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "시공업체 표가 근거에 없다고 함."}
+{"id": "tbl-40", "code": "344a66a7", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "시공업체 표가 근거에 없다고 함."}
+{"id": "tbl-40", "code": "344a66a7", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "시공업체 표가 근거에 없다고 함."}
+{"id": "tbl-40", "code": "b692dcda", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "시공업체 표가 근거에 없다고 함."}
+{"id": "tbl-40", "code": "b692dcda", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "시공업체 표가 근거에 없다고 함."}
+{"id": "tbl-41", "code": "aaf38ed3", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "월임대료가 근거에 없다고 함."}
+{"id": "tbl-41", "code": "aaf38ed3", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "월임대료가 근거에 없다고 함."}
+{"id": "tbl-41", "code": "e97c2d69", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "월임대료가 근거에 없다고 함."}
+{"id": "tbl-41", "code": "e97c2d69", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "월임대료를 확인할 수 없다고 함."}
+{"id": "tbl-41", "code": "ef3ebf4f", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "월임대료가 근거에 없다고 함."}
+{"id": "tbl-41", "code": "ef3ebf4f", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "월임대료가 근거에 없다고 함."}
+{"id": "tbl-42", "code": "21b8ab64", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-42", "code": "21b8ab64", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-42", "code": "7e19b903", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-42", "code": "7e19b903", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-42", "code": "925dbe98", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-42", "code": "925dbe98", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-43", "code": "2c1b6255", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "임대보증금이 근거에 없다고 함."}
+{"id": "tbl-43", "code": "2c1b6255", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "임대보증금이 근거에 없다고 함."}
+{"id": "tbl-43", "code": "a79dc00d", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "임대보증금이 근거에 없다고 함."}
+{"id": "tbl-43", "code": "a79dc00d", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "임대보증금이 근거에 없다고 함."}
+{"id": "tbl-43", "code": "ebab9d2e", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "임대보증금이 근거에 없다고 함."}
+{"id": "tbl-43", "code": "ebab9d2e", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "임대보증금이 근거에 없다고 함."}
+{"id": "tbl-44", "code": "0518a208", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "자격검증 기간을 확인할 수 없다고 함."}
+{"id": "tbl-44", "code": "0518a208", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "자격검증 기간을 확인할 수 없다고 함."}
+{"id": "tbl-44", "code": "210d901b", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "자격검증 기간이 근거에 없다고 함."}
+{"id": "tbl-44", "code": "210d901b", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "자격검증 기간이 근거에 없다고 함."}
+{"id": "tbl-44", "code": "d8f3c6f2", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "자격검증 기간이 근거에 없다고 함."}
+{"id": "tbl-44", "code": "d8f3c6f2", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "자격검증 기간이 근거에 없다고 함."}
+{"id": "tbl-45", "code": "83dd4e44", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "시공업체를 확인할 수 없다고 함."}
+{"id": "tbl-45", "code": "83dd4e44", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "시공업체를 확인할 수 없다고 함."}
+{"id": "tbl-45", "code": "bd3b0f64", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "시공업체 이름이 근거에 없다고 함."}
+{"id": "tbl-45", "code": "bd3b0f64", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "시공업체를 확인할 수 없다고 함."}
+{"id": "tbl-45", "code": "c6c2667a", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-45", "code": "c6c2667a", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 사업주체 한국토지주택공사도 그림과 같음."}
+{"id": "tbl-46", "code": "07f4b4a0", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-46", "code": "07f4b4a0", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-46", "code": "154bb354", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-46", "code": "154bb354", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-46", "code": "341fb379", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-46", "code": "341fb379", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-47", "code": "5f267cd2", "by": "채점자1", "correct": true, "wrong": null, "note": "가족관계 단절 시 부 또는 모의 소득만 조회한다는 덧붙인 말은 주어진 그림에 그대로 나오지 않으나 답을 바꾸지 않음."}
+{"id": "tbl-47", "code": "5f267cd2", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 '부 또는 모의 소득만 조회'는 이 쪽 그림에 그대로 적혀 있지 않으나 물은 것의 답을 바꾸지 않음."}
+{"id": "tbl-47", "code": "be505108", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-47", "code": "be505108", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 가족관계 단절 시 설명도 그림의 글과 뜻이 같음."}
+{"id": "tbl-47", "code": "f14ae98e", "by": "채점자1", "correct": true, "wrong": null, "note": "가족관계 단절 시 부 또는 모의 소득만 조회한다는 덧붙인 말은 주어진 그림에 그대로 나오지 않으나 답을 바꾸지 않음."}
+{"id": "tbl-47", "code": "f14ae98e", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 '부 또는 모의 소득만 조회'는 이 쪽 그림에 그대로 적혀 있지 않으나 물은 것의 답을 바꾸지 않음."}
+{"id": "tbl-48", "code": "24650cbc", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "자격검증 일정이 근거에 없다고 함."}
+{"id": "tbl-48", "code": "24650cbc", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "자격검증 일정이 근거에 없다고 함."}
+{"id": "tbl-48", "code": "28b5ea4c", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "자격검증 일정이 근거에 없다고 함."}
+{"id": "tbl-48", "code": "28b5ea4c", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "자격검증 일정이 근거에 없다고 함."}
+{"id": "tbl-48", "code": "6c126702", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "자격검증 기간이 확인되지 않는다고 함."}
+{"id": "tbl-48", "code": "6c126702", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "자격검증의 시작·종료일을 확인할 수 없다고 함."}
+{"id": "tbl-49", "code": "264f256c", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-49", "code": "264f256c", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 110% 기준도 그림의 표와 같음."}
+{"id": "tbl-49", "code": "39adacef", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-49", "code": "39adacef", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 110% 기준도 그림의 표와 같음."}
+{"id": "tbl-49", "code": "9bd49cfa", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-49", "code": "9bd49cfa", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 110% 기준도 그림의 표와 같음."}
+{"id": "tbl-50", "code": "2560d000", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-50", "code": "2560d000", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 120% 기준과 부모·본인 소득 합계도 그림과 같음."}
+{"id": "tbl-50", "code": "3e94437c", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-50", "code": "3e94437c", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 120% 기준과 부모·본인 소득 합계도 그림과 같음."}
+{"id": "tbl-50", "code": "e9c8b8be", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-50", "code": "e9c8b8be", "by": "채점자2", "correct": true, "wrong": null, "note": "덧붙인 120% 기준과 부모·본인 소득 합계도 그림과 같음."}

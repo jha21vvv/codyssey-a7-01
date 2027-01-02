@@ -1,0 +1,177 @@
+{
+ "dev-21": {
+  "가": "claude-opus-4-7",
+  "나": "claude-opus-4-8",
+  "다": "claude-haiku-4"
+ },
+ "dev-22": {
+  "가": "claude-haiku-4",
+  "나": "claude-opus-4-7",
+  "다": "claude-opus-4-8"
+ },
+ "dev-23": {
+  "가": "claude-haiku-4",
+  "나": "claude-opus-4-8",
+  "다": "claude-opus-4-7"
+ },
+ "dev-27": {
+  "가": "claude-opus-4-8",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-7"
+ },
+ "dev-29": {
+  "가": "claude-opus-4-8",
+  "나": "claude-haiku-4",
+  "다": "planted",
+  "라": "claude-opus-4-7"
+ },
+ "dev-31": {
+  "가": "claude-opus-4-7",
+  "나": "claude-opus-4-8",
+  "다": "claude-haiku-4"
+ },
+ "dev-32": {
+  "가": "claude-opus-4-7",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-8"
+ },
+ "dev-37": {
+  "가": "claude-opus-4-7",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-8"
+ },
+ "dev-38": {
+  "가": "claude-opus-4-8",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-7"
+ },
+ "dev-39": {
+  "가": "claude-opus-4-8",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-7"
+ },
+ "dev-42": {
+  "가": "claude-opus-4-8",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-7"
+ },
+ "dev-43": {
+  "가": "claude-opus-4-8",
+  "나": "planted",
+  "다": "claude-opus-4-7",
+  "라": "claude-haiku-4"
+ },
+ "dev-44": {
+  "가": "claude-opus-4-7",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-8"
+ },
+ "dev-45": {
+  "가": "claude-opus-4-8",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-7"
+ },
+ "dev-46": {
+  "가": "claude-haiku-4",
+  "나": "claude-opus-4-7",
+  "다": "claude-opus-4-8"
+ },
+ "dev-47": {
+  "가": "planted",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-8",
+  "라": "claude-opus-4-7"
+ },
+ "dev-51": {
+  "가": "claude-haiku-4",
+  "나": "claude-opus-4-8",
+  "다": "claude-opus-4-7"
+ },
+ "dev-53": {
+  "가": "claude-opus-4-7",
+  "나": "claude-opus-4-8",
+  "다": "claude-haiku-4"
+ },
+ "dev-54": {
+  "가": "claude-opus-4-7",
+  "나": "claude-opus-4-8",
+  "다": "claude-haiku-4"
+ },
+ "dev-55": {
+  "가": "claude-haiku-4",
+  "나": "claude-opus-4-7",
+  "다": "claude-opus-4-8"
+ },
+ "dev-56": {
+  "가": "claude-opus-4-8",
+  "나": "claude-opus-4-7",
+  "다": "claude-haiku-4"
+ },
+ "dev-64": {
+  "가": "claude-haiku-4",
+  "나": "claude-opus-4-7",
+  "다": "claude-opus-4-8"
+ },
+ "dev-66": {
+  "가": "claude-opus-4-8",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-7"
+ },
+ "dev-67": {
+  "가": "claude-opus-4-8",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-7"
+ },
+ "dev-68": {
+  "가": "planted",
+  "나": "claude-opus-4-8",
+  "다": "claude-opus-4-7",
+  "라": "claude-haiku-4"
+ },
+ "dev-69": {
+  "가": "claude-haiku-4",
+  "나": "planted",
+  "다": "claude-opus-4-8",
+  "라": "claude-opus-4-7"
+ },
+ "dev-72": {
+  "가": "claude-opus-4-8",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-7"
+ },
+ "dev-73": {
+  "가": "claude-opus-4-7",
+  "나": "claude-opus-4-8",
+  "다": "claude-haiku-4"
+ },
+ "dev-74": {
+  "가": "claude-opus-4-8",
+  "나": "claude-opus-4-7",
+  "다": "claude-haiku-4"
+ },
+ "dev-75": {
+  "가": "claude-opus-4-8",
+  "나": "claude-opus-4-7",
+  "다": "claude-haiku-4"
+ },
+ "dev-77": {
+  "가": "claude-haiku-4",
+  "나": "claude-opus-4-7",
+  "다": "claude-opus-4-8"
+ },
+ "dev-78": {
+  "가": "claude-haiku-4",
+  "나": "claude-opus-4-8",
+  "다": "claude-opus-4-7"
+ },
+ "dev-79": {
+  "가": "claude-opus-4-7",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-8"
+ },
+ "dev-80": {
+  "가": "claude-opus-4-7",
+  "나": "claude-haiku-4",
+  "다": "claude-opus-4-8"
+ }
+}

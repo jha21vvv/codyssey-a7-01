@@ -5,9 +5,20 @@ description = "공공임대주택 공고문을 근거로 답하는 QA 서비스"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
+    "anthropic==1.0.0",
+    "camelot-py==2.3.0",
     "docling",
+    "fastapi==0.170.9",
+    "mcp==2.4.1",
     "pdfplumber",
+    "psycopg[binary]==3.3.11",
     "pymupdf",
+    "sentence-transformers==6.3.0 ; sys_platform != 'darwin' or platform_machine != 'x86_64'",
+    "sentence-transformers==5.7.0 ; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "transformers==4.57.6 ; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "torch==2.2.2 ; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "numpy==1.26.4 ; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "uvicorn==0.58.0",
 ]
 
 [dependency-groups]
@@ -18,9 +29,30 @@ dev = [
 
 [tool.uv]
 package = false
+# 셋 가운데 하나라도 깔 것이 없으면 잠글 때 바로 알린다
+required-environments = [
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "sys_platform == 'darwin' and platform_machine == 'x86_64'",
+]
+# Intel 맥용 wheel이 나온 마지막 판으로 묶는다
+constraint-dependencies = [
+    "cryptography<49 ; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "pymupdf<1.29 ; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "docling-parse<=4.7.2 ; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "argon2-cffi-bindings<26 ; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "opencv-python-headless<5.1 ; sys_platform == 'darwin' and platform_machine == 'arm64'", # 5.1은 macOS 15부터
+    "nbconvert<7.18 ; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+]
 
 [tool.ruff]
 line-length = 100
+extend-exclude = ["experiments"] # 이미 잰 실험의 기록이라 고쳐 쓰지 않는다
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# 정규식과 지시문의 긴 글은 나누면 읽기 어렵다. 나머지는 지금의 코드에 남은 것이고 새 코드에는 쓰지 않는다
+"{src/notice_rag,src/preprocessing,tests,eval}/**" = ["E501", "E741", "B023", "B020", "UP031"]
+"src/notice_rag/understand.py" = ["F821", "F841"] # `before`는 첫 번째 시도에서 정해진다

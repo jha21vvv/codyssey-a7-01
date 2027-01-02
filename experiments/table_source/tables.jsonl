@@ -1,0 +1,621 @@
+{"id": "09-01", "doc_id": "09", "pages": [1], "kind": "plain", "group": "g09-01", "place": "top", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "09-03", "doc_id": "09", "pages": [3], "kind": "plain", "group": "g09-03", "place": "top", "rows": 31, "cols": 19, "source": "hwp"}
+{"id": "09-04", "doc_id": "09", "pages": [4], "kind": "plain", "group": "g09-04", "place": "top", "rows": 25, "cols": 19, "source": "hwp"}
+{"id": "09-05", "doc_id": "09", "pages": [5], "kind": "nested", "group": "g09-05", "place": "box", "rows": 6, "cols": 2, "source": "hwp"}
+{"id": "09-06", "doc_id": "09", "pages": [5, 6], "kind": "crossing", "group": "g09-06", "place": "box", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "09-08", "doc_id": "09", "pages": [7], "kind": "nested", "group": "g09-08", "place": "box", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "09-09", "doc_id": "09", "pages": [7], "kind": "nested", "group": "g09-09", "place": "box", "rows": 9, "cols": 6, "source": "hwp"}
+{"id": "09-10", "doc_id": "09", "pages": [8], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "09-11", "doc_id": "09", "pages": [8], "kind": "plain", "group": "g09-11", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "09-12", "doc_id": "09", "pages": [8], "kind": "plain", "group": "g09-12", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "09-15", "doc_id": "09", "pages": [9], "kind": "nested", "group": "g09-15", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "09-16", "doc_id": "09", "pages": [9], "kind": "nested", "group": "g09-16", "place": "box", "rows": 15, "cols": 6, "source": "hwp"}
+{"id": "09-17", "doc_id": "09", "pages": [10], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "09-18", "doc_id": "09", "pages": [10], "kind": "plain", "group": "g09-18", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "09-19", "doc_id": "09", "pages": [10], "kind": "plain", "group": "g09-12", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "09-22", "doc_id": "09", "pages": [11], "kind": "nested", "group": "g09-22", "place": "box", "rows": 7, "cols": 5, "source": "hwp"}
+{"id": "09-23", "doc_id": "09", "pages": [11, 12], "kind": "crossing", "group": "g09-23", "place": "box", "rows": 20, "cols": 7, "source": "hwp"}
+{"id": "09-24", "doc_id": "09", "pages": [12], "kind": "nested", "group": "g09-24", "place": "box", "rows": 7, "cols": 6, "source": "hwp"}
+{"id": "09-25", "doc_id": "09", "pages": [12], "kind": "plain", "group": "g09-25", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "09-26", "doc_id": "09", "pages": [12], "kind": "plain", "group": "g09-26", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "09-29", "doc_id": "09", "pages": [13], "kind": "nested", "group": "g09-08", "place": "box", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "09-30", "doc_id": "09", "pages": [13], "kind": "nested", "group": "g09-30", "place": "box", "rows": 9, "cols": 6, "source": "hwp"}
+{"id": "09-31", "doc_id": "09", "pages": [13], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "09-32", "doc_id": "09", "pages": [14], "kind": "plain", "group": "g09-25", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "09-36", "doc_id": "09", "pages": [15], "kind": "plain", "group": "g09-36", "place": "top", "rows": 4, "cols": 6, "source": "hwp"}
+{"id": "09-37", "doc_id": "09", "pages": [16], "kind": "plain", "group": "g09-37", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "09-38", "doc_id": "09", "pages": [16], "kind": "nested", "group": "g09-38", "place": "box", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "09-39", "doc_id": "09", "pages": [17], "kind": "nested", "group": "g09-39", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "09-40", "doc_id": "09", "pages": [19, 20], "kind": "crossing", "group": "g09-40", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "09-41", "doc_id": "09", "pages": [20], "kind": "plain", "group": "g09-41", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "09-42", "doc_id": "09", "pages": [20, 21], "kind": "crossing", "group": "g09-42", "place": "top", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "09-43", "doc_id": "09", "pages": [22], "kind": "plain", "group": "g09-43", "place": "top", "rows": 15, "cols": 5, "source": "hwp"}
+{"id": "09-44", "doc_id": "09", "pages": [23], "kind": "plain", "group": "g09-44", "place": "top", "rows": 17, "cols": 5, "source": "hwp"}
+{"id": "09-45", "doc_id": "09", "pages": [24], "kind": "plain", "group": "g09-45", "place": "top", "rows": 14, "cols": 5, "source": "hwp"}
+{"id": "09-46", "doc_id": "09", "pages": [26, 27], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "09-47", "doc_id": "09", "pages": [27, 28, 29], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 32, "cols": 5, "source": "hwp"}
+{"id": "09-48", "doc_id": "09", "pages": [29, 30, 31, 32, 33], "kind": "crossing", "group": "g09-48", "place": "top", "rows": 10, "cols": 2, "source": "hwp"}
+{"id": "09-49", "doc_id": "09", "pages": [30], "kind": "nested", "group": "g09-49", "place": "cell", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "09-50", "doc_id": "09", "pages": [31], "kind": "nested", "group": "g09-50", "place": "cell", "rows": 5, "cols": 3, "source": "hwp"}
+{"id": "09-51", "doc_id": "09", "pages": [32], "kind": "nested", "group": "g09-51", "place": "cell", "rows": 5, "cols": 3, "source": "hwp"}
+{"id": "09-52", "doc_id": "09", "pages": [33], "kind": "plain", "group": "g09-52", "place": "top", "rows": 5, "cols": 3, "source": "hwp"}
+{"id": "09-53", "doc_id": "09", "pages": [34], "kind": "plain", "group": "g09-53", "place": "top", "rows": 12, "cols": 3, "source": "hwp"}
+{"id": "09-54", "doc_id": "09", "pages": [34], "kind": "plain", "group": "g09-54", "place": "top", "rows": 18, "cols": 4, "source": "hwp"}
+{"id": "09-55", "doc_id": "09", "pages": [35], "kind": "plain", "group": "g09-55", "place": "top", "rows": 5, "cols": 2, "source": "hwp"}
+{"id": "10-02", "doc_id": "10", "pages": [2], "kind": "plain", "group": "g10-02", "place": "top", "rows": 7, "cols": 18, "source": "hwp"}
+{"id": "10-03", "doc_id": "10", "pages": [2], "kind": "plain", "group": "g10-03", "place": "top", "rows": 5, "cols": 18, "source": "hwp"}
+{"id": "10-04", "doc_id": "10", "pages": [4], "kind": "nested", "group": "g09-05", "place": "box", "rows": 6, "cols": 2, "source": "hwp"}
+{"id": "10-05", "doc_id": "10", "pages": [4], "kind": "nested", "group": "g09-06", "place": "box", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "10-07", "doc_id": "10", "pages": [5], "kind": "nested", "group": "g09-08", "place": "box", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "10-08", "doc_id": "10", "pages": [6], "kind": "nested", "group": "g09-09", "place": "box", "rows": 9, "cols": 6, "source": "hwp"}
+{"id": "10-09", "doc_id": "10", "pages": [6], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "10-10", "doc_id": "10", "pages": [6], "kind": "plain", "group": "g09-11", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "10-11", "doc_id": "10", "pages": [7], "kind": "plain", "group": "g09-12", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "10-14", "doc_id": "10", "pages": [7], "kind": "nested", "group": "g09-15", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "10-15", "doc_id": "10", "pages": [7, 8], "kind": "crossing", "group": "g09-16", "place": "box", "rows": 15, "cols": 6, "source": "hwp"}
+{"id": "10-16", "doc_id": "10", "pages": [8], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "10-17", "doc_id": "10", "pages": [8], "kind": "plain", "group": "g09-18", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "10-18", "doc_id": "10", "pages": [9], "kind": "plain", "group": "g09-12", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "10-21", "doc_id": "10", "pages": [9], "kind": "nested", "group": "g09-22", "place": "box", "rows": 7, "cols": 5, "source": "hwp"}
+{"id": "10-22", "doc_id": "10", "pages": [10], "kind": "nested", "group": "g09-23", "place": "box", "rows": 20, "cols": 7, "source": "hwp"}
+{"id": "10-23", "doc_id": "10", "pages": [10], "kind": "nested", "group": "g09-24", "place": "box", "rows": 7, "cols": 6, "source": "hwp"}
+{"id": "10-24", "doc_id": "10", "pages": [11], "kind": "plain", "group": "g09-25", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "10-25", "doc_id": "10", "pages": [11], "kind": "plain", "group": "g09-26", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "10-29", "doc_id": "10", "pages": [12], "kind": "plain", "group": "g10-29", "place": "top", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "10-30", "doc_id": "10", "pages": [13], "kind": "plain", "group": "g09-37", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "10-31", "doc_id": "10", "pages": [13], "kind": "nested", "group": "g09-38", "place": "box", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "10-32", "doc_id": "10", "pages": [16], "kind": "plain", "group": "g09-40", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "10-33", "doc_id": "10", "pages": [17], "kind": "plain", "group": "g09-41", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "10-34", "doc_id": "10", "pages": [17, 18], "kind": "crossing", "group": "g09-42", "place": "top", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "10-35", "doc_id": "10", "pages": [18, 19], "kind": "crossing", "group": "g09-43", "place": "top", "rows": 15, "cols": 5, "source": "hwp"}
+{"id": "10-36", "doc_id": "10", "pages": [20], "kind": "plain", "group": "g09-44", "place": "top", "rows": 17, "cols": 5, "source": "hwp"}
+{"id": "10-37", "doc_id": "10", "pages": [21], "kind": "plain", "group": "g09-45", "place": "top", "rows": 14, "cols": 5, "source": "hwp"}
+{"id": "10-38", "doc_id": "10", "pages": [23, 24], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "10-39", "doc_id": "10", "pages": [24, 25, 26], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 32, "cols": 5, "source": "hwp"}
+{"id": "10-40", "doc_id": "10", "pages": [26, 27, 28, 29, 30], "kind": "crossing", "group": "g10-40", "place": "top", "rows": 12, "cols": 3, "source": "hwp"}
+{"id": "10-41", "doc_id": "10", "pages": [26], "kind": "nested", "group": "g09-49", "place": "cell", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "10-42", "doc_id": "10", "pages": [28], "kind": "nested", "group": "g09-50", "place": "cell", "rows": 5, "cols": 3, "source": "hwp"}
+{"id": "10-43", "doc_id": "10", "pages": [30], "kind": "plain", "group": "g10-43", "place": "top", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "10-44", "doc_id": "10", "pages": [31], "kind": "plain", "group": "g10-44", "place": "top", "rows": 5, "cols": 2, "source": "hwp"}
+{"id": "11-01", "doc_id": "11", "pages": [1], "kind": "plain", "group": "g11-01", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "11-03", "doc_id": "11", "pages": [3], "kind": "plain", "group": "g11-03", "place": "top", "rows": 17, "cols": 18, "source": "hwp"}
+{"id": "11-04", "doc_id": "11", "pages": [3], "kind": "plain", "group": "g11-04", "place": "top", "rows": 15, "cols": 18, "source": "hwp"}
+{"id": "11-05", "doc_id": "11", "pages": [4], "kind": "nested", "group": "g09-05", "place": "box", "rows": 6, "cols": 2, "source": "hwp"}
+{"id": "11-06", "doc_id": "11", "pages": [5], "kind": "nested", "group": "g09-06", "place": "box", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "11-08", "doc_id": "11", "pages": [6], "kind": "nested", "group": "g09-08", "place": "box", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "11-09", "doc_id": "11", "pages": [6], "kind": "nested", "group": "g09-09", "place": "box", "rows": 9, "cols": 6, "source": "hwp"}
+{"id": "11-10", "doc_id": "11", "pages": [7], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "11-11", "doc_id": "11", "pages": [7], "kind": "plain", "group": "g09-11", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "11-12", "doc_id": "11", "pages": [7], "kind": "plain", "group": "g09-12", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "11-15", "doc_id": "11", "pages": [8], "kind": "nested", "group": "g09-15", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "11-16", "doc_id": "11", "pages": [8, 9], "kind": "crossing", "group": "g09-16", "place": "box", "rows": 15, "cols": 6, "source": "hwp"}
+{"id": "11-17", "doc_id": "11", "pages": [9], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "11-18", "doc_id": "11", "pages": [9], "kind": "plain", "group": "g09-18", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "11-19", "doc_id": "11", "pages": [9], "kind": "plain", "group": "g09-12", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "11-22", "doc_id": "11", "pages": [10], "kind": "nested", "group": "g09-22", "place": "box", "rows": 7, "cols": 5, "source": "hwp"}
+{"id": "11-23", "doc_id": "11", "pages": [10, 11], "kind": "crossing", "group": "g09-23", "place": "box", "rows": 20, "cols": 7, "source": "hwp"}
+{"id": "11-24", "doc_id": "11", "pages": [11], "kind": "nested", "group": "g09-24", "place": "box", "rows": 7, "cols": 6, "source": "hwp"}
+{"id": "11-25", "doc_id": "11", "pages": [11], "kind": "plain", "group": "g09-25", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "11-26", "doc_id": "11", "pages": [12], "kind": "plain", "group": "g09-26", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "11-29", "doc_id": "11", "pages": [12], "kind": "nested", "group": "g09-08", "place": "box", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "11-30", "doc_id": "11", "pages": [12], "kind": "nested", "group": "g09-30", "place": "box", "rows": 9, "cols": 6, "source": "hwp"}
+{"id": "11-31", "doc_id": "11", "pages": [13], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "11-32", "doc_id": "11", "pages": [13], "kind": "plain", "group": "g09-25", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "11-33", "doc_id": "11", "pages": [13], "kind": "plain", "group": "g11-33", "place": "top", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "11-37", "doc_id": "11", "pages": [14], "kind": "plain", "group": "g11-37", "place": "top", "rows": 4, "cols": 6, "source": "hwp"}
+{"id": "11-38", "doc_id": "11", "pages": [15], "kind": "plain", "group": "g09-37", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "11-39", "doc_id": "11", "pages": [16], "kind": "nested", "group": "g09-38", "place": "box", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "11-40", "doc_id": "11", "pages": [16], "kind": "nested", "group": "g11-40", "place": "box", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "11-41", "doc_id": "11", "pages": [19], "kind": "plain", "group": "g11-41", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "11-42", "doc_id": "11", "pages": [20], "kind": "plain", "group": "g11-42", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "11-43", "doc_id": "11", "pages": [20, 21], "kind": "crossing", "group": "g09-42", "place": "top", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "11-44", "doc_id": "11", "pages": [21, 22], "kind": "crossing", "group": "g09-43", "place": "top", "rows": 17, "cols": 5, "source": "hwp"}
+{"id": "11-45", "doc_id": "11", "pages": [23], "kind": "plain", "group": "g09-44", "place": "top", "rows": 17, "cols": 5, "source": "hwp"}
+{"id": "11-46", "doc_id": "11", "pages": [24], "kind": "plain", "group": "g11-46", "place": "top", "rows": 23, "cols": 5, "source": "hwp"}
+{"id": "11-47", "doc_id": "11", "pages": [26, 27], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "11-48", "doc_id": "11", "pages": [28, 29, 30], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 32, "cols": 5, "source": "hwp"}
+{"id": "11-49", "doc_id": "11", "pages": [30, 31, 32, 33, 34, 35], "kind": "crossing", "group": "g11-49", "place": "top", "rows": 10, "cols": 2, "source": "hwp"}
+{"id": "11-50", "doc_id": "11", "pages": [30], "kind": "nested", "group": "g09-49", "place": "cell", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "11-51", "doc_id": "11", "pages": [31], "kind": "nested", "group": "g09-50", "place": "cell", "rows": 5, "cols": 3, "source": "hwp"}
+{"id": "11-58", "doc_id": "11", "pages": [36], "kind": "nested", "group": "g11-58", "place": "cell", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "11-59", "doc_id": "11", "pages": [36, 37], "kind": "crossing", "group": "g11-59", "place": "top", "rows": 59, "cols": 3, "source": "hwp"}
+{"id": "11-60", "doc_id": "11", "pages": [37, 38], "kind": "crossing", "group": "g11-60", "place": "top", "rows": 14, "cols": 3, "source": "hwp"}
+{"id": "11-61", "doc_id": "11", "pages": [38], "kind": "plain", "group": "g11-61", "place": "top", "rows": 3, "cols": 5, "source": "hwp"}
+{"id": "11-62", "doc_id": "11", "pages": [38], "kind": "plain", "group": "g09-53", "place": "top", "rows": 12, "cols": 3, "source": "hwp"}
+{"id": "11-63", "doc_id": "11", "pages": [38, 39], "kind": "crossing", "group": "g09-54", "place": "top", "rows": 18, "cols": 4, "source": "hwp"}
+{"id": "11-64", "doc_id": "11", "pages": [40], "kind": "plain", "group": "g11-64", "place": "top", "rows": 5, "cols": 2, "source": "hwp"}
+{"id": "12-02", "doc_id": "12", "pages": [2], "kind": "plain", "group": "g12-02", "place": "top", "rows": 19, "cols": 18, "source": "hwp"}
+{"id": "12-03", "doc_id": "12", "pages": [3], "kind": "nested", "group": "g09-05", "place": "box", "rows": 6, "cols": 2, "source": "hwp"}
+{"id": "12-04", "doc_id": "12", "pages": [4], "kind": "nested", "group": "g09-06", "place": "box", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "12-06", "doc_id": "12", "pages": [5], "kind": "nested", "group": "g09-08", "place": "box", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "12-07", "doc_id": "12", "pages": [5], "kind": "nested", "group": "g09-09", "place": "box", "rows": 9, "cols": 6, "source": "hwp"}
+{"id": "12-08", "doc_id": "12", "pages": [6], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "12-09", "doc_id": "12", "pages": [6], "kind": "plain", "group": "g09-11", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "12-10", "doc_id": "12", "pages": [6], "kind": "plain", "group": "g09-12", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "12-11", "doc_id": "12", "pages": [6], "kind": "plain", "group": "g12-11", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "12-13", "doc_id": "12", "pages": [7], "kind": "nested", "group": "g09-15", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "12-14", "doc_id": "12", "pages": [7], "kind": "nested", "group": "g09-16", "place": "box", "rows": 15, "cols": 6, "source": "hwp"}
+{"id": "12-15", "doc_id": "12", "pages": [8], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "12-16", "doc_id": "12", "pages": [8], "kind": "plain", "group": "g09-18", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "12-17", "doc_id": "12", "pages": [8], "kind": "plain", "group": "g09-12", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "12-18", "doc_id": "12", "pages": [8], "kind": "plain", "group": "g12-11", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "12-20", "doc_id": "12", "pages": [9], "kind": "nested", "group": "g09-22", "place": "box", "rows": 7, "cols": 5, "source": "hwp"}
+{"id": "12-21", "doc_id": "12", "pages": [9, 10], "kind": "crossing", "group": "g09-23", "place": "box", "rows": 20, "cols": 7, "source": "hwp"}
+{"id": "12-22", "doc_id": "12", "pages": [10], "kind": "nested", "group": "g09-24", "place": "box", "rows": 7, "cols": 6, "source": "hwp"}
+{"id": "12-23", "doc_id": "12", "pages": [10], "kind": "plain", "group": "g09-25", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "12-24", "doc_id": "12", "pages": [10], "kind": "plain", "group": "g09-26", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "12-25", "doc_id": "12", "pages": [11], "kind": "plain", "group": "g12-25", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "12-27", "doc_id": "12", "pages": [11], "kind": "nested", "group": "g09-08", "place": "box", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "12-28", "doc_id": "12", "pages": [11], "kind": "nested", "group": "g09-30", "place": "box", "rows": 9, "cols": 6, "source": "hwp"}
+{"id": "12-29", "doc_id": "12", "pages": [11], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "12-30", "doc_id": "12", "pages": [12], "kind": "plain", "group": "g09-25", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "12-31", "doc_id": "12", "pages": [12], "kind": "plain", "group": "g11-33", "place": "top", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "12-32", "doc_id": "12", "pages": [12], "kind": "plain", "group": "g12-25", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "12-33", "doc_id": "12", "pages": [12], "kind": "plain", "group": "g12-25", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "12-35", "doc_id": "12", "pages": [13], "kind": "plain", "group": "g12-25", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "12-36", "doc_id": "12", "pages": [13], "kind": "plain", "group": "g12-36", "place": "top", "rows": 4, "cols": 6, "source": "hwp"}
+{"id": "12-37", "doc_id": "12", "pages": [14], "kind": "plain", "group": "g09-37", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "12-38", "doc_id": "12", "pages": [14], "kind": "nested", "group": "g09-38", "place": "box", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "12-39", "doc_id": "12", "pages": [15], "kind": "nested", "group": "g12-39", "place": "box", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "12-40", "doc_id": "12", "pages": [16], "kind": "plain", "group": "g09-41", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "12-41", "doc_id": "12", "pages": [16, 17], "kind": "crossing", "group": "g09-42", "place": "top", "rows": 11, "cols": 3, "source": "hwp"}
+{"id": "12-42", "doc_id": "12", "pages": [17, 18, 19], "kind": "crossing", "group": "g12-42", "place": "top", "rows": 13, "cols": 4, "source": "hwp"}
+{"id": "12-43", "doc_id": "12", "pages": [21, 22], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "12-44", "doc_id": "12", "pages": [22, 23, 24], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 32, "cols": 5, "source": "hwp"}
+{"id": "12-45", "doc_id": "12", "pages": [24, 25, 26, 27], "kind": "crossing", "group": "g09-48", "place": "top", "rows": 10, "cols": 2, "source": "hwp"}
+{"id": "12-46", "doc_id": "12", "pages": [24], "kind": "nested", "group": "g09-49", "place": "cell", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "12-47", "doc_id": "12", "pages": [25], "kind": "nested", "group": "g09-50", "place": "cell", "rows": 5, "cols": 3, "source": "hwp"}
+{"id": "12-48", "doc_id": "12", "pages": [27], "kind": "plain", "group": "g12-48", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "12-49", "doc_id": "12", "pages": [27], "kind": "plain", "group": "g12-49", "place": "top", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "12-50", "doc_id": "12", "pages": [27], "kind": "plain", "group": "g09-53", "place": "top", "rows": 12, "cols": 3, "source": "hwp"}
+{"id": "12-51", "doc_id": "12", "pages": [28], "kind": "plain", "group": "g09-54", "place": "top", "rows": 18, "cols": 4, "source": "hwp"}
+{"id": "12-52", "doc_id": "12", "pages": [29], "kind": "plain", "group": "g12-52", "place": "top", "rows": 5, "cols": 2, "source": "hwp"}
+{"id": "13-01", "doc_id": "13", "pages": [2], "kind": "nested", "group": "g13-01", "place": "box", "rows": 2, "cols": 6, "source": "hwp"}
+{"id": "13-02", "doc_id": "13", "pages": [2], "kind": "plain", "group": "g13-02", "place": "top", "rows": 5, "cols": 11, "source": "hwp"}
+{"id": "13-03", "doc_id": "13", "pages": [2], "kind": "plain", "group": "g13-03", "place": "top", "rows": 7, "cols": 13, "source": "hwp"}
+{"id": "13-04", "doc_id": "13", "pages": [3], "kind": "nested", "group": "g09-05", "place": "box", "rows": 6, "cols": 2, "source": "hwp"}
+{"id": "13-05", "doc_id": "13", "pages": [4], "kind": "nested", "group": "g09-06", "place": "box", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "13-07", "doc_id": "13", "pages": [5], "kind": "nested", "group": "g09-08", "place": "box", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "13-08", "doc_id": "13", "pages": [5], "kind": "nested", "group": "g09-09", "place": "box", "rows": 9, "cols": 6, "source": "hwp"}
+{"id": "13-09", "doc_id": "13", "pages": [6], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "13-10", "doc_id": "13", "pages": [6], "kind": "plain", "group": "g13-10", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "13-11", "doc_id": "13", "pages": [6], "kind": "plain", "group": "g09-12", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "13-12", "doc_id": "13", "pages": [6], "kind": "plain", "group": "g13-12", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "13-14", "doc_id": "13", "pages": [7], "kind": "nested", "group": "g09-08", "place": "box", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "13-15", "doc_id": "13", "pages": [7], "kind": "nested", "group": "g09-30", "place": "box", "rows": 9, "cols": 6, "source": "hwp"}
+{"id": "13-16", "doc_id": "13", "pages": [7], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "13-17", "doc_id": "13", "pages": [8], "kind": "plain", "group": "g09-25", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "13-18", "doc_id": "13", "pages": [8], "kind": "plain", "group": "g13-18", "place": "top", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "13-19", "doc_id": "13", "pages": [9], "kind": "plain", "group": "g09-37", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "13-20", "doc_id": "13", "pages": [10], "kind": "nested", "group": "g09-38", "place": "box", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "13-21", "doc_id": "13", "pages": [10, 11], "kind": "crossing", "group": "g13-21", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "13-22", "doc_id": "13", "pages": [13, 14], "kind": "crossing", "group": "g13-22", "place": "top", "rows": 11, "cols": 3, "source": "hwp"}
+{"id": "13-23", "doc_id": "13", "pages": [14], "kind": "plain", "group": "g13-23", "place": "top", "rows": 4, "cols": 4, "source": "hwp"}
+{"id": "13-24", "doc_id": "13", "pages": [14], "kind": "plain", "group": "g09-41", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "13-25", "doc_id": "13", "pages": [15], "kind": "plain", "group": "g13-25", "place": "top", "rows": 2, "cols": 4, "source": "hwp"}
+{"id": "13-27", "doc_id": "13", "pages": [17, 18], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "13-28", "doc_id": "13", "pages": [18, 19, 20], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 32, "cols": 5, "source": "hwp"}
+{"id": "13-29", "doc_id": "13", "pages": [21, 22, 23, 24], "kind": "crossing", "group": "g13-29", "place": "top", "rows": 11, "cols": 2, "source": "hwp"}
+{"id": "13-30", "doc_id": "13", "pages": [21], "kind": "nested", "group": "g13-30", "place": "cell", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "13-31", "doc_id": "13", "pages": [22], "kind": "nested", "group": "g09-50", "place": "cell", "rows": 5, "cols": 3, "source": "hwp"}
+{"id": "13-32", "doc_id": "13", "pages": [24], "kind": "plain", "group": "g13-32", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "13-33", "doc_id": "13", "pages": [24], "kind": "plain", "group": "g13-33", "place": "top", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "13-34", "doc_id": "13", "pages": [25], "kind": "plain", "group": "g13-34", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "15-02", "doc_id": "15", "pages": [2], "kind": "plain", "group": "g15-02", "place": "top", "rows": 13, "cols": 19, "source": "hwp"}
+{"id": "15-03", "doc_id": "15", "pages": [3], "kind": "nested", "group": "g09-05", "place": "box", "rows": 6, "cols": 2, "source": "hwp"}
+{"id": "15-04", "doc_id": "15", "pages": [4], "kind": "nested", "group": "g09-06", "place": "box", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "15-06", "doc_id": "15", "pages": [5], "kind": "nested", "group": "g09-08", "place": "box", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "15-07", "doc_id": "15", "pages": [5], "kind": "nested", "group": "g09-09", "place": "box", "rows": 9, "cols": 6, "source": "hwp"}
+{"id": "15-08", "doc_id": "15", "pages": [6], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "15-09", "doc_id": "15", "pages": [6], "kind": "plain", "group": "g09-11", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "15-10", "doc_id": "15", "pages": [6], "kind": "plain", "group": "g15-10", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "15-11", "doc_id": "15", "pages": [6], "kind": "plain", "group": "g15-11", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "15-13", "doc_id": "15", "pages": [7], "kind": "nested", "group": "g09-15", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "15-14", "doc_id": "15", "pages": [7], "kind": "nested", "group": "g09-16", "place": "box", "rows": 15, "cols": 6, "source": "hwp"}
+{"id": "15-15", "doc_id": "15", "pages": [8], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "15-16", "doc_id": "15", "pages": [8], "kind": "plain", "group": "g09-18", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "15-17", "doc_id": "15", "pages": [8], "kind": "plain", "group": "g15-10", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "15-18", "doc_id": "15", "pages": [9], "kind": "plain", "group": "g15-11", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "15-20", "doc_id": "15", "pages": [9], "kind": "nested", "group": "g09-22", "place": "box", "rows": 7, "cols": 5, "source": "hwp"}
+{"id": "15-21", "doc_id": "15", "pages": [9, 10], "kind": "crossing", "group": "g09-23", "place": "box", "rows": 20, "cols": 7, "source": "hwp"}
+{"id": "15-22", "doc_id": "15", "pages": [10], "kind": "nested", "group": "g09-24", "place": "box", "rows": 7, "cols": 6, "source": "hwp"}
+{"id": "15-23", "doc_id": "15", "pages": [10], "kind": "plain", "group": "g09-25", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "15-24", "doc_id": "15", "pages": [11], "kind": "plain", "group": "g15-24", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "15-25", "doc_id": "15", "pages": [11], "kind": "plain", "group": "g15-25", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "15-26", "doc_id": "15", "pages": [12], "kind": "plain", "group": "g15-26", "place": "top", "rows": 3, "cols": 7, "source": "hwp"}
+{"id": "15-27", "doc_id": "15", "pages": [12], "kind": "plain", "group": "g09-37", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "15-28", "doc_id": "15", "pages": [13], "kind": "nested", "group": "g09-38", "place": "box", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "15-29", "doc_id": "15", "pages": [15, 16], "kind": "crossing", "group": "g09-42", "place": "top", "rows": 11, "cols": 3, "source": "hwp"}
+{"id": "15-30", "doc_id": "15", "pages": [17], "kind": "plain", "group": "g09-43", "place": "top", "rows": 17, "cols": 4, "source": "hwp"}
+{"id": "15-31", "doc_id": "15", "pages": [18], "kind": "plain", "group": "g09-44", "place": "top", "rows": 17, "cols": 4, "source": "hwp"}
+{"id": "15-32", "doc_id": "15", "pages": [20, 21], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "15-33", "doc_id": "15", "pages": [22, 23, 24], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 32, "cols": 5, "source": "hwp"}
+{"id": "15-34", "doc_id": "15", "pages": [24, 25, 26, 27], "kind": "crossing", "group": "g09-48", "place": "top", "rows": 10, "cols": 2, "source": "hwp"}
+{"id": "15-35", "doc_id": "15", "pages": [24], "kind": "nested", "group": "g09-49", "place": "cell", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "15-36", "doc_id": "15", "pages": [25], "kind": "nested", "group": "g09-50", "place": "cell", "rows": 5, "cols": 3, "source": "hwp"}
+{"id": "15-37", "doc_id": "15", "pages": [27], "kind": "plain", "group": "g15-37", "place": "top", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "15-38", "doc_id": "15", "pages": [28], "kind": "plain", "group": "g09-53", "place": "top", "rows": 12, "cols": 3, "source": "hwp"}
+{"id": "15-39", "doc_id": "15", "pages": [28], "kind": "plain", "group": "g09-54", "place": "top", "rows": 18, "cols": 4, "source": "hwp"}
+{"id": "15-40", "doc_id": "15", "pages": [29], "kind": "plain", "group": "g15-40", "place": "top", "rows": 5, "cols": 2, "source": "hwp"}
+{"id": "17-02", "doc_id": "17", "pages": [2], "kind": "plain", "group": "g17-02", "place": "top", "rows": 6, "cols": 13, "source": "hwp"}
+{"id": "17-03", "doc_id": "17", "pages": [2], "kind": "plain", "group": "g17-03", "place": "top", "rows": 7, "cols": 8, "source": "hwp"}
+{"id": "17-04", "doc_id": "17", "pages": [3], "kind": "nested", "group": "g09-05", "place": "box", "rows": 6, "cols": 2, "source": "hwp"}
+{"id": "17-05", "doc_id": "17", "pages": [3], "kind": "nested", "group": "g17-05", "place": "box", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "17-07", "doc_id": "17", "pages": [5], "kind": "nested", "group": "g09-22", "place": "box", "rows": 7, "cols": 5, "source": "hwp"}
+{"id": "17-08", "doc_id": "17", "pages": [5], "kind": "nested", "group": "g09-23", "place": "box", "rows": 20, "cols": 7, "source": "hwp"}
+{"id": "17-09", "doc_id": "17", "pages": [6], "kind": "nested", "group": "g09-24", "place": "box", "rows": 7, "cols": 6, "source": "hwp"}
+{"id": "17-10", "doc_id": "17", "pages": [6], "kind": "plain", "group": "g09-25", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "17-11", "doc_id": "17", "pages": [6], "kind": "plain", "group": "g17-11", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "17-12", "doc_id": "17", "pages": [7], "kind": "plain", "group": "g17-12", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "17-13", "doc_id": "17", "pages": [7], "kind": "plain", "group": "g17-13", "place": "top", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "17-14", "doc_id": "17", "pages": [7], "kind": "plain", "group": "g17-14", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "17-15", "doc_id": "17", "pages": [7], "kind": "plain", "group": "g17-15", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "17-17", "doc_id": "17", "pages": [8], "kind": "plain", "group": "g17-17", "place": "top", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "17-18", "doc_id": "17", "pages": [8], "kind": "plain", "group": "g17-11", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "17-19", "doc_id": "17", "pages": [8], "kind": "plain", "group": "g17-19", "place": "top", "rows": 4, "cols": 4, "source": "hwp"}
+{"id": "17-20", "doc_id": "17", "pages": [8], "kind": "plain", "group": "g17-20", "place": "top", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "17-21", "doc_id": "17", "pages": [9], "kind": "plain", "group": "g17-12", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "17-22", "doc_id": "17", "pages": [9], "kind": "plain", "group": "g17-19", "place": "top", "rows": 4, "cols": 4, "source": "hwp"}
+{"id": "17-23", "doc_id": "17", "pages": [9], "kind": "plain", "group": "g17-20", "place": "top", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "17-24", "doc_id": "17", "pages": [9], "kind": "plain", "group": "g17-24", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "17-26", "doc_id": "17", "pages": [9], "kind": "plain", "group": "g17-26", "place": "top", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "17-27", "doc_id": "17", "pages": [10], "kind": "plain", "group": "g17-27", "place": "top", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "17-28", "doc_id": "17", "pages": [11], "kind": "plain", "group": "g09-37", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "17-29", "doc_id": "17", "pages": [11], "kind": "nested", "group": "g09-38", "place": "box", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "17-30", "doc_id": "17", "pages": [12], "kind": "nested", "group": "g17-30", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "17-31", "doc_id": "17", "pages": [13], "kind": "plain", "group": "g09-41", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "17-32", "doc_id": "17", "pages": [14, 15], "kind": "crossing", "group": "g17-32", "place": "top", "rows": 11, "cols": 3, "source": "hwp"}
+{"id": "17-33", "doc_id": "17", "pages": [15], "kind": "plain", "group": "g17-33", "place": "top", "rows": 6, "cols": 4, "source": "hwp"}
+{"id": "17-34", "doc_id": "17", "pages": [16], "kind": "plain", "group": "g17-34", "place": "top", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "17-35", "doc_id": "17", "pages": [16], "kind": "plain", "group": "g17-35", "place": "top", "rows": 9, "cols": 3, "source": "hwp"}
+{"id": "17-36", "doc_id": "17", "pages": [17], "kind": "plain", "group": "g13-25", "place": "top", "rows": 2, "cols": 4, "source": "hwp"}
+{"id": "17-37", "doc_id": "17", "pages": [17], "kind": "plain", "group": "g17-37", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "17-38", "doc_id": "17", "pages": [19, 20, 21], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 9, "cols": 3, "source": "hwp"}
+{"id": "17-39", "doc_id": "17", "pages": [21, 22, 23], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 32, "cols": 5, "source": "hwp"}
+{"id": "17-40", "doc_id": "17", "pages": [23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37], "kind": "crossing", "group": "g17-40", "place": "top", "rows": 12, "cols": 2, "source": "hwp"}
+{"id": "17-41", "doc_id": "17", "pages": [23], "kind": "nested", "group": "g17-41", "place": "cell", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "17-42", "doc_id": "17", "pages": [24], "kind": "nested", "group": "g09-50", "place": "cell", "rows": 5, "cols": 3, "source": "hwp"}
+{"id": "17-43", "doc_id": "17", "pages": [38, 39], "kind": "crossing", "group": "g17-43", "place": "top", "rows": 70, "cols": 3, "source": "hwp"}
+{"id": "17-44", "doc_id": "17", "pages": [39], "kind": "plain", "group": "g17-44", "place": "top", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "17-45", "doc_id": "17", "pages": [39], "kind": "plain", "group": "g17-45", "place": "top", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "17-46", "doc_id": "17", "pages": [39], "kind": "plain", "group": "g09-53", "place": "top", "rows": 12, "cols": 3, "source": "hwp"}
+{"id": "17-47", "doc_id": "17", "pages": [40], "kind": "plain", "group": "g09-54", "place": "top", "rows": 18, "cols": 4, "source": "hwp"}
+{"id": "17-48", "doc_id": "17", "pages": [41], "kind": "plain", "group": "g17-48", "place": "top", "rows": 5, "cols": 2, "source": "hwp"}
+{"id": "18-02", "doc_id": "18", "pages": [2], "kind": "plain", "group": "g18-02", "place": "top", "rows": 19, "cols": 18, "source": "hwp"}
+{"id": "18-03", "doc_id": "18", "pages": [4], "kind": "nested", "group": "g09-05", "place": "box", "rows": 6, "cols": 2, "source": "hwp"}
+{"id": "18-04", "doc_id": "18", "pages": [4], "kind": "nested", "group": "g09-06", "place": "box", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "18-05", "doc_id": "18", "pages": [5], "kind": "nested", "group": "g18-05", "place": "box", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "18-07", "doc_id": "18", "pages": [6], "kind": "nested", "group": "g18-07", "place": "box", "rows": 8, "cols": 5, "source": "hwp"}
+{"id": "18-08", "doc_id": "18", "pages": [6], "kind": "nested", "group": "g18-08", "place": "box", "rows": 18, "cols": 7, "source": "hwp"}
+{"id": "18-09", "doc_id": "18", "pages": [6], "kind": "nested", "group": "g09-24", "place": "box", "rows": 7, "cols": 6, "source": "hwp"}
+{"id": "18-10", "doc_id": "18", "pages": [7], "kind": "plain", "group": "g18-05", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "18-13", "doc_id": "18", "pages": [7], "kind": "nested", "group": "g09-08", "place": "box", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "18-14", "doc_id": "18", "pages": [8], "kind": "nested", "group": "g09-09", "place": "box", "rows": 9, "cols": 6, "source": "hwp"}
+{"id": "18-15", "doc_id": "18", "pages": [8], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "18-16", "doc_id": "18", "pages": [8], "kind": "plain", "group": "g09-11", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "18-17", "doc_id": "18", "pages": [9], "kind": "plain", "group": "g18-17", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "18-19", "doc_id": "18", "pages": [9], "kind": "nested", "group": "g09-15", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "18-20", "doc_id": "18", "pages": [9, 10], "kind": "crossing", "group": "g09-16", "place": "box", "rows": 15, "cols": 6, "source": "hwp"}
+{"id": "18-21", "doc_id": "18", "pages": [10], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "18-22", "doc_id": "18", "pages": [10], "kind": "plain", "group": "g09-18", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "18-23", "doc_id": "18", "pages": [10], "kind": "plain", "group": "g18-17", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "18-25", "doc_id": "18", "pages": [11], "kind": "nested", "group": "g09-22", "place": "box", "rows": 7, "cols": 5, "source": "hwp"}
+{"id": "18-26", "doc_id": "18", "pages": [11, 12], "kind": "crossing", "group": "g09-23", "place": "box", "rows": 20, "cols": 7, "source": "hwp"}
+{"id": "18-27", "doc_id": "18", "pages": [12], "kind": "nested", "group": "g09-24", "place": "box", "rows": 7, "cols": 6, "source": "hwp"}
+{"id": "18-28", "doc_id": "18", "pages": [12], "kind": "plain", "group": "g09-25", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "18-29", "doc_id": "18", "pages": [12], "kind": "plain", "group": "g18-29", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "18-31", "doc_id": "18", "pages": [13], "kind": "nested", "group": "g09-08", "place": "box", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "18-32", "doc_id": "18", "pages": [13], "kind": "nested", "group": "g09-30", "place": "box", "rows": 9, "cols": 6, "source": "hwp"}
+{"id": "18-33", "doc_id": "18", "pages": [13], "kind": "nested", "group": "g09-10", "place": "box", "rows": 8, "cols": 4, "source": "hwp"}
+{"id": "18-34", "doc_id": "18", "pages": [13], "kind": "plain", "group": "g09-25", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "18-35", "doc_id": "18", "pages": [14], "kind": "plain", "group": "g11-33", "place": "top", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "18-36", "doc_id": "18", "pages": [14], "kind": "plain", "group": "g12-25", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "18-37", "doc_id": "18", "pages": [14], "kind": "plain", "group": "g12-25", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "18-38", "doc_id": "18", "pages": [14], "kind": "plain", "group": "g12-36", "place": "top", "rows": 4, "cols": 6, "source": "hwp"}
+{"id": "18-39", "doc_id": "18", "pages": [15], "kind": "plain", "group": "g09-37", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "18-40", "doc_id": "18", "pages": [16], "kind": "nested", "group": "g09-38", "place": "box", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "18-41", "doc_id": "18", "pages": [16], "kind": "nested", "group": "g12-39", "place": "box", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "18-42", "doc_id": "18", "pages": [17], "kind": "plain", "group": "g09-41", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "18-43", "doc_id": "18", "pages": [18, 19], "kind": "crossing", "group": "g09-42", "place": "top", "rows": 11, "cols": 3, "source": "hwp"}
+{"id": "18-44", "doc_id": "18", "pages": [19, 20, 21], "kind": "crossing", "group": "g12-42", "place": "top", "rows": 13, "cols": 4, "source": "hwp"}
+{"id": "18-45", "doc_id": "18", "pages": [22, 23], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "18-46", "doc_id": "18", "pages": [24, 25], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 32, "cols": 5, "source": "hwp"}
+{"id": "18-47", "doc_id": "18", "pages": [25, 26, 27, 28], "kind": "crossing", "group": "g09-48", "place": "top", "rows": 10, "cols": 2, "source": "hwp"}
+{"id": "18-48", "doc_id": "18", "pages": [25], "kind": "nested", "group": "g18-48", "place": "cell", "rows": 5, "cols": 2, "source": "hwp"}
+{"id": "18-49", "doc_id": "18", "pages": [27], "kind": "nested", "group": "g09-50", "place": "cell", "rows": 5, "cols": 3, "source": "hwp"}
+{"id": "18-50", "doc_id": "18", "pages": [28], "kind": "plain", "group": "g18-50", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "18-51", "doc_id": "18", "pages": [28], "kind": "plain", "group": "g18-51", "place": "top", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "18-52", "doc_id": "18", "pages": [29], "kind": "plain", "group": "g09-53", "place": "top", "rows": 12, "cols": 3, "source": "hwp"}
+{"id": "18-53", "doc_id": "18", "pages": [29], "kind": "plain", "group": "g09-54", "place": "top", "rows": 18, "cols": 4, "source": "hwp"}
+{"id": "18-54", "doc_id": "18", "pages": [30], "kind": "plain", "group": "g12-52", "place": "top", "rows": 5, "cols": 2, "source": "hwp"}
+{"id": "19-02", "doc_id": "19", "pages": [2], "kind": "plain", "group": "g19-02", "place": "top", "rows": 9, "cols": 18, "source": "hwp"}
+{"id": "19-03", "doc_id": "19", "pages": [3], "kind": "nested", "group": "g09-05", "place": "box", "rows": 6, "cols": 2, "source": "hwp"}
+{"id": "19-04", "doc_id": "19", "pages": [3], "kind": "nested", "group": "g09-06", "place": "box", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "19-06", "doc_id": "19", "pages": [5], "kind": "nested", "group": "g09-22", "place": "box", "rows": 7, "cols": 5, "source": "hwp"}
+{"id": "19-07", "doc_id": "19", "pages": [5, 6], "kind": "crossing", "group": "g09-23", "place": "box", "rows": 20, "cols": 7, "source": "hwp"}
+{"id": "19-08", "doc_id": "19", "pages": [6], "kind": "nested", "group": "g09-24", "place": "box", "rows": 7, "cols": 6, "source": "hwp"}
+{"id": "19-09", "doc_id": "19", "pages": [6], "kind": "plain", "group": "g09-25", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "19-10", "doc_id": "19", "pages": [7], "kind": "plain", "group": "g09-26", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "19-13", "doc_id": "19", "pages": [7], "kind": "plain", "group": "g19-13", "place": "top", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "19-14", "doc_id": "19", "pages": [7], "kind": "plain", "group": "g09-26", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "19-16", "doc_id": "19", "pages": [8], "kind": "plain", "group": "g11-37", "place": "top", "rows": 4, "cols": 6, "source": "hwp"}
+{"id": "19-17", "doc_id": "19", "pages": [9], "kind": "plain", "group": "g09-37", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "19-18", "doc_id": "19", "pages": [10], "kind": "nested", "group": "g09-38", "place": "box", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "19-19", "doc_id": "19", "pages": [10], "kind": "nested", "group": "g11-40", "place": "box", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "19-20", "doc_id": "19", "pages": [13], "kind": "plain", "group": "g11-41", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "19-21", "doc_id": "19", "pages": [14], "kind": "plain", "group": "g11-42", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "19-22", "doc_id": "19", "pages": [14, 15], "kind": "crossing", "group": "g09-42", "place": "top", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "19-23", "doc_id": "19", "pages": [15, 16, 17], "kind": "crossing", "group": "g19-23", "place": "top", "rows": 30, "cols": 5, "source": "hwp"}
+{"id": "19-24", "doc_id": "19", "pages": [19, 20], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "19-25", "doc_id": "19", "pages": [20, 21, 22], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 32, "cols": 5, "source": "hwp"}
+{"id": "19-26", "doc_id": "19", "pages": [22, 23, 24, 25], "kind": "crossing", "group": "g19-26", "place": "top", "rows": 10, "cols": 2, "source": "hwp"}
+{"id": "19-27", "doc_id": "19", "pages": [22], "kind": "nested", "group": "g19-27", "place": "cell", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "19-28", "doc_id": "19", "pages": [23], "kind": "nested", "group": "g09-50", "place": "cell", "rows": 5, "cols": 3, "source": "hwp"}
+{"id": "19-29", "doc_id": "19", "pages": [26], "kind": "plain", "group": "g19-29", "place": "top", "rows": 48, "cols": 3, "source": "hwp"}
+{"id": "19-30", "doc_id": "19", "pages": [26, 27], "kind": "crossing", "group": "g19-30", "place": "top", "rows": 15, "cols": 2, "source": "hwp"}
+{"id": "19-31", "doc_id": "19", "pages": [27], "kind": "plain", "group": "g19-31", "place": "top", "rows": 2, "cols": 5, "source": "hwp"}
+{"id": "19-32", "doc_id": "19", "pages": [27], "kind": "plain", "group": "g09-53", "place": "top", "rows": 12, "cols": 3, "source": "hwp"}
+{"id": "19-33", "doc_id": "19", "pages": [28], "kind": "plain", "group": "g09-54", "place": "top", "rows": 18, "cols": 4, "source": "hwp"}
+{"id": "19-34", "doc_id": "19", "pages": [29], "kind": "plain", "group": "g11-64", "place": "top", "rows": 5, "cols": 2, "source": "hwp"}
+{"id": "27-03", "doc_id": "27", "pages": [1], "kind": "plain", "group": "g27-03", "place": "top", "rows": 2, "cols": 15, "source": "hwp"}
+{"id": "27-04", "doc_id": "27", "pages": [2], "kind": "plain", "group": "g27-04", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "27-05", "doc_id": "27", "pages": [2], "kind": "nested", "group": "g27-05", "place": "cell", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "27-07", "doc_id": "27", "pages": [3], "kind": "nested", "group": "g27-07", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "27-08", "doc_id": "27", "pages": [3], "kind": "nested", "group": "g27-08", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "27-09", "doc_id": "27", "pages": [4], "kind": "plain", "group": "g27-09", "place": "top", "rows": 5, "cols": 2, "source": "hwp"}
+{"id": "27-10", "doc_id": "27", "pages": [4], "kind": "plain", "group": "g27-10", "place": "top", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "27-11", "doc_id": "27", "pages": [4], "kind": "nested", "group": "g27-11", "place": "box", "rows": 3, "cols": 7, "source": "hwp"}
+{"id": "27-12", "doc_id": "27", "pages": [4], "kind": "nested", "group": "g27-12", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "27-13", "doc_id": "27", "pages": [5], "kind": "plain", "group": "g27-13", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "27-15", "doc_id": "27", "pages": [6], "kind": "plain", "group": "g27-15", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "27-17", "doc_id": "27", "pages": [7, 8], "kind": "crossing", "group": "g27-17", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "27-18", "doc_id": "27", "pages": [8], "kind": "plain", "group": "g27-18", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "27-19", "doc_id": "27", "pages": [9], "kind": "plain", "group": "g27-19", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "27-20", "doc_id": "27", "pages": [9], "kind": "plain", "group": "g27-20", "place": "top", "rows": 4, "cols": 3, "source": "hwp"}
+{"id": "27-22", "doc_id": "27", "pages": [11, 12, 13], "kind": "crossing", "group": "g27-22", "place": "top", "rows": 9, "cols": 2, "source": "hwp"}
+{"id": "27-24", "doc_id": "27", "pages": [13], "kind": "plain", "group": "g27-24", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "27-25", "doc_id": "27", "pages": [15], "kind": "plain", "group": "g27-25", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "27-26", "doc_id": "27", "pages": [15, 16], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "27-27", "doc_id": "27", "pages": [17, 18], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 30, "cols": 5, "source": "hwp"}
+{"id": "27-28", "doc_id": "27", "pages": [19], "kind": "plain", "group": "g27-28", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "27-29", "doc_id": "27", "pages": [20], "kind": "plain", "group": "g27-29", "place": "top", "rows": 5, "cols": 8, "source": "hwp"}
+{"id": "27-30", "doc_id": "27", "pages": [20], "kind": "nested", "group": "g27-30", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "27-33", "doc_id": "27", "pages": [21], "kind": "nested", "group": "g27-33", "place": "box", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "27-38", "doc_id": "27", "pages": [22], "kind": "nested", "group": "g27-38", "place": "cell", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "27-39", "doc_id": "27", "pages": [22], "kind": "nested", "group": "g27-39", "place": "cell", "rows": 4, "cols": 5, "source": "hwp"}
+{"id": "27-49", "doc_id": "27", "pages": [24], "kind": "plain", "group": "g27-49", "place": "top", "rows": 19, "cols": 7, "source": "hwp"}
+{"id": "27-51", "doc_id": "27", "pages": [25], "kind": "nested", "group": "g27-51", "place": "cell", "rows": 6, "cols": 4, "source": "hwp"}
+{"id": "28-03", "doc_id": "28", "pages": [1], "kind": "plain", "group": "g27-03", "place": "top", "rows": 2, "cols": 15, "source": "hwp"}
+{"id": "28-04", "doc_id": "28", "pages": [2], "kind": "plain", "group": "g28-04", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "28-05", "doc_id": "28", "pages": [2], "kind": "nested", "group": "g28-05", "place": "cell", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "28-06", "doc_id": "28", "pages": [2], "kind": "nested", "group": "g28-06", "place": "box", "rows": 2, "cols": 7, "source": "hwp"}
+{"id": "28-08", "doc_id": "28", "pages": [3], "kind": "nested", "group": "g27-07", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "28-09", "doc_id": "28", "pages": [3], "kind": "nested", "group": "g27-08", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "28-10", "doc_id": "28", "pages": [4], "kind": "plain", "group": "g27-09", "place": "top", "rows": 6, "cols": 2, "source": "hwp"}
+{"id": "28-11", "doc_id": "28", "pages": [4], "kind": "plain", "group": "g28-11", "place": "top", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "28-12", "doc_id": "28", "pages": [4], "kind": "nested", "group": "g28-12", "place": "box", "rows": 3, "cols": 7, "source": "hwp"}
+{"id": "28-13", "doc_id": "28", "pages": [4], "kind": "nested", "group": "g27-12", "place": "box", "rows": 4, "cols": 4, "source": "hwp"}
+{"id": "28-14", "doc_id": "28", "pages": [5], "kind": "plain", "group": "g27-13", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "28-16", "doc_id": "28", "pages": [6], "kind": "plain", "group": "g27-15", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "28-18", "doc_id": "28", "pages": [7, 8], "kind": "crossing", "group": "g27-17", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "28-19", "doc_id": "28", "pages": [8], "kind": "plain", "group": "g27-18", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "28-20", "doc_id": "28", "pages": [9], "kind": "plain", "group": "g27-19", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "28-21", "doc_id": "28", "pages": [9], "kind": "plain", "group": "g27-20", "place": "top", "rows": 4, "cols": 3, "source": "hwp"}
+{"id": "28-23", "doc_id": "28", "pages": [11, 12, 13], "kind": "crossing", "group": "g27-22", "place": "top", "rows": 9, "cols": 2, "source": "hwp"}
+{"id": "28-25", "doc_id": "28", "pages": [13], "kind": "plain", "group": "g27-24", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "28-26", "doc_id": "28", "pages": [15], "kind": "plain", "group": "g27-25", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "28-27", "doc_id": "28", "pages": [15, 16], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "28-28", "doc_id": "28", "pages": [17, 18], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 29, "cols": 5, "source": "hwp"}
+{"id": "28-29", "doc_id": "28", "pages": [19], "kind": "plain", "group": "g27-28", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "28-30", "doc_id": "28", "pages": [20], "kind": "plain", "group": "g27-29", "place": "top", "rows": 5, "cols": 8, "source": "hwp"}
+{"id": "28-31", "doc_id": "28", "pages": [20], "kind": "nested", "group": "g27-30", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "28-34", "doc_id": "28", "pages": [21], "kind": "nested", "group": "g27-33", "place": "box", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "28-39", "doc_id": "28", "pages": [22], "kind": "nested", "group": "g27-38", "place": "cell", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "28-40", "doc_id": "28", "pages": [22], "kind": "nested", "group": "g27-39", "place": "cell", "rows": 4, "cols": 5, "source": "hwp"}
+{"id": "28-50", "doc_id": "28", "pages": [24], "kind": "plain", "group": "g27-49", "place": "top", "rows": 19, "cols": 7, "source": "hwp"}
+{"id": "28-52", "doc_id": "28", "pages": [25], "kind": "nested", "group": "g27-51", "place": "cell", "rows": 6, "cols": 4, "source": "hwp"}
+{"id": "29-03", "doc_id": "29", "pages": [1], "kind": "plain", "group": "g29-03", "place": "top", "rows": 2, "cols": 15, "source": "hwp"}
+{"id": "29-04", "doc_id": "29", "pages": [2], "kind": "plain", "group": "g28-04", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "29-05", "doc_id": "29", "pages": [2], "kind": "nested", "group": "g28-05", "place": "cell", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "29-06", "doc_id": "29", "pages": [2], "kind": "nested", "group": "g28-06", "place": "box", "rows": 2, "cols": 7, "source": "hwp"}
+{"id": "29-08", "doc_id": "29", "pages": [3], "kind": "nested", "group": "g27-07", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "29-09", "doc_id": "29", "pages": [3], "kind": "nested", "group": "g27-08", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "29-10", "doc_id": "29", "pages": [4], "kind": "plain", "group": "g27-09", "place": "top", "rows": 6, "cols": 2, "source": "hwp"}
+{"id": "29-11", "doc_id": "29", "pages": [4], "kind": "plain", "group": "g28-11", "place": "top", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "29-12", "doc_id": "29", "pages": [4], "kind": "nested", "group": "g28-12", "place": "box", "rows": 3, "cols": 7, "source": "hwp"}
+{"id": "29-13", "doc_id": "29", "pages": [4], "kind": "nested", "group": "g27-12", "place": "box", "rows": 4, "cols": 4, "source": "hwp"}
+{"id": "29-14", "doc_id": "29", "pages": [5], "kind": "plain", "group": "g29-14", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "29-16", "doc_id": "29", "pages": [6], "kind": "plain", "group": "g27-15", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "29-18", "doc_id": "29", "pages": [7], "kind": "plain", "group": "g09-40", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "29-19", "doc_id": "29", "pages": [8], "kind": "plain", "group": "g29-19", "place": "top", "rows": 9, "cols": 4, "source": "hwp"}
+{"id": "29-20", "doc_id": "29", "pages": [9], "kind": "plain", "group": "g27-18", "place": "top", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "29-21", "doc_id": "29", "pages": [10], "kind": "plain", "group": "g27-19", "place": "top", "rows": 7, "cols": 4, "source": "hwp"}
+{"id": "29-22", "doc_id": "29", "pages": [10], "kind": "plain", "group": "g27-20", "place": "top", "rows": 4, "cols": 4, "source": "hwp"}
+{"id": "29-24", "doc_id": "29", "pages": [12, 13, 14], "kind": "crossing", "group": "g27-22", "place": "top", "rows": 9, "cols": 2, "source": "hwp"}
+{"id": "29-26", "doc_id": "29", "pages": [14], "kind": "plain", "group": "g27-24", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "29-27", "doc_id": "29", "pages": [16], "kind": "plain", "group": "g27-25", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "29-28", "doc_id": "29", "pages": [16, 17], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "29-29", "doc_id": "29", "pages": [18, 19], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 29, "cols": 5, "source": "hwp"}
+{"id": "29-30", "doc_id": "29", "pages": [20], "kind": "plain", "group": "g27-28", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "29-31", "doc_id": "29", "pages": [21], "kind": "plain", "group": "g27-29", "place": "top", "rows": 5, "cols": 8, "source": "hwp"}
+{"id": "29-32", "doc_id": "29", "pages": [21], "kind": "nested", "group": "g27-30", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "29-35", "doc_id": "29", "pages": [22], "kind": "nested", "group": "g27-33", "place": "box", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "29-40", "doc_id": "29", "pages": [23], "kind": "nested", "group": "g27-38", "place": "cell", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "29-41", "doc_id": "29", "pages": [23], "kind": "nested", "group": "g27-39", "place": "cell", "rows": 4, "cols": 5, "source": "hwp"}
+{"id": "29-51", "doc_id": "29", "pages": [25], "kind": "plain", "group": "g27-49", "place": "top", "rows": 19, "cols": 7, "source": "hwp"}
+{"id": "29-53", "doc_id": "29", "pages": [26], "kind": "nested", "group": "g27-51", "place": "cell", "rows": 6, "cols": 4, "source": "hwp"}
+{"id": "30-02", "doc_id": "30", "pages": [1], "kind": "nested", "group": "g30-02", "place": "cell", "rows": 2, "cols": 15, "source": "hwp"}
+{"id": "30-04", "doc_id": "30", "pages": [2], "kind": "plain", "group": "g27-04", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "30-05", "doc_id": "30", "pages": [2], "kind": "nested", "group": "g27-05", "place": "cell", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "30-07", "doc_id": "30", "pages": [3], "kind": "nested", "group": "g27-07", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "30-08", "doc_id": "30", "pages": [3], "kind": "nested", "group": "g27-08", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "30-09", "doc_id": "30", "pages": [4], "kind": "plain", "group": "g27-09", "place": "top", "rows": 5, "cols": 2, "source": "hwp"}
+{"id": "30-10", "doc_id": "30", "pages": [4], "kind": "plain", "group": "g27-10", "place": "top", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "30-11", "doc_id": "30", "pages": [4], "kind": "nested", "group": "g27-11", "place": "box", "rows": 3, "cols": 7, "source": "hwp"}
+{"id": "30-12", "doc_id": "30", "pages": [4], "kind": "nested", "group": "g27-12", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "30-13", "doc_id": "30", "pages": [5], "kind": "plain", "group": "g27-13", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "30-15", "doc_id": "30", "pages": [6], "kind": "plain", "group": "g27-15", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "30-17", "doc_id": "30", "pages": [7, 8], "kind": "crossing", "group": "g27-17", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "30-18", "doc_id": "30", "pages": [8], "kind": "plain", "group": "g27-18", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "30-19", "doc_id": "30", "pages": [9], "kind": "plain", "group": "g27-19", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "30-20", "doc_id": "30", "pages": [9], "kind": "plain", "group": "g27-20", "place": "top", "rows": 4, "cols": 3, "source": "hwp"}
+{"id": "30-22", "doc_id": "30", "pages": [11, 12, 13], "kind": "crossing", "group": "g27-22", "place": "top", "rows": 9, "cols": 2, "source": "hwp"}
+{"id": "30-24", "doc_id": "30", "pages": [13], "kind": "plain", "group": "g27-24", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "30-25", "doc_id": "30", "pages": [15], "kind": "plain", "group": "g27-25", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "30-26", "doc_id": "30", "pages": [15, 16], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "30-27", "doc_id": "30", "pages": [17, 18], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 30, "cols": 5, "source": "hwp"}
+{"id": "30-28", "doc_id": "30", "pages": [19], "kind": "plain", "group": "g27-28", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "30-29", "doc_id": "30", "pages": [20], "kind": "plain", "group": "g27-29", "place": "top", "rows": 5, "cols": 8, "source": "hwp"}
+{"id": "30-30", "doc_id": "30", "pages": [20], "kind": "nested", "group": "g27-30", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "30-33", "doc_id": "30", "pages": [21], "kind": "nested", "group": "g27-33", "place": "box", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "30-38", "doc_id": "30", "pages": [22], "kind": "nested", "group": "g27-38", "place": "cell", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "30-39", "doc_id": "30", "pages": [22], "kind": "nested", "group": "g27-39", "place": "cell", "rows": 4, "cols": 5, "source": "hwp"}
+{"id": "30-49", "doc_id": "30", "pages": [24], "kind": "plain", "group": "g27-49", "place": "top", "rows": 19, "cols": 7, "source": "hwp"}
+{"id": "30-51", "doc_id": "30", "pages": [25], "kind": "nested", "group": "g27-51", "place": "cell", "rows": 6, "cols": 4, "source": "hwp"}
+{"id": "32-02", "doc_id": "32", "pages": [1], "kind": "nested", "group": "g30-02", "place": "cell", "rows": 2, "cols": 15, "source": "hwp"}
+{"id": "32-04", "doc_id": "32", "pages": [2], "kind": "plain", "group": "g28-04", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "32-05", "doc_id": "32", "pages": [2], "kind": "nested", "group": "g28-05", "place": "cell", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "32-06", "doc_id": "32", "pages": [2], "kind": "nested", "group": "g28-06", "place": "box", "rows": 2, "cols": 7, "source": "hwp"}
+{"id": "32-08", "doc_id": "32", "pages": [3], "kind": "nested", "group": "g27-07", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "32-09", "doc_id": "32", "pages": [3], "kind": "nested", "group": "g27-08", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "32-10", "doc_id": "32", "pages": [4], "kind": "plain", "group": "g27-09", "place": "top", "rows": 6, "cols": 2, "source": "hwp"}
+{"id": "32-11", "doc_id": "32", "pages": [4], "kind": "plain", "group": "g28-11", "place": "top", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "32-12", "doc_id": "32", "pages": [4], "kind": "nested", "group": "g28-12", "place": "box", "rows": 3, "cols": 7, "source": "hwp"}
+{"id": "32-13", "doc_id": "32", "pages": [4], "kind": "nested", "group": "g27-12", "place": "box", "rows": 4, "cols": 4, "source": "hwp"}
+{"id": "32-14", "doc_id": "32", "pages": [5], "kind": "plain", "group": "g27-13", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "32-16", "doc_id": "32", "pages": [6], "kind": "plain", "group": "g27-15", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "32-18", "doc_id": "32", "pages": [7, 8], "kind": "crossing", "group": "g27-17", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "32-19", "doc_id": "32", "pages": [8], "kind": "plain", "group": "g27-18", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "32-20", "doc_id": "32", "pages": [9], "kind": "plain", "group": "g27-19", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "32-21", "doc_id": "32", "pages": [9], "kind": "plain", "group": "g27-20", "place": "top", "rows": 4, "cols": 3, "source": "hwp"}
+{"id": "32-23", "doc_id": "32", "pages": [11, 12, 13], "kind": "crossing", "group": "g27-22", "place": "top", "rows": 9, "cols": 2, "source": "hwp"}
+{"id": "32-25", "doc_id": "32", "pages": [13], "kind": "plain", "group": "g27-24", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "32-26", "doc_id": "32", "pages": [15], "kind": "plain", "group": "g27-25", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "32-27", "doc_id": "32", "pages": [15, 16], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "32-28", "doc_id": "32", "pages": [17, 18], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 29, "cols": 5, "source": "hwp"}
+{"id": "32-29", "doc_id": "32", "pages": [19], "kind": "plain", "group": "g27-28", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "32-30", "doc_id": "32", "pages": [20], "kind": "plain", "group": "g27-29", "place": "top", "rows": 5, "cols": 8, "source": "hwp"}
+{"id": "32-31", "doc_id": "32", "pages": [20], "kind": "nested", "group": "g27-30", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "32-34", "doc_id": "32", "pages": [21], "kind": "nested", "group": "g27-33", "place": "box", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "32-39", "doc_id": "32", "pages": [22], "kind": "nested", "group": "g27-38", "place": "cell", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "32-40", "doc_id": "32", "pages": [22], "kind": "nested", "group": "g27-39", "place": "cell", "rows": 4, "cols": 5, "source": "hwp"}
+{"id": "32-50", "doc_id": "32", "pages": [24], "kind": "plain", "group": "g27-49", "place": "top", "rows": 19, "cols": 7, "source": "hwp"}
+{"id": "32-52", "doc_id": "32", "pages": [25], "kind": "nested", "group": "g27-51", "place": "cell", "rows": 6, "cols": 4, "source": "hwp"}
+{"id": "34-03", "doc_id": "34", "pages": [1], "kind": "plain", "group": "g29-03", "place": "top", "rows": 2, "cols": 15, "source": "hwp"}
+{"id": "34-04", "doc_id": "34", "pages": [2], "kind": "plain", "group": "g27-04", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "34-05", "doc_id": "34", "pages": [2], "kind": "nested", "group": "g27-05", "place": "cell", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "34-07", "doc_id": "34", "pages": [3], "kind": "nested", "group": "g27-07", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "34-08", "doc_id": "34", "pages": [3], "kind": "nested", "group": "g27-08", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "34-09", "doc_id": "34", "pages": [4], "kind": "plain", "group": "g27-09", "place": "top", "rows": 5, "cols": 2, "source": "hwp"}
+{"id": "34-10", "doc_id": "34", "pages": [4], "kind": "plain", "group": "g27-10", "place": "top", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "34-11", "doc_id": "34", "pages": [4], "kind": "nested", "group": "g27-11", "place": "box", "rows": 3, "cols": 7, "source": "hwp"}
+{"id": "34-12", "doc_id": "34", "pages": [4], "kind": "nested", "group": "g27-12", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "34-13", "doc_id": "34", "pages": [5], "kind": "plain", "group": "g29-14", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "34-15", "doc_id": "34", "pages": [6], "kind": "plain", "group": "g27-15", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "34-17", "doc_id": "34", "pages": [7], "kind": "plain", "group": "g09-40", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "34-18", "doc_id": "34", "pages": [8], "kind": "plain", "group": "g29-19", "place": "top", "rows": 9, "cols": 4, "source": "hwp"}
+{"id": "34-19", "doc_id": "34", "pages": [9], "kind": "plain", "group": "g27-18", "place": "top", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "34-20", "doc_id": "34", "pages": [10], "kind": "plain", "group": "g27-19", "place": "top", "rows": 7, "cols": 4, "source": "hwp"}
+{"id": "34-21", "doc_id": "34", "pages": [10], "kind": "plain", "group": "g27-20", "place": "top", "rows": 4, "cols": 4, "source": "hwp"}
+{"id": "34-23", "doc_id": "34", "pages": [12, 13, 14], "kind": "crossing", "group": "g27-22", "place": "top", "rows": 9, "cols": 2, "source": "hwp"}
+{"id": "34-25", "doc_id": "34", "pages": [14], "kind": "plain", "group": "g27-24", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "34-26", "doc_id": "34", "pages": [16], "kind": "plain", "group": "g27-25", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "34-27", "doc_id": "34", "pages": [16, 17], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "34-28", "doc_id": "34", "pages": [18, 19], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 30, "cols": 5, "source": "hwp"}
+{"id": "34-29", "doc_id": "34", "pages": [20], "kind": "plain", "group": "g27-28", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "34-30", "doc_id": "34", "pages": [21], "kind": "plain", "group": "g27-29", "place": "top", "rows": 5, "cols": 8, "source": "hwp"}
+{"id": "34-31", "doc_id": "34", "pages": [21], "kind": "nested", "group": "g27-30", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "34-34", "doc_id": "34", "pages": [22], "kind": "nested", "group": "g27-33", "place": "box", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "34-39", "doc_id": "34", "pages": [23], "kind": "nested", "group": "g27-38", "place": "cell", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "34-40", "doc_id": "34", "pages": [23], "kind": "nested", "group": "g27-39", "place": "cell", "rows": 4, "cols": 5, "source": "hwp"}
+{"id": "34-50", "doc_id": "34", "pages": [25], "kind": "plain", "group": "g27-49", "place": "top", "rows": 19, "cols": 7, "source": "hwp"}
+{"id": "34-52", "doc_id": "34", "pages": [26], "kind": "nested", "group": "g27-51", "place": "cell", "rows": 6, "cols": 4, "source": "hwp"}
+{"id": "35-03", "doc_id": "35", "pages": [1], "kind": "plain", "group": "g35-03", "place": "top", "rows": 2, "cols": 15, "source": "hwp"}
+{"id": "35-04", "doc_id": "35", "pages": [2], "kind": "plain", "group": "g27-04", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "35-05", "doc_id": "35", "pages": [2], "kind": "nested", "group": "g27-05", "place": "cell", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "35-07", "doc_id": "35", "pages": [3], "kind": "nested", "group": "g27-07", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "35-08", "doc_id": "35", "pages": [3], "kind": "nested", "group": "g27-08", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "35-09", "doc_id": "35", "pages": [4], "kind": "plain", "group": "g27-09", "place": "top", "rows": 5, "cols": 2, "source": "hwp"}
+{"id": "35-10", "doc_id": "35", "pages": [4], "kind": "plain", "group": "g27-10", "place": "top", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "35-11", "doc_id": "35", "pages": [4], "kind": "nested", "group": "g27-11", "place": "box", "rows": 3, "cols": 7, "source": "hwp"}
+{"id": "35-12", "doc_id": "35", "pages": [4], "kind": "nested", "group": "g27-12", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "35-13", "doc_id": "35", "pages": [5], "kind": "plain", "group": "g27-13", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "35-15", "doc_id": "35", "pages": [6], "kind": "plain", "group": "g27-15", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "35-17", "doc_id": "35", "pages": [7, 8], "kind": "crossing", "group": "g27-17", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "35-18", "doc_id": "35", "pages": [8], "kind": "plain", "group": "g27-18", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "35-19", "doc_id": "35", "pages": [9], "kind": "plain", "group": "g27-19", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "35-20", "doc_id": "35", "pages": [9], "kind": "plain", "group": "g27-20", "place": "top", "rows": 4, "cols": 3, "source": "hwp"}
+{"id": "35-22", "doc_id": "35", "pages": [11, 12, 13], "kind": "crossing", "group": "g27-22", "place": "top", "rows": 9, "cols": 2, "source": "hwp"}
+{"id": "35-24", "doc_id": "35", "pages": [13], "kind": "plain", "group": "g27-24", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "35-25", "doc_id": "35", "pages": [15], "kind": "plain", "group": "g27-25", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "35-26", "doc_id": "35", "pages": [15, 16], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "35-27", "doc_id": "35", "pages": [17, 18], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 30, "cols": 5, "source": "hwp"}
+{"id": "35-28", "doc_id": "35", "pages": [19], "kind": "plain", "group": "g27-28", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "35-29", "doc_id": "35", "pages": [20], "kind": "plain", "group": "g27-29", "place": "top", "rows": 5, "cols": 8, "source": "hwp"}
+{"id": "35-30", "doc_id": "35", "pages": [20], "kind": "nested", "group": "g27-30", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "35-33", "doc_id": "35", "pages": [21], "kind": "nested", "group": "g27-33", "place": "box", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "35-38", "doc_id": "35", "pages": [22], "kind": "nested", "group": "g27-38", "place": "cell", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "35-39", "doc_id": "35", "pages": [22], "kind": "nested", "group": "g27-39", "place": "cell", "rows": 4, "cols": 5, "source": "hwp"}
+{"id": "35-49", "doc_id": "35", "pages": [24], "kind": "plain", "group": "g27-49", "place": "top", "rows": 19, "cols": 7, "source": "hwp"}
+{"id": "35-51", "doc_id": "35", "pages": [25], "kind": "nested", "group": "g27-51", "place": "cell", "rows": 6, "cols": 4, "source": "hwp"}
+{"id": "36-03", "doc_id": "36", "pages": [1], "kind": "plain", "group": "g35-03", "place": "top", "rows": 2, "cols": 15, "source": "hwp"}
+{"id": "36-04", "doc_id": "36", "pages": [2], "kind": "plain", "group": "g28-04", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "36-05", "doc_id": "36", "pages": [2], "kind": "nested", "group": "g28-05", "place": "cell", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "36-06", "doc_id": "36", "pages": [2], "kind": "nested", "group": "g28-06", "place": "box", "rows": 2, "cols": 7, "source": "hwp"}
+{"id": "36-08", "doc_id": "36", "pages": [3], "kind": "nested", "group": "g27-07", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "36-09", "doc_id": "36", "pages": [3], "kind": "nested", "group": "g27-08", "place": "box", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "36-10", "doc_id": "36", "pages": [4], "kind": "plain", "group": "g27-09", "place": "top", "rows": 6, "cols": 2, "source": "hwp"}
+{"id": "36-11", "doc_id": "36", "pages": [4], "kind": "plain", "group": "g28-11", "place": "top", "rows": 2, "cols": 3, "source": "hwp"}
+{"id": "36-12", "doc_id": "36", "pages": [4], "kind": "nested", "group": "g28-12", "place": "box", "rows": 3, "cols": 7, "source": "hwp"}
+{"id": "36-13", "doc_id": "36", "pages": [4], "kind": "nested", "group": "g27-12", "place": "box", "rows": 4, "cols": 4, "source": "hwp"}
+{"id": "36-14", "doc_id": "36", "pages": [5], "kind": "plain", "group": "g27-13", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "36-16", "doc_id": "36", "pages": [6], "kind": "plain", "group": "g27-15", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "36-18", "doc_id": "36", "pages": [7, 8], "kind": "crossing", "group": "g27-17", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "36-19", "doc_id": "36", "pages": [8], "kind": "plain", "group": "g27-18", "place": "top", "rows": 8, "cols": 3, "source": "hwp"}
+{"id": "36-20", "doc_id": "36", "pages": [9], "kind": "plain", "group": "g27-19", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "36-21", "doc_id": "36", "pages": [9], "kind": "plain", "group": "g27-20", "place": "top", "rows": 4, "cols": 3, "source": "hwp"}
+{"id": "36-23", "doc_id": "36", "pages": [11, 12, 13], "kind": "crossing", "group": "g27-22", "place": "top", "rows": 9, "cols": 2, "source": "hwp"}
+{"id": "36-25", "doc_id": "36", "pages": [13], "kind": "plain", "group": "g27-24", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "36-26", "doc_id": "36", "pages": [15], "kind": "plain", "group": "g27-25", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "36-27", "doc_id": "36", "pages": [15, 16], "kind": "crossing", "group": "g09-46", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "36-28", "doc_id": "36", "pages": [17, 18], "kind": "crossing", "group": "g09-47", "place": "top", "rows": 29, "cols": 5, "source": "hwp"}
+{"id": "36-29", "doc_id": "36", "pages": [19], "kind": "plain", "group": "g27-28", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "36-30", "doc_id": "36", "pages": [20], "kind": "plain", "group": "g27-29", "place": "top", "rows": 5, "cols": 8, "source": "hwp"}
+{"id": "36-31", "doc_id": "36", "pages": [20], "kind": "nested", "group": "g27-30", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "36-34", "doc_id": "36", "pages": [21], "kind": "nested", "group": "g27-33", "place": "box", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "36-39", "doc_id": "36", "pages": [22], "kind": "nested", "group": "g27-38", "place": "cell", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "36-40", "doc_id": "36", "pages": [22], "kind": "nested", "group": "g27-39", "place": "cell", "rows": 4, "cols": 5, "source": "hwp"}
+{"id": "36-50", "doc_id": "36", "pages": [24], "kind": "plain", "group": "g27-49", "place": "top", "rows": 19, "cols": 7, "source": "hwp"}
+{"id": "36-52", "doc_id": "36", "pages": [25], "kind": "nested", "group": "g27-51", "place": "cell", "rows": 6, "cols": 4, "source": "hwp"}
+{"id": "38-02", "doc_id": "38", "pages": [2], "kind": "plain", "group": "g30-02", "place": "top", "rows": 2, "cols": 15, "source": "hwp"}
+{"id": "38-03", "doc_id": "38", "pages": [2], "kind": "plain", "group": "g38-03", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "38-05", "doc_id": "38", "pages": [3], "kind": "plain", "group": "g38-05", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "38-06", "doc_id": "38", "pages": [3], "kind": "plain", "group": "g38-06", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "38-07", "doc_id": "38", "pages": [4], "kind": "plain", "group": "g38-07", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "38-09", "doc_id": "38", "pages": [5], "kind": "plain", "group": "g27-15", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "38-11", "doc_id": "38", "pages": [6], "kind": "plain", "group": "g38-11", "place": "top", "rows": 4, "cols": 3, "source": "hwp"}
+{"id": "38-12", "doc_id": "38", "pages": [7], "kind": "plain", "group": "g38-12", "place": "top", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "38-13", "doc_id": "38", "pages": [7], "kind": "plain", "group": "g38-13", "place": "top", "rows": 4, "cols": 3, "source": "hwp"}
+{"id": "38-14", "doc_id": "38", "pages": [7], "kind": "plain", "group": "g38-14", "place": "top", "rows": 4, "cols": 3, "source": "hwp"}
+{"id": "38-16", "doc_id": "38", "pages": [9, 10, 11], "kind": "crossing", "group": "g38-16", "place": "top", "rows": 9, "cols": 2, "source": "hwp"}
+{"id": "38-18", "doc_id": "38", "pages": [11], "kind": "plain", "group": "g27-24", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "38-19", "doc_id": "38", "pages": [15], "kind": "plain", "group": "g38-19", "place": "top", "rows": 13, "cols": 5, "source": "hwp"}
+{"id": "38-20", "doc_id": "38", "pages": [17], "kind": "plain", "group": "g38-20", "place": "top", "rows": 5, "cols": 8, "source": "hwp"}
+{"id": "38-21", "doc_id": "38", "pages": [17], "kind": "nested", "group": "g27-30", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "38-24", "doc_id": "38", "pages": [18], "kind": "nested", "group": "g27-33", "place": "box", "rows": 12, "cols": 4, "source": "hwp"}
+{"id": "39-02", "doc_id": "39", "pages": [2], "kind": "plain", "group": "g27-03", "place": "top", "rows": 2, "cols": 15, "source": "hwp"}
+{"id": "39-03", "doc_id": "39", "pages": [2], "kind": "plain", "group": "g38-03", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "39-05", "doc_id": "39", "pages": [3], "kind": "plain", "group": "g38-05", "place": "top", "rows": 6, "cols": 3, "source": "hwp"}
+{"id": "39-06", "doc_id": "39", "pages": [3], "kind": "plain", "group": "g38-06", "place": "top", "rows": 4, "cols": 2, "source": "hwp"}
+{"id": "39-07", "doc_id": "39", "pages": [4], "kind": "plain", "group": "g38-07", "place": "top", "rows": 2, "cols": 2, "source": "hwp"}
+{"id": "39-09", "doc_id": "39", "pages": [5], "kind": "plain", "group": "g27-15", "place": "top", "rows": 7, "cols": 3, "source": "hwp"}
+{"id": "39-11", "doc_id": "39", "pages": [6], "kind": "plain", "group": "g38-11", "place": "top", "rows": 4, "cols": 3, "source": "hwp"}
+{"id": "39-12", "doc_id": "39", "pages": [7], "kind": "plain", "group": "g38-12", "place": "top", "rows": 3, "cols": 3, "source": "hwp"}
+{"id": "39-13", "doc_id": "39", "pages": [7], "kind": "plain", "group": "g38-13", "place": "top", "rows": 4, "cols": 3, "source": "hwp"}
+{"id": "39-14", "doc_id": "39", "pages": [7], "kind": "plain", "group": "g38-14", "place": "top", "rows": 4, "cols": 3, "source": "hwp"}
+{"id": "39-16", "doc_id": "39", "pages": [9, 10, 11], "kind": "crossing", "group": "g38-16", "place": "top", "rows": 9, "cols": 2, "source": "hwp"}
+{"id": "39-18", "doc_id": "39", "pages": [11], "kind": "plain", "group": "g27-24", "place": "top", "rows": 3, "cols": 2, "source": "hwp"}
+{"id": "39-19", "doc_id": "39", "pages": [15], "kind": "plain", "group": "g38-19", "place": "top", "rows": 13, "cols": 5, "source": "hwp"}
+{"id": "39-20", "doc_id": "39", "pages": [17], "kind": "plain", "group": "g38-20", "place": "top", "rows": 5, "cols": 8, "source": "hwp"}
+{"id": "39-21", "doc_id": "39", "pages": [17], "kind": "nested", "group": "g27-30", "place": "box", "rows": 5, "cols": 4, "source": "hwp"}
+{"id": "39-24", "doc_id": "39", "pages": [18], "kind": "nested", "group": "g27-33", "place": "box", "rows": 12, "cols": 4, "source": "hwp"}

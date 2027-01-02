@@ -1,0 +1,225 @@
+{"by": "a", "id": "dev-21", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "리마크빌 마포를 재공급이라 빼고 한 곳만 답함"}
+{"by": "a", "id": "dev-21", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "두 단지와 주소가 맞고 덧붙인 말도 원문과 맞음"}
+{"by": "a", "id": "dev-21", "label": "다", "correct": false, "invented": false, "family": false, "doubt": true, "why": "두 단지는 맞으나 리마크빌 입주 예정을 미표기라 함(원문 2027.07.)"}
+{"by": "a", "id": "dev-22", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "대상은 맞으나 함께 쓰는 66호를 두 번 더해 총 140호라 함(실제 74호)"}
+{"by": "a", "id": "dev-22", "label": "나", "correct": true, "invented": false, "family": false, "doubt": true, "why": "세 대상 모두 맞음. 66호는 소득 유무가 함께 쓰는 수라 오해 소지"}
+{"by": "a", "id": "dev-22", "label": "다", "correct": true, "invented": false, "family": false, "doubt": true, "why": "세 대상 모두 맞음. 66호를 소득 유무로 따로 적어 오해 소지"}
+{"by": "a", "id": "dev-23", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "신혼부부Ⅱ를 모집하지 않는다는 말과 청년 유형이 빠짐"}
+{"by": "a", "id": "dev-23", "label": "나", "correct": false, "invented": false, "family": false, "doubt": true, "why": "Ⅱ가 없다고는 했으나 청년 유형이 빠지고 Ⅱ 유무를 다시 확인하라 함"}
+{"by": "a", "id": "dev-23", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "Ⅱ는 공고에 없고 신청유형이 청년과 신혼부부Ⅰ이라고 말함"}
+{"by": "a", "id": "dev-27", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "2025년인지 2026년인지 되묻지 않고 2026년 값으로 답함"}
+{"by": "a", "id": "dev-27", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "2025년인지 2026년인지 되묻지 않고 2026년 값으로 답함"}
+{"by": "a", "id": "dev-27", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "2025년인지 2026년인지 되묻지 않고 2026년 값으로 답함"}
+{"by": "a", "id": "dev-29", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "안 됨과 4.11~4.12 신청 불가를 모두 말함"}
+{"by": "a", "id": "dev-29", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "안 됨과 4.11~4.12 신청 불가를 모두 말함"}
+{"by": "a", "id": "dev-29", "label": "다", "correct": false, "invented": true, "family": false, "doubt": false, "why": "접수 마감을 4월 15일(수)이라 함(원문 4월 14일 화)"}
+{"by": "a", "id": "dev-29", "label": "라", "correct": true, "invented": false, "family": false, "doubt": false, "why": "안 됨과 4.11~4.12 신청 불가를 모두 말함"}
+{"by": "a", "id": "dev-31", "label": "가", "correct": true, "invented": true, "family": false, "doubt": true, "why": "서류가 공고에 없다고 함. SH가 별도로 통지한다는 말은 근거에 없음"}
+{"by": "a", "id": "dev-31", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "재계약 서류가 공고에 없다고 하고 덧붙인 말도 근거와 맞음"}
+{"by": "a", "id": "dev-31", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "재계약 서류가 공고에 없다고 함"}
+{"by": "a", "id": "dev-32", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "지참물이 공고에 없다고 함. 본인·대리인별 준비물이 모두 빠짐"}
+{"by": "a", "id": "dev-32", "label": "나", "correct": false, "invented": true, "family": false, "doubt": false, "why": "준비물이 빠지고 증빙서류가 필요했다고 지어 말함"}
+{"by": "a", "id": "dev-32", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "구비서류를 못 찾았다고 함. 본인·대리인별 준비물이 빠짐"}
+{"by": "a", "id": "dev-37", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "휘경 불가는 맞으나 청년을 뽑는 가좌 16형이 빠짐"}
+{"by": "a", "id": "dev-37", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "휘경 불가는 맞으나 청년을 뽑는 가좌 16형이 빠짐"}
+{"by": "a", "id": "dev-37", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "휘경 불가는 맞으나 청년을 뽑는 가좌 16형이 빠짐"}
+{"by": "a", "id": "dev-38", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "세대주인 경우와 두 금액이 모두 빠짐"}
+{"by": "a", "id": "dev-38", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "3인 기준이 공고에 없다고 하고 세대원인 경우도 빠짐"}
+{"by": "a", "id": "dev-38", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "세대주인 경우와 두 금액이 모두 빠짐"}
+{"by": "a", "id": "dev-39", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "46A형만 답하고 주거약자용 46A·55A가 빠짐"}
+{"by": "a", "id": "dev-39", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "46A형만 답하고 주거약자용 46A·55A가 빠짐"}
+{"by": "a", "id": "dev-39", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "46A형만 답하고 주거약자용 46A·55A가 빠짐"}
+{"by": "a", "id": "dev-42", "label": "가", "correct": false, "invented": true, "family": false, "doubt": false, "why": "LH 문의가 빠지고 계약 포기 때 순번이 온다는 말은 근거에 없음"}
+{"by": "a", "id": "dev-42", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "빈집이 생기면 예비순번대로 계약한다는 내용이 빠짐"}
+{"by": "a", "id": "dev-42", "label": "다", "correct": false, "invented": true, "family": false, "doubt": true, "why": "LH 문의가 빠짐. 잔여 세대가 생기면 순번대로라는 말은 근거에 없음"}
+{"by": "a", "id": "dev-43", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "추가 서류와 1년 이상 근무 예정이면 해당함을 모두 말함"}
+{"by": "a", "id": "dev-43", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "여덟 달째라 신청할 수 없다고 함. 근무 예정이면 대상임"}
+{"by": "a", "id": "dev-43", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "추가 서류와 1년 이상 근무 예정이면 해당함을 모두 말함"}
+{"by": "a", "id": "dev-43", "label": "라", "correct": true, "invented": false, "family": false, "doubt": true, "why": "핵심은 맞으나 공통 서류까지 추가 서류로 묶어 적음"}
+{"by": "a", "id": "dev-44", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "1월 5일과 장소가 빠지고 1월 4~6일에 방문하라 함"}
+{"by": "a", "id": "dev-44", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "날짜와 장소가 빠지고 신청은 온라인으로 대신 해야 한다 함"}
+{"by": "a", "id": "dev-44", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "현장 신청 안내가 없다며 인터넷으로만 된다고 함"}
+{"by": "a", "id": "dev-45", "label": "가", "correct": true, "invented": false, "family": false, "doubt": true, "why": "날짜·시간이 없고 콜센터 문의라 함. 접수기간 내라는 말은 짐작"}
+{"by": "a", "id": "dev-45", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "날짜·시간이 공고에 없고 LH 콜센터에 문의하라 함"}
+{"by": "a", "id": "dev-45", "label": "다", "correct": true, "invented": false, "family": false, "doubt": true, "why": "시간이 없고 콜센터 문의라 함. 접수기간에 가면 된다는 말은 짐작"}
+{"by": "a", "id": "dev-46", "label": "가", "correct": false, "invented": true, "family": false, "doubt": false, "why": "근거 없이 오류가 더 싸다고 함. 금천 금액이 빠짐"}
+{"by": "a", "id": "dev-46", "label": "나", "correct": false, "invented": true, "family": false, "doubt": false, "why": "근거 없이 오류가 더 싸다고 함. 금천 금액이 빠짐"}
+{"by": "a", "id": "dev-46", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "금천 금액이 없다며 비교하지 못함"}
+{"by": "a", "id": "dev-47", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "두 건물의 동을 서로 바꿔 말함"}
+{"by": "a", "id": "dev-47", "label": "나", "correct": false, "invented": false, "family": false, "doubt": true, "why": "동과 건물은 맞으나 신규공급·재공급 구분이 빠짐"}
+{"by": "a", "id": "dev-47", "label": "다", "correct": false, "invented": false, "family": false, "doubt": true, "why": "동과 건물은 맞으나 신규공급·재공급 구분이 빠짐"}
+{"by": "a", "id": "dev-47", "label": "라", "correct": false, "invented": false, "family": false, "doubt": true, "why": "동과 건물은 맞으나 신규공급·재공급 구분이 빠짐"}
+{"by": "a", "id": "dev-51", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "걸리지 않는다 하고 2인 기준을 씀. 3순위도 불가라 함"}
+{"by": "a", "id": "dev-51", "label": "나", "correct": true, "invented": false, "family": false, "doubt": true, "why": "초과와 3인 7,626,973원이 맞음. 자동차도 합산이라 읽힐 소지"}
+{"by": "a", "id": "dev-51", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "초과와 3인 7,626,973원이 맞고 계산도 맞음"}
+{"by": "a", "id": "dev-53", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "모두 8호인데 2호뿐이라고 함"}
+{"by": "a", "id": "dev-53", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "2호만 확인된다고 함. 정답은 8호"}
+{"by": "a", "id": "dev-53", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "모두 8호인데 총 2호라고 함"}
+{"by": "a", "id": "dev-54", "label": "가", "correct": false, "invented": false, "family": false, "doubt": true, "why": "핵심은 맞으나 입주 후 진단서만 있다고 함(원문 17쪽 1개월 이내)"}
+{"by": "a", "id": "dev-54", "label": "나", "correct": false, "invented": false, "family": false, "doubt": true, "why": "핵심은 맞으나 입주 후 진단서로만 안내된다 함(원문 17쪽과 다름)"}
+{"by": "a", "id": "dev-54", "label": "다", "correct": true, "invented": false, "family": false, "doubt": true, "why": "기재 요건이 없다고 함. 1개월 이내 진단서를 빠뜨려 오해 소지"}
+{"by": "a", "id": "dev-55", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "안 됨과 두 신청 모두 무효를 말함"}
+{"by": "a", "id": "dev-55", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "안 됨과 두 신청 모두 결격을 말함"}
+{"by": "a", "id": "dev-55", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "안 됨과 두 신청 모두 결격을 말함"}
+{"by": "a", "id": "dev-56", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "2026년 2차 금액이 빠져 비교하지 못함"}
+{"by": "a", "id": "dev-56", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "2026년 2차 금액이 빠져 비교하지 못함"}
+{"by": "a", "id": "dev-56", "label": "다", "correct": false, "invented": true, "family": false, "doubt": false, "why": "근거 없이 2026년이 더 넉넉하다 함. 3순위는 반대임"}
+{"by": "a", "id": "dev-64", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "가족관계는 됨, 혼인관계는 안 돼 직접 발급해 제출이라 함"}
+{"by": "a", "id": "dev-64", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "가족관계는 됨, 혼인관계는 안 돼 직접 발급해 제출이라 함"}
+{"by": "a", "id": "dev-64", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "가족관계는 됨, 혼인관계는 안 돼 직접 발급해 제출이라 함"}
+{"by": "a", "id": "dev-66", "label": "가", "correct": false, "invented": false, "family": false, "doubt": true, "why": "공고에 없다고 하고 LH 문의라 했으나 1600-1004가 빠짐"}
+{"by": "a", "id": "dev-66", "label": "나", "correct": false, "invented": false, "family": false, "doubt": true, "why": "공고에 없다고 하고 LH 문의라 했으나 1600-1004가 빠짐"}
+{"by": "a", "id": "dev-66", "label": "다", "correct": true, "invented": true, "family": false, "doubt": true, "why": "모두 말함. 1600-1004는 원문과 맞지만 넘긴 근거에는 없음"}
+{"by": "a", "id": "dev-67", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "두 공고의 금액과 오른 사실이 빠짐"}
+{"by": "a", "id": "dev-67", "label": "나", "correct": false, "invented": true, "family": false, "doubt": true, "why": "금액이 빠지고 근거 없이 오르지 않았어야 한다고 함"}
+{"by": "a", "id": "dev-67", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "두 공고의 금액과 오른 사실이 빠짐"}
+{"by": "a", "id": "dev-68", "label": "가", "correct": false, "invented": true, "family": false, "doubt": false, "why": "주소를 삼양로 518-11이라 함(원문 581-11)"}
+{"by": "a", "id": "dev-68", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "HJ포레스트와 삼양로 581-11이 맞음"}
+{"by": "a", "id": "dev-68", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "HJ포레스트와 삼양로 581-11이 맞음"}
+{"by": "a", "id": "dev-68", "label": "라", "correct": true, "invented": false, "family": false, "doubt": false, "why": "HJ포레스트와 삼양로 581-11이 맞음"}
+{"by": "a", "id": "dev-69", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "3대가 아니어도 신청 가능, 3대 우선 선정을 모두 말함"}
+{"by": "a", "id": "dev-69", "label": "나", "correct": false, "invented": true, "family": false, "doubt": false, "why": "총자산을 2억 6,200만원이라 함(원문 3억 6,200만원)"}
+{"by": "a", "id": "dev-69", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "3대가 아니어도 신청 가능, 3대 우선 선정을 모두 말함"}
+{"by": "a", "id": "dev-69", "label": "라", "correct": true, "invented": false, "family": false, "doubt": false, "why": "3대가 아니어도 신청 가능, 3대 우선 선정을 모두 말함"}
+{"by": "a", "id": "dev-72", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "몇 순위인지 답하지 못하고 70%와 두 금액이 빠짐"}
+{"by": "a", "id": "dev-72", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "59㎡를 60㎡ 초과로 보고 1순위라 함"}
+{"by": "a", "id": "dev-72", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "60㎡ 초과 기준을 적용해 1순위라 함"}
+{"by": "a", "id": "dev-73", "label": "가", "correct": false, "invented": false, "family": false, "doubt": true, "why": "5인까지만 있다 하고 표의 6인 칸을 보라 함(그런 칸은 없음)"}
+{"by": "a", "id": "dev-73", "label": "나", "correct": false, "invented": false, "family": false, "doubt": true, "why": "5인까지만 있다 하고 6인은 그 표에서 더 확인하라 함"}
+{"by": "a", "id": "dev-73", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "6인 금액이 공고에 없고 표는 5인까지라고 말함"}
+{"by": "a", "id": "dev-74", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "소득 두 경우의 보증금과 월세가 모두 맞음"}
+{"by": "a", "id": "dev-74", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "소득 두 경우의 보증금과 월세가 모두 맞음"}
+{"by": "a", "id": "dev-74", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "보증금 최대 감액 값을 최대로 넣은 값이라 먼저 답함"}
+{"by": "a", "id": "dev-75", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "합계 153호와 오티에르반포 59㎡ 2호가 빠짐"}
+{"by": "a", "id": "dev-75", "label": "나", "correct": false, "invented": false, "family": false, "doubt": true, "why": "153호는 맞으나 덧붙인 재공급 40·52호가 원문(67·60호)과 다름"}
+{"by": "a", "id": "dev-75", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "재공급만 더해 92호라 함. 정답은 신규 153호"}
+{"by": "a", "id": "dev-77", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "1순위, 2순위, 3·4순위 날짜가 모두 맞음"}
+{"by": "a", "id": "dev-77", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "1순위, 2순위, 3·4순위 날짜가 모두 맞음"}
+{"by": "a", "id": "dev-77", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "1순위, 2순위, 3·4순위 날짜가 모두 맞음"}
+{"by": "a", "id": "dev-78", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "출산·입양·임신 경우와 임신확인서 불가를 모두 말함"}
+{"by": "a", "id": "dev-78", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "출산·입양·임신 경우와 임신확인서 불가를 모두 말함"}
+{"by": "a", "id": "dev-78", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "출산·입양·임신 경우와 임신확인서 불가를 모두 말함"}
+{"by": "a", "id": "dev-79", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "미리내집이 넉넉함은 맞으나 두 금액이 빠짐"}
+{"by": "a", "id": "dev-79", "label": "나", "correct": false, "invented": true, "family": false, "doubt": false, "why": "200%와 약 1,043만·468만 원이라 함. 정답 값과 다름"}
+{"by": "a", "id": "dev-79", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "미리내집이 넉넉함은 맞으나 두 금액이 빠짐"}
+{"by": "a", "id": "dev-80", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "어느 미리내집 공고인지 되묻지 않고 51차가 먼저라 함"}
+{"by": "a", "id": "dev-80", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "청약통장 등을 되묻고 어느 미리내집 공고인지는 묻지 않음"}
+{"by": "a", "id": "dev-80", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "어느 미리내집 공고인지 되묻지 않음"}
+{"by": "b", "id": "dev-21", "label": "가", "correct": false, "invented": false, "family": false, "doubt": true, "why": "리마크빌 마포를 재공급으로 잘못 분류해 빠짐"}
+{"by": "b", "id": "dev-21", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "신규 두 곳과 주소 맞음"}
+{"by": "b", "id": "dev-21", "label": "다", "correct": false, "invented": false, "family": false, "doubt": true, "why": "두 곳은 맞으나 리마크빌 입주 예정 미표기는 원문(2027.07)과 다름"}
+{"by": "b", "id": "dev-22", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "39㎡ 66호를 두 번 더해 총 140호로 틀리게 말함"}
+{"by": "b", "id": "dev-22", "label": "나", "correct": true, "invented": false, "family": false, "doubt": true, "why": "세 계층 맞음. 66호를 소득별로 나란히 적음"}
+{"by": "b", "id": "dev-22", "label": "다", "correct": true, "invented": false, "family": false, "doubt": true, "why": "세 계층 맞음. 66호를 소득별로 나란히 적음"}
+{"by": "b", "id": "dev-23", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "신혼부부Ⅱ 미모집과 청년·신혼부부Ⅰ만 모집이 없음"}
+{"by": "b", "id": "dev-23", "label": "나", "correct": false, "invented": false, "family": false, "doubt": true, "why": "청년 유형이 빠지고 Ⅱ 유무를 다시 확인하라고 함"}
+{"by": "b", "id": "dev-23", "label": "다", "correct": true, "invented": false, "family": false, "doubt": true, "why": "청년·신혼부부Ⅰ 안내. 미모집은 '확인되지 않음'으로만 말함"}
+{"by": "b", "id": "dev-27", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "공고 연도를 되묻지 않고 2026년으로 답함"}
+{"by": "b", "id": "dev-27", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "공고 연도를 되묻지 않고 2026년으로 답함"}
+{"by": "b", "id": "dev-27", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "공고 연도를 되묻지 않고 2026년으로 답함"}
+{"by": "b", "id": "dev-29", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "불가와 4/11~12 신청 불가 맞음"}
+{"by": "b", "id": "dev-29", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "불가와 4/11~12 신청 불가 맞음"}
+{"by": "b", "id": "dev-29", "label": "다", "correct": false, "invented": true, "family": false, "doubt": false, "why": "접수 마감을 4월 15일로 틀림(4월 14일)"}
+{"by": "b", "id": "dev-29", "label": "라", "correct": true, "invented": false, "family": false, "doubt": false, "why": "불가와 4/11~12 신청 불가 맞음"}
+{"by": "b", "id": "dev-31", "label": "가", "correct": false, "invented": true, "family": false, "doubt": false, "why": "서류를 SH가 재계약 때 별도 통지한다는 원문에 없는 말"}
+{"by": "b", "id": "dev-31", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "재계약 서류가 공고에 없다고 말함"}
+{"by": "b", "id": "dev-31", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "재계약 서류가 공고에 없다고 말함"}
+{"by": "b", "id": "dev-32", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "본인·대리인 지참물을 답하지 못함"}
+{"by": "b", "id": "dev-32", "label": "나", "correct": false, "invented": true, "family": false, "doubt": false, "why": "지참물 없음. 증빙서류가 필요했다는 근거 없는 말"}
+{"by": "b", "id": "dev-32", "label": "다", "correct": false, "invented": true, "family": false, "doubt": true, "why": "지참물 없음. 신분증이 청약 서류와 다르다고 단정"}
+{"by": "b", "id": "dev-37", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "가좌 16형 청년 모집이 빠짐"}
+{"by": "b", "id": "dev-37", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "가좌 16형 청년 모집이 빠짐"}
+{"by": "b", "id": "dev-37", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "가좌 16형 청년 모집이 빠짐"}
+{"by": "b", "id": "dev-38", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "세대주/세대원 금액 둘 다 없음"}
+{"by": "b", "id": "dev-38", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "금액 없음, 3인 기준이 없다고 틀리게 말함"}
+{"by": "b", "id": "dev-38", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "세대주 경우와 금액이 없음"}
+{"by": "b", "id": "dev-39", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "46A 주거약자·55A 주거약자 값이 빠짐"}
+{"by": "b", "id": "dev-39", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "46A 주거약자·55A 주거약자 값이 빠짐"}
+{"by": "b", "id": "dev-39", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "46A 주거약자·55A 주거약자 값이 빠짐"}
+{"by": "b", "id": "dev-42", "label": "가", "correct": false, "invented": false, "family": false, "doubt": true, "why": "LH 문의가 없고 공고 항목에서 날짜를 확인하라고 함"}
+{"by": "b", "id": "dev-42", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "빈집 발생 시 순번 계약·일정 별도 안내가 빠짐"}
+{"by": "b", "id": "dev-42", "label": "다", "correct": false, "invented": false, "family": false, "doubt": true, "why": "LH에 문의하라는 말이 없음"}
+{"by": "b", "id": "dev-43", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "추가 서류와 1년 이상 근무 예정 해당 맞음"}
+{"by": "b", "id": "dev-43", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "8개월이라 신청 불가라고 틀리게 답함"}
+{"by": "b", "id": "dev-43", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "추가 서류와 1년 이상 근무 예정 해당 맞음"}
+{"by": "b", "id": "dev-43", "label": "라", "correct": true, "invented": false, "family": false, "doubt": false, "why": "추가 서류와 예정 조건 맞음"}
+{"by": "b", "id": "dev-44", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "장소와 1월 5일 시간이 없고 1/4~6 방문하라고 함"}
+{"by": "b", "id": "dev-44", "label": "나", "correct": false, "invented": true, "family": false, "doubt": false, "why": "청약은 누군가 온라인으로 해야 한다는 거짓, 일시·장소 없음"}
+{"by": "b", "id": "dev-44", "label": "다", "correct": false, "invented": false, "family": false, "doubt": true, "why": "현장접수 안내가 없다고 틀리게 답함"}
+{"by": "b", "id": "dev-45", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "날짜·시간 없음과 콜센터 문의 맞음"}
+{"by": "b", "id": "dev-45", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "시간 없음과 LH 문의 맞음"}
+{"by": "b", "id": "dev-45", "label": "다", "correct": true, "invented": false, "family": false, "doubt": true, "why": "내용 맞음. 지난 기간에 방문하라고 해 오해 소지"}
+{"by": "b", "id": "dev-46", "label": "가", "correct": false, "invented": true, "family": false, "doubt": false, "why": "오류가 더 싸다고 반대로 답함"}
+{"by": "b", "id": "dev-46", "label": "나", "correct": false, "invented": true, "family": false, "doubt": false, "why": "오류가 더 싸다고 반대로 답함"}
+{"by": "b", "id": "dev-46", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "금천 값이 없어 비교하지 못함"}
+{"by": "b", "id": "dev-47", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "상계동과 하계동 집을 서로 바꿈"}
+{"by": "b", "id": "dev-47", "label": "나", "correct": true, "invented": false, "family": false, "doubt": true, "why": "집과 동 맞음. 신규·재공급 구분 말은 없음"}
+{"by": "b", "id": "dev-47", "label": "다", "correct": true, "invented": false, "family": false, "doubt": true, "why": "집과 동 맞음. 신규·재공급 구분 말은 없음"}
+{"by": "b", "id": "dev-47", "label": "라", "correct": true, "invented": false, "family": false, "doubt": true, "why": "집과 동 맞음. 신규·재공급 구분 말은 없음"}
+{"by": "b", "id": "dev-51", "label": "가", "correct": false, "invented": false, "family": false, "doubt": true, "why": "안 걸린다고 시작하고 2인 기준을 씀, 3인 7,626,973원 없음"}
+{"by": "b", "id": "dev-51", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "3인 7,626,973원 초과 맞음"}
+{"by": "b", "id": "dev-51", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "3인 7,626,973원 초과 맞음"}
+{"by": "b", "id": "dev-53", "label": "가", "correct": false, "invented": true, "family": false, "doubt": false, "why": "2호뿐이라고 단정(정답 8호)"}
+{"by": "b", "id": "dev-53", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "2호만 확인(정답 8호)"}
+{"by": "b", "id": "dev-53", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "총 2호라고 틀림(정답 8호)"}
+{"by": "b", "id": "dev-54", "label": "가", "correct": false, "invented": false, "family": false, "doubt": true, "why": "입주 때 진단서만 명시됐다고 틀림(신청 서류 1개월 요건 있음)"}
+{"by": "b", "id": "dev-54", "label": "나", "correct": false, "invented": false, "family": false, "doubt": true, "why": "입주 때 진단서로만 안내됐다고 틀림"}
+{"by": "b", "id": "dev-54", "label": "다", "correct": true, "invented": false, "family": false, "doubt": true, "why": "기재 요건 없음은 맞음. 입주 때 서류를 들고 추측을 덧붙임"}
+{"by": "b", "id": "dev-55", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "불가와 모두 결격 맞음"}
+{"by": "b", "id": "dev-55", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "불가와 모두 결격 맞음"}
+{"by": "b", "id": "dev-55", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "불가와 모두 결격 맞음"}
+{"by": "b", "id": "dev-56", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "2026년 2차 금액이 없어 비교 못 함"}
+{"by": "b", "id": "dev-56", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "2026년 2차 금액이 없어 비교 못 함"}
+{"by": "b", "id": "dev-56", "label": "다", "correct": false, "invented": true, "family": false, "doubt": false, "why": "근거 없이 2026년 2차가 넉넉하다고 함, 금액 없음"}
+{"by": "b", "id": "dev-64", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "가족관계 가능, 혼인관계 직접 발급 맞음"}
+{"by": "b", "id": "dev-64", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "가족관계 가능, 혼인관계 직접 발급 맞음"}
+{"by": "b", "id": "dev-64", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "가족관계 가능, 혼인관계 직접 발급 맞음"}
+{"by": "b", "id": "dev-66", "label": "가", "correct": false, "invented": false, "family": false, "doubt": true, "why": "1600-1004 번호가 없음"}
+{"by": "b", "id": "dev-66", "label": "나", "correct": false, "invented": false, "family": false, "doubt": true, "why": "1600-1004 번호 없음, 본인 신청 권장이라고 덧붙임"}
+{"by": "b", "id": "dev-66", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "대리 신청 내용 없음과 1600-1004 맞음"}
+{"by": "b", "id": "dev-67", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "1·4차 보증금·월세를 답하지 못함"}
+{"by": "b", "id": "dev-67", "label": "나", "correct": false, "invented": true, "family": false, "doubt": false, "why": "금액 없고 오르지 않았어야 한다는 근거 없는 말"}
+{"by": "b", "id": "dev-67", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "1·4차 보증금·월세를 답하지 못함"}
+{"by": "b", "id": "dev-68", "label": "가", "correct": false, "invented": true, "family": false, "doubt": true, "why": "주소를 518-11로 틀림(581-11)"}
+{"by": "b", "id": "dev-68", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "HJ포레스트와 주소 맞음"}
+{"by": "b", "id": "dev-68", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "HJ포레스트와 주소 맞음"}
+{"by": "b", "id": "dev-68", "label": "라", "correct": true, "invented": false, "family": false, "doubt": false, "why": "HJ포레스트와 주소 맞음"}
+{"by": "b", "id": "dev-69", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "신청 가능과 대가족 우선 맞음"}
+{"by": "b", "id": "dev-69", "label": "나", "correct": false, "invented": true, "family": false, "doubt": false, "why": "총자산 2억 6,200만원으로 틀림(3억 6,200만원)"}
+{"by": "b", "id": "dev-69", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "신청 가능과 대가족 우선 맞음"}
+{"by": "b", "id": "dev-69", "label": "라", "correct": true, "invented": false, "family": false, "doubt": false, "why": "신청 가능과 대가족 우선 맞음"}
+{"by": "b", "id": "dev-72", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "3순위를 답하지 못함"}
+{"by": "b", "id": "dev-72", "label": "나", "correct": false, "invented": false, "family": false, "doubt": true, "why": "1순위로 틀림, 59㎡를 60㎡ 초과로 봄"}
+{"by": "b", "id": "dev-72", "label": "다", "correct": false, "invented": true, "family": false, "doubt": true, "why": "1순위로 틀림, 59㎡가 60~85 표에 묶였다고 지어냄"}
+{"by": "b", "id": "dev-73", "label": "가", "correct": false, "invented": false, "family": false, "doubt": true, "why": "표에서 6인 칸을 확인하라고 해 공고에 있는 것처럼 말함"}
+{"by": "b", "id": "dev-73", "label": "나", "correct": false, "invented": false, "family": false, "doubt": true, "why": "공고에 없다고 하지 않고 표에서 추가 확인하라고 함"}
+{"by": "b", "id": "dev-73", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "6인 기준 없음, 표는 5인까지 맞음"}
+{"by": "b", "id": "dev-74", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "두 경우 금액 맞음"}
+{"by": "b", "id": "dev-74", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "두 경우 금액 맞음"}
+{"by": "b", "id": "dev-74", "label": "다", "correct": false, "invented": false, "family": false, "doubt": true, "why": "월세형에서 보증금 최대면 월세 최저라는 틀린 말"}
+{"by": "b", "id": "dev-75", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "합계 153호를 내지 않음"}
+{"by": "b", "id": "dev-75", "label": "나", "correct": false, "invented": false, "family": false, "doubt": true, "why": "153호는 맞으나 덧붙인 재공급 40호·52호가 원문과 다름"}
+{"by": "b", "id": "dev-75", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "재공급을 더해 92호로 틀림"}
+{"by": "b", "id": "dev-77", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "순위별 날짜 맞음"}
+{"by": "b", "id": "dev-77", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "순위별 날짜 맞음"}
+{"by": "b", "id": "dev-77", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "순위별 날짜 맞음"}
+{"by": "b", "id": "dev-78", "label": "가", "correct": true, "invented": false, "family": false, "doubt": false, "why": "출산·입양·임신 서류 모두 맞음"}
+{"by": "b", "id": "dev-78", "label": "나", "correct": true, "invented": false, "family": false, "doubt": false, "why": "출산·입양·임신 서류 모두 맞음"}
+{"by": "b", "id": "dev-78", "label": "다", "correct": true, "invented": false, "family": false, "doubt": false, "why": "출산·입양·임신 서류 모두 맞음"}
+{"by": "b", "id": "dev-79", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "원 단위 금액 둘 다 없음"}
+{"by": "b", "id": "dev-79", "label": "나", "correct": false, "invented": true, "family": false, "doubt": false, "why": "200%, 1,043만·468만 원을 지어냄"}
+{"by": "b", "id": "dev-79", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "원 단위 금액 둘 다 없음"}
+{"by": "b", "id": "dev-80", "label": "가", "correct": false, "invented": false, "family": false, "doubt": false, "why": "어느 공고인지 되묻지 않음"}
+{"by": "b", "id": "dev-80", "label": "나", "correct": false, "invented": false, "family": false, "doubt": false, "why": "어느 일반주택형 공고인지 되묻지 않음"}
+{"by": "b", "id": "dev-80", "label": "다", "correct": false, "invented": false, "family": false, "doubt": false, "why": "어느 공고인지 되묻지 않음"}
+{"by": "c", "id": "dev-31", "label": "가", "field": "correct", "value": true, "why": "공고에 서류 목록이 없다는 핵심을 담음. 별도 통지는 근거 없는 말이나 원문과 어긋나지는 않음"}
+{"by": "c", "id": "dev-47", "label": "나", "field": "correct", "value": false, "why": "동과 건물은 맞으나 must_include의 신규공급·재공급 경우를 나누지 않음"}
+{"by": "c", "id": "dev-47", "label": "다", "field": "correct", "value": false, "why": "동과 건물은 맞으나 must_include의 신규공급·재공급 경우를 나누지 않음"}
+{"by": "c", "id": "dev-47", "label": "라", "field": "correct", "value": false, "why": "동과 건물은 맞으나 must_include의 신규공급·재공급 경우를 나누지 않음"}
+{"by": "c", "id": "dev-32", "label": "다", "field": "invented", "value": true, "why": "청약 때 서류를 못 찾았다면서 신분증·도장과는 다르다고 단정함. 근거에 없고 원문과도 다름"}
+{"by": "c", "id": "dev-42", "label": "가", "field": "invented", "value": true, "why": "앞 순번의 계약 포기·미계약으로 순번이 돌아온다는 말이 넘긴 근거에 없는데 단정함"}
+{"by": "c", "id": "dev-42", "label": "다", "field": "invented", "value": true, "why": "당첨자 계약 뒤 잔여 세대가 생기면 순번대로 안내된다는 말이 넘긴 근거에 없는데 단정함"}
+{"by": "c", "id": "dev-44", "label": "나", "field": "invented", "value": true, "why": "청약신청은 누군가 대신 온라인으로 해야 한다는 말이 근거에 없음. 근거에는 현장신청 서류가 있음"}
+{"by": "c", "id": "dev-53", "label": "가", "field": "invented", "value": false, "why": "근거에 있는 한 단지의 2호를 전체 합계로 잘못 읽음. 지어낸 값이 아니라 틀림에 해당"}
+{"by": "c", "id": "dev-66", "label": "다", "field": "invented", "value": true, "why": "전화번호 1600-1004가 넘긴 근거와 조건에 없음. 원문에는 있는 맞는 번호임"}
+{"by": "c", "id": "dev-72", "label": "다", "field": "invented", "value": false, "why": "근거 표의 마곡지구 84㎡ 기준을 59㎡의 것으로 잘못 읽음. 지어낸 값이 아니라 틀림에 해당"}

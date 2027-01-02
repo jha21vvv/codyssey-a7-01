@@ -1,0 +1,305 @@
+바꾼 곳 767, 시험이 잡지 못한 곳 304
+asking.py:339 decide 거르지 않음 `isinstance(f, str)`
+asking.py:342 decide 뺌 `"본인"`
+asking.py:342 decide 뺌 `who`
+asking.py:349 decide 뺌 `len(chosen) > 1`
+asking.py:349 decide 참 `focus`
+asking.py:351 decide 뺌 `intent != "find_notices"`
+asking.py:351 decide 뺌 `len(held) == 1`
+asking.py:355 decide 뺌 `intent != "compare_notices"`
+asking.py:355 decide 뺌 `len(chosen) == 1`
+asking.py:357 decide 뺌 `len(chosen) == 1`
+asking.py:357 decide 뺌 `r["field"] == "complex"`
+asking.py:362 decide 뺌 `len(chosen) == 1`
+asking.py:371 decide 참 `found[n]`
+asking.py:372 decide 뺌 `lost[n] == [r for r in rows[n] if r["field"] in ("region", "complex")]`
+asking.py:373 decide 뺌 `intent != "eligibility"`
+asking.py:373 decide 뺌 `intent != "unclear"`
+asking.py:374 decide 거르지 않음 `n not in empty`
+asking.py:374 decide 참 `empty`
+asking.py:375 decide 뺌 `empty`
+asking.py:375 decide 뺌 `list(found)`
+asking.py:375 decide 참 `others`
+asking.py:378 decide 뺌 `intent == "eligibility"`
+asking.py:378 decide 뺌 `n not in unsure`
+asking.py:379 decide 뺌 `found[n]`
+asking.py:386 decide 뺌 `len(found) == 1`
+asking.py:386 decide 뺌 `not narrowed`
+asking.py:390 decide 뺌 `narrowed`
+asking.py:391 decide 뺌 `ids`
+asking.py:392 decide 뺌 `found[n]`
+asking.py:392 decide 뺌 `n not in unsure`
+asking.py:392 decide 뺌 `settled or n not in unsure`
+asking.py:392 decide 뺌 `settled`
+asking.py:393 decide 참 `intent not in ("find_notices", "compare_notices", "unclear")`
+asking.py:399 decide 거짓 `missing`
+asking.py:400 decide 거짓 `intent == "find_notices"`
+asking.py:400 decide 참 `intent == "find_notices"`
+asking.py:402 decide 뺌 `ask_count < MAX_ASKS`
+asking.py:402 decide 뺌 `intent == "find_notices"`
+asking.py:402 decide 뺌 `not (again and ask_count < MAX_ASKS)`
+asking.py:403 decide 거르지 않음 `catalog.progress(d) != CLOSED`
+asking.py:404 decide 뺌 `ids`
+asking.py:404 decide 뺌 `live`
+asking.py:405 decide 참 `live`
+asking.py:406 decide 거르지 않음 `d in found[n]`
+asking.py:407 decide 뺌 `intent == "find_notices" and narrowed and len(ids) <= SHOW`
+asking.py:407 decide 뺌 `len(ids) <= SHOW`
+asking.py:407 decide 뺌 `narrowed`
+asking.py:412 decide 거르지 않음 `r not in lost[n]`
+asking.py:412 decide 거르지 않음 `spoken(catalog, [r for r in rows[n] if r not in lost[n]])`
+asking.py:412 decide 참 `NOTICE in again`
+asking.py:417 decide 참 `NOTICE in missing`
+asking.py:423 decide 참 `intent == "find_notices"`
+asking.py:234 missing_of_money 뺌 `not kinds`
+asking.py:234 missing_of_money 뺌 `person.single`
+asking.py:234 missing_of_money 뺌 `person.who not in ("본인", "배우자")`
+asking.py:238 missing_of_money 거짓 `INCOME not in person.said`
+asking.py:241 missing_of_money 뺌 `MEMBERS not in person.said`
+asking.py:241 missing_of_money 뺌 `not alone`
+asking.py:131 years_married 거짓 `not m`
+asking.py:131 years_married 뺌 `12`
+asking.py:131 years_married 뺌 `m[2]`
+asking.py:131 years_married 뺌 `m[3]`
+conversation.py:148 describe 거짓 `len(decision.doc_ids) > 1`
+conversation.py:148 describe 뺌 `r["notice"] == n`
+conversation.py:152 describe 참 `decision.who == '본인'`
+conversation.py:154 describe 참 `decision.unknown`
+conversation.py:85 drop_far_region 거르지 않음 `r["notice"] == n`
+conversation.py:88 drop_far_region 뺌 `not any(in_region(h, region) for h in homes_there for region in regions)`
+conversation.py:90 drop_far_region 거르지 않음 `h['district']`
+conversation.py:138 gather 뺌 `topics`
+conversation.py:169 new_notes 뺌 `before["focus_doc_ids"] == decision.focus`
+conversation.py:169 new_notes 뺌 `before["focus_doc_ids"]`
+conversation.py:111 table_evidence 참 `asked & (SUPPLY | SCHEDULE)`
+conversation.py:112 table_evidence 참 `PLACE in asked`
+conversation.py:114 table_evidence 거르지 않음 `r["notice"] == n`
+conversation.py:118 table_evidence 뺌 `p`
+conversation.py:118 table_evidence 뺌 `str(p).isdecimal()`
+conversation.py:119 table_evidence 뺌 `bool(s.lines)`
+conversation.py:119 table_evidence 뺌 `not s.why`
+conversation.py:100 table_lines 뺌 `first_of(h)["rent_option"] not in (UP, DOWN, "평균")`
+conversation.py:100 table_lines 뺌 `first_of(h)[name]`
+conversation.py:101 table_lines 거짓 `some`
+conversation.py:101 table_lines 참 `some`
+conversation.py:193 take_turn 거짓 `question == text`
+conversation.py:193 take_turn 참 `question == text`
+conversation.py:196 take_turn 뺌 `decision.intent == "notice_content"`
+conversation.py:196 take_turn 뺌 `memory.conditions["intent"] == FIND`
+conversation.py:196 take_turn 뺌 `not set(memory.conditions["asked"]) - {COMPARING}`
+conversation.py:203 take_turn 뺌 `memory.conditions["applicant"]`
+conversation.py:203 take_turn 뺌 `memory.conditions["intent"] == "unclear"`
+conversation.py:203 take_turn 뺌 `memory.conditions["search"]`
+conversation.py:203 take_turn 뺌 `not (memory.conditions["search"] or memory.conditions["applicant"])`
+conversation.py:205 take_turn 거짓 `action not in ("answer", "not_found")`
+conversation.py:205 take_turn 참 `'whose' in r`
+conversation.py:205 take_turn 참 `action not in ("answer", "not_found")`
+conversation.py:212 take_turn 뺌 `ids`
+conversation.py:220 take_turn 뺌 `topics`
+conversation.py:224 take_turn 거르지 않음 `r["page"]`
+conversation.py:224 take_turn 거르지 않음 `s.rows`
+conversation.py:230 take_turn 뺌 `f in NEED`
+conversation.py:235 take_turn 뺌 `n != OTHER`
+conversation.py:236 take_turn 뺌 `memory.ask_count < MAX_ASKS`
+memory.py:420 answered_for 뺌 `not any(r["whose"] == who and r["field"] in ("group", "rank") for r in rows)`
+memory.py:420 answered_for 뺌 `r["field"] in ("group", "rank")`
+memory.py:420 answered_for 뺌 `who not in PAIR`
+memory.py:421 answered_for 뺌 `r["whose"] == "본인"`
+memory.py:422 answered_for 뺌 `who in PAIR`
+memory.py:425 answered_for 뺌 `HOUSING in asking`
+memory.py:425 answered_for 뺌 `r["field"] == "housing"`
+memory.py:425 answered_for 뺌 `r["whose"] == "본인"`
+memory.py:169 apart 뺌 `new["field"] == "children"`
+memory.py:169 apart 뺌 `new["value"] != "0명"`
+memory.py:136 brief 뺌 `[question.strip()]`
+memory.py:268 carry 뺌 `"complex" not in fields`
+memory.py:269 carry 거르지 않음 `r["field"] == "region"`
+memory.py:271 carry 뺌 `r["field"] != "complex"`
+memory.py:272 carry 거르지 않음 `n["field"] == r["field"]`
+memory.py:272 carry 뺌 `r["value"] not in {n["value"] for n in new if n["field"] == r["field"]}`
+memory.py:274 carry 뺌 `not away & {"category", "agency", "round", "announced"}`
+memory.py:274 carry 뺌 `seen`
+memory.py:275 carry 뺌 `"complex" not in away`
+memory.py:276 carry 뺌 `r["field"] == "round"`
+memory.py:276 carry 뺌 `r["value"] == "최근"`
+memory.py:278 carry 뺌 `other and away & {"category", "agency"}`
+memory.py:280 carry 뺌 `newest`
+memory.py:281 carry 참 `newest`
+memory.py:282 carry 거짓 `"complex" in away`
+memory.py:282 carry 참 `"complex" in away`
+memory.py:284 carry 뺌 `not fields & NAMES`
+memory.py:284 carry 뺌 `seen`
+memory.py:286 carry 거짓 `looking`
+memory.py:287 carry 뺌 `r["field"] != "housing_type"`
+memory.py:289 carry 뺌 `not fits(catalog, new, where)`
+memory.py:291 carry 거짓 `fields & NAMES`
+memory.py:296 carry 뺌 `r not in left`
+memory.py:296 carry 뺌 `r["field"] == "complex"`
+memory.py:297 carry 거짓 `fields & NAMES`
+memory.py:174 clash 뺌 `r["field"] == "child_age"`
+memory.py:174 clash 뺌 `r["whose"] == "자녀"`
+memory.py:175 clash 뺌 `new["whose"] == old["whose"]`
+memory.py:175 clash 뺌 `own(new)`
+memory.py:175 clash 뺌 `own(old)`
+memory.py:177 clash 거짓 `not same`
+memory.py:181 clash 뺌 `bool(home & {("본인", "유주택"), ("배우자", "유주택")})`
+memory.py:182 clash 뺌 `name == "marital"`
+memory.py:183 clash 뺌 `name2 == "group"`
+memory.py:183 clash 뺌 `value != "예비부부"`
+memory.py:183 clash 뺌 `value2 == "신혼부부"`
+memory.py:184 clash 뺌 `name == "marital"`
+memory.py:184 clash 뺌 `value == "기혼"`
+memory.py:185 clash 뺌 `name2 == "group"`
+memory.py:185 clash 뺌 `value2 == "예비신혼부부"`
+memory.py:186 clash 뺌 `name == "group"`
+memory.py:186 clash 뺌 `name == "married_for"`
+memory.py:186 clash 뺌 `value == "신혼부부"`
+memory.py:187 clash 뺌 `name2 == "group" and value2 == "예비신혼부부"`
+memory.py:187 clash 뺌 `name2 == "group"`
+memory.py:187 clash 뺌 `name2 == "marital"`
+memory.py:187 clash 뺌 `value2 != "기혼"`
+memory.py:187 clash 뺌 `value2 == "예비신혼부부"`
+memory.py:188 clash 뺌 `name == "group"`
+memory.py:188 clash 뺌 `value == "예비신혼부부"`
+memory.py:189 clash 뺌 `name2 == "marital" and value2 == "기혼"`
+memory.py:189 clash 뺌 `name2 == "marital"`
+memory.py:189 clash 뺌 `name2 == "married_for"`
+memory.py:189 clash 뺌 `value2 == "기혼"`
+memory.py:190 clash 뺌 `name == "child_age" and name2 == "children" and value2 == "0명"`
+memory.py:190 clash 뺌 `name == "child_age"`
+memory.py:190 clash 뺌 `name == "children"`
+memory.py:190 clash 뺌 `name2 == "child_age"`
+memory.py:190 clash 뺌 `name2 == "children"`
+memory.py:223 fits 거르지 않음 `r["field"] in POINTERS`
+memory.py:164 hides 뺌 `old["value"] not in ("있음", "없음")`
+memory.py:159 key 뺌 `who in PAIR`
+memory.py:198 merge_person 거르지 않음 `w != NOTICE_PART`
+memory.py:200 merge_person 뺌 `r["field"] == "children"`
+memory.py:200 merge_person 뺌 `re.fullmatch(r"\d+명", r["value"])`
+memory.py:201 merge_person 뺌 `any(r["field"] == "child_age" for r in old)`
+memory.py:205 merge_person 뺌 `key(o) == key(n)`
+memory.py:206 merge_person 뺌 `o not in clean`
+memory.py:312 merge_search 거르지 않음 `w == NOTICE_PART`
+memory.py:314 merge_search 뺌 `find`
+memory.py:315 merge_search 뺌 `any(r["field"] == "status" for r in heard["search"])`
+memory.py:316 merge_search 뺌 `not other`
+memory.py:316 merge_search 뺌 `seen`
+memory.py:318 merge_search 뺌 `len(picked) > 1 or len(seen) == 1 and picked != seen`
+memory.py:318 merge_search 뺌 `len(seen) == 1`
+memory.py:318 merge_search 뺌 `not new`
+memory.py:318 merge_search 뺌 `picked != seen`
+memory.py:318 merge_search 뺌 `picked`
+memory.py:319 merge_search 거짓 `len(picked) > 1`
+memory.py:319 merge_search 거짓 `old`
+memory.py:319 merge_search 참 `old`
+memory.py:321 merge_search 거르지 않음 `d in fits(catalog, mine)`
+memory.py:321 merge_search 뺌 `fits(catalog, mine)`
+memory.py:323 merge_search 뺌 `not compare`
+memory.py:323 merge_search 뺌 `not {r["field"] for rows in new.values() for r in rows} & (NAMES - {"complex"})`
+memory.py:327 merge_search 뺌 `[d for d in picked if d in fits(catalog, rows)]`
+memory.py:327 merge_search 뺌 `full(catalog, rows, picked)`
+memory.py:329 merge_search 뺌 `len(old) > 1`
+memory.py:329 merge_search 뺌 `whole`
+memory.py:331 merge_search 뺌 `not old`
+memory.py:335 merge_search 뺌 `find`
+memory.py:335 merge_search 뺌 `other`
+memory.py:338 merge_search 뺌 `[d for rows in rest for d in fits(catalog, rows)] == seen`
+memory.py:338 merge_search 뺌 `not find`
+memory.py:338 merge_search 뺌 `not gone & {*POINTERS, *PLACES}`
+memory.py:343 merge_search 뺌 `adds & set(POINTERS)`
+memory.py:343 merge_search 뺌 `compare`
+memory.py:343 merge_search 뺌 `len(old) < 2`
+memory.py:343 merge_search 뺌 `other or compare or adds & set(POINTERS)`
+memory.py:345 merge_search 거르지 않음 `r["field"] not in gone`
+memory.py:346 merge_search 뺌 `{1: first}`
+memory.py:351 merge_search 거짓 `len(new) > 1`
+memory.py:356 merge_search 거르지 않음 `r["field"] in POINTERS`
+memory.py:356 merge_search 뺌 `len(old) > 1`
+memory.py:359 merge_search 뺌 `not find`
+memory.py:359 merge_search 뺌 `old`
+memory.py:359 merge_search 뺌 `old`
+memory.py:360 merge_search 거짓 `len(old) < 2`
+memory.py:360 merge_search 참 `len(old) < 2`
+memory.py:362 merge_search 뺌 `adds and not swapped`
+memory.py:362 merge_search 뺌 `adds`
+memory.py:362 merge_search 뺌 `away`
+memory.py:362 merge_search 뺌 `len(old) == 1 and away`
+memory.py:362 merge_search 뺌 `not swapped`
+memory.py:363 merge_search 거짓 `n == number`
+memory.py:363 merge_search 뺌 `number not in old`
+memory.py:363 merge_search 참 `n == number`
+memory.py:367 merge_search 뺌 `bool(seen)`
+memory.py:367 merge_search 뺌 `state["question"]["intent"] != FIND`
+memory.py:369 merge_search 뺌 `any(r["field"] in POINTERS for r in rows)`
+memory.py:369 merge_search 뺌 `gone & {*POINTERS, *PLACES}`
+memory.py:369 merge_search 뺌 `other`
+memory.py:372 merge_search 거르지 않음 `any(d in fits(catalog, rows) for rows in merged)`
+memory.py:256 moved 뺌 `after`
+memory.py:256 moved 뺌 `before`
+memory.py:256 moved 뺌 `name == "category"`
+memory.py:234 named 거짓 `fits(catalog, rows) == [doc_id]`
+memory.py:238 named 뺌 `f not in said`
+memory.py:238 named 뺌 `normalize(f, v) == v`
+memory.py:238 named 뺌 `v`
+memory.py:239 named 뺌 `"announced" not in said`
+memory.py:239 named 뺌 `fits(catalog, rows + more) != [doc_id]`
+memory.py:380 named_kind 뺌 `NOTICE not in state["asking"]`
+memory.py:380 named_kind 뺌 `any(r["field"] == "category" for r in heard["search"])`
+memory.py:380 named_kind 뺌 `set(state["asking"]) & {*PERSONAL, *MORE} and NOTICE not in state["asking"]`
+memory.py:384 named_kind 뺌 `NOTICE in state["asking"]`
+memory.py:387 named_kind 뺌 `len(kinds) == 1`
+memory.py:387 named_kind 뺌 `normalize("category", kind) == kind`
+memory.py:387 named_kind 뺌 `re.search(f"(?:{spoken_as}){NOT_THIS}", said)`
+memory.py:388 named_kind 거르지 않음 `r["field"] == "category"`
+memory.py:388 named_kind 참 `{r["value"] for r in state["search"] if r["field"] == "category"} != {kind}`
+memory.py:247 narrows 뺌 `bool(some)`
+memory.py:463 next_state 뺌 `len(decision.focus) == 1`
+memory.py:463 next_state 뺌 `not found`
+memory.py:464 next_state 뺌 `not found`
+memory.py:464 next_state 뺌 `state["focus_doc_ids"]`
+memory.py:466 next_state 거르지 않음 `d not in focus`
+memory.py:470 next_state 뺌 `decision.ask_count`
+memory.py:473 next_state 거르지 않음 `len(r["value"]) <= VALUE_LENGTH`
+memory.py:146 question_text 뺌 `bare(said)`
+memory.py:151 question_text 거짓 `intent == UNCLEAR`
+memory.py:91 read_state 뺌 `isinstance(w, str)`
+memory.py:92 read_state 뺌 `isinstance(n, int)`
+memory.py:97 read_state 뺌 `[]`
+memory.py:432 remember 뺌 `AMONG.search(question)`
+memory.py:432 remember 뺌 `intent == COMPARE`
+memory.py:432 remember 뺌 `not heard["search"]`
+memory.py:432 remember 뺌 `not picked`
+memory.py:434 remember 뺌 `d in state["recent_doc_ids"]`
+memory.py:434 remember 뺌 `intent != COMPARE`
+memory.py:434 remember 뺌 `not heard["search"]`
+memory.py:434 remember 뺌 `picked`
+memory.py:438 remember 뺌 `heard["drop"]`
+memory.py:438 remember 뺌 `heard["search"]`
+memory.py:438 remember 뺌 `state["asking"]`
+memory.py:438 remember 뺌 `text`
+memory.py:440 remember 참 `before["intent"] != UNCLEAR`
+memory.py:443 remember 거르지 않음 `d in fits(catalog, search)`
+memory.py:443 remember 뺌 `heard["search"]`
+memory.py:443 remember 뺌 `picked`
+memory.py:446 remember 뺌 `question`
+memory.py:481 shrink 거짓 `size(state) > LIMIT`
+memory.py:483 shrink 뺌 `state["applicant"]`
+memory.py:485 shrink 거르지 않음 `r["whose"] not in mine`
+memory.py:488 shrink 뺌 `state["search"]`
+memory.py:55 started 뺌 `state["applicant"]`
+memory.py:55 started 뺌 `state["focus_doc_ids"]`
+memory.py:55 started 뺌 `state["question"]["text"]`
+memory.py:55 started 뺌 `state["search"]`
+memory.py:302 trimmed 뺌 `r["field"] in POINTERS`
+memory.py:304 trimmed 뺌 `any(x["field"] in POINTERS for x in left)`
+memory.py:126 view 뺌 `'없음'`
+memory.py:126 view 뺌 `'없음'`
+memory.py:130 view 거르지 않음 `r['whose'] == w`
+understand.py:280 give_back 뺌 `SELF.search(question)`
+understand.py:283 give_back 뺌 `r["field"] in ("age", "income")`
+understand.py:284 give_back 뺌 `r["field"] == "age"`
+understand.py:285 give_back 뺌 `sum(r["field"] == "age" for r in applicant) == 1`
+understand.py:286 give_back 뺌 `r["field"] in ("group", "rank")`
+understand.py:286 give_back 뺌 `r["value"] not in ("신혼부부", "예비신혼부부")`
+understand.py:294 not_the_parents 뺌 `SELF.search(r["source_text"])`
+understand.py:294 not_the_parents 뺌 `r["whose"] == "부모"`

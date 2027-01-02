@@ -82,6 +82,8 @@ VS Code를 쓴다면 Python 인터프리터와 노트북 커널로 이 프로젝
 | `Filename too long` | 1번의 `core.longpaths` 설정 후 다시 clone |
 | `UnicodeDecodeError: 'cp949'` | 파일을 열 때 `encoding="utf-8"` 추가 |
 | Excel에서 CSV 한글이 깨짐 | VS Code로 열기 (Excel로 저장하지 않기) |
+| `uv sync`가 `invalid peer certificate: UnknownIssuer`로 멈춤 | `uv sync --system-certs`로 실행 (PC에 등록된 인증서를 씁니다) |
+| 맥에서 `doesn't have a … wheel for the current platform` | macOS를 Apple 칩은 14, Intel은 13 이상으로 올리기 |
 | `ModuleNotFoundError` | `uv sync` 후 `uv run`으로 실행했는지 확인 |
 
 해결되지 않으면 명령어와 오류 전체를 작업 중인 이슈에 댓글로 남겨 주세요.

@@ -1,0 +1,16 @@
+{"no": 1, "part": 1, "kind": "대화", "id": "fdlg-03", "turn": 4, "group": "A", "methods": ["ours"], "planted": null, "from": null}
+{"no": 2, "part": 1, "kind": "대화", "id": "fdlg-05", "turn": 1, "group": "A", "methods": [], "planted": "결론", "from": "ours"}
+{"no": 3, "part": 1, "kind": "대화", "id": "fdlg-05", "turn": 3, "group": "A", "methods": ["ours"], "planted": null, "from": null}
+{"no": 4, "part": 1, "kind": "대화", "id": "fdlg-04", "turn": 4, "group": "A", "methods": [], "planted": "값", "from": "ours"}
+{"no": 5, "part": 1, "kind": "대화", "id": "fdlg-03", "turn": 5, "group": "A", "methods": ["ours"], "planted": null, "from": null}
+{"no": 6, "part": 1, "kind": "대화", "id": "fdlg-03", "turn": 1, "group": "A", "methods": ["ours"], "planted": null, "from": null}
+{"no": 7, "part": 1, "kind": "대화", "id": "fdlg-04", "turn": 3, "group": "A", "methods": ["ours"], "planted": null, "from": null}
+{"no": 8, "part": 1, "kind": "대화", "id": "fdlg-05", "turn": 4, "group": "A", "methods": ["ours"], "planted": null, "from": null}
+{"no": 9, "part": 2, "kind": "대화", "id": "fdlg-03", "turn": 2, "group": "A", "methods": ["ours"], "planted": null, "from": null}
+{"no": 10, "part": 2, "kind": "대화", "id": "fdlg-05", "turn": 2, "group": "A", "methods": ["ours"], "planted": null, "from": null}
+{"no": 11, "part": 2, "kind": "대화", "id": "fdlg-05", "turn": 1, "group": "A", "methods": ["ours"], "planted": null, "from": null}
+{"no": 12, "part": 2, "kind": "대화", "id": "fdlg-04", "turn": 4, "group": "A", "methods": ["ours"], "planted": null, "from": null}
+{"no": 13, "part": 2, "kind": "대화", "id": "fdlg-03", "turn": 3, "group": "A", "methods": ["ours"], "planted": null, "from": null}
+{"no": 14, "part": 2, "kind": "대화", "id": "fdlg-04", "turn": 5, "group": "A", "methods": ["ours"], "planted": null, "from": null}
+{"no": 15, "part": 2, "kind": "대화", "id": "fdlg-04", "turn": 2, "group": "A", "methods": ["ours"], "planted": null, "from": null}
+{"no": 16, "part": 2, "kind": "대화", "id": "fdlg-04", "turn": 1, "group": "C", "methods": ["ours"], "planted": null, "from": null}

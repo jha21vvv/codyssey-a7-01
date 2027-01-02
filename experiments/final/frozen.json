@@ -1,0 +1,100 @@
+{
+ "frozen_on": "2027-01-01T09:56:14+09:00",
+ "code_commit": "81b14c486d3a370b96b4e375c9bb2147ef5c1d01",
+ "cap": 720000,
+ "workers": 2,
+ "as_of": "2027-01-01",
+ "trees": {
+  "src": "13ddbf628123cb25a98e8dbe246c718dbf24ed3b",
+  "data/processed/tables": "14503554dc3478243985395eaf0768ed4a0b87c8",
+  "data/processed/blocks": "f670a11055e05aa2f217f783545e2788dd8ecd1b"
+ },
+ "files": {
+  "data/processed/index.csv": "86f786201b2d4320bbbfe40078a6d40a34015e62b7024759c4d164187746d377",
+  "data/metadata.jsonl": "e991b5a35cd385d731b2b1822d7e4f286494f22e3d08cf287abc44b119bd230f",
+  "data/index_skips.csv": "395c2f40dd1712d54418376c69c9fcc595204b06e61a96319b5d6e89a1f0388a",
+  "data/confirmed_tables.csv": "ab3edcfa7952edeecb882653942a7399cbd99960a99307f1391492eaa6546cec",
+  "eval/final_notices.json": "a46116094e6c1829d92a020b385f2435e6f4a5e9007d5f041e9d5c70565e676f",
+  "eval/final_questions.sha256.json": "4e813128bebb3a2b47224509d638daa3c168d7241f49b27052944bc917d62dff",
+  "eval/score_search.py": "2bd1635010de4e81d4b2220f57784cc6396577a50415984d5f98ab279872fe5a",
+  "eval/score_conditions.py": "e63e8757e2544a04717b0f9da59239bc29ff5495fbee75143611e7008dc088bd",
+  "experiments/memory/measure.py": "3721d9840ba75fda4139cdee19bcdc6a4ebbfcfd4256ccf10c4bb216c56d6cc7",
+  "experiments/final/rules.md": "5bf88e36089a75ebac78aadf96502c8b90cb1790ce082d7508f169512a36d074",
+  "experiments/final/judge.md": "1bbe02ae912d0f55e190ed517769fcbf5ed3ea07e6320e1b2f2f416461270608",
+  "experiments/final/run.py": "3542ba2970ed7591eeb0887c8cb2cde07c26550f0dabaa1352c2ca835f57849d",
+  "experiments/final/grade.py": "158d7b7a24173cd1e92fd6c818b9e707a0c06fd78937743b742f06f798036786",
+  "experiments/final/report.py": "33c00d21c095fb9f191663bf85973a4593a2c982bea9abcf0b43960e371d2a1e"
+ },
+ "settings": {
+  "처음 넘기는 글": 10,
+  "표가 있을 때 넘기는 글": 5,
+  "다시 찾을 때 넘기는 글": 0,
+  "되묻는 횟수": 2,
+  "기준 표에서 보일 줄": 40,
+  "임대조건 표에서 보일 줄": 30,
+  "뽑는 모델": "claude-haiku-4",
+  "답하는 모델": "claude-haiku-4",
+  "청킹": "S3",
+  "임베딩": "intfloat/multilingual-e5-small",
+  "임베딩의 판": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "RRF": 60,
+  "합치기 전의 수": 30,
+  "단순한 RAG가 넘기는 글": 5
+ },
+ "calls": {
+  "뽑기": {
+   "max_tokens": 8000,
+   "thinking": {
+    "type": "adaptive"
+   },
+   "effort": "low"
+  },
+  "이어지는 말 뽑기": {
+   "max_tokens": 8000,
+   "thinking": {
+    "type": "adaptive"
+   },
+   "effort": "low"
+  },
+  "답": {
+   "max_tokens": 16000,
+   "thinking": {
+    "type": "adaptive"
+   },
+   "effort": "medium"
+  },
+  "단순한 RAG의 답": {
+   "max_tokens": 16000,
+   "thinking": {
+    "type": "adaptive"
+   },
+   "effort": "medium"
+  }
+ },
+ "prompts": {
+  "understand.PROMPT": "2315bc29c723293136d40e75a9b2e194cff836f100c1d67db81b89d7150e657c",
+  "understand.FOLLOW": "43f648ddffc67d0c393c222bd1a7e5a4d477765ba6e02f96b77981be7162de4f",
+  "conversation.PROMPT": "2fbe2587e6f57e245aef42505542838fdf54ffe67618e7b23bf53d64777d578c",
+  "conversation.AGAIN_NOTE": "d50df63aae9c9e377bd0ca9e13e6827a7f5c268518356f252cf9dbe78e400188",
+  "answering.PROMPT": "36e817dfb777a8594d6d39f0786a8e807d0597fac452d61a7567a8058e230913"
+ },
+ "simple": {
+  "strategy": "S0",
+  "method": "vector",
+  "k": 5
+ },
+ "index": {
+  "checked": "S0·S3 100개",
+  "wrong": [],
+  "vectors_differ": []
+ },
+ "environment": {
+  "system": "Windows AMD64",
+  "python": "3.12.10",
+  "anthropic": "1.0.0",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.24.1",
+  "sentence-transformers": "6.3.0",
+  "numpy": "2.5.5"
+ }
+}

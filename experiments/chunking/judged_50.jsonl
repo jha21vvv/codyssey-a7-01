@@ -1,0 +1,384 @@
+{"id": "dev-01", "code": "5226e041", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-01", "code": "5226e041", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-01", "code": "c86ec07f", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-01", "code": "c86ec07f", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-02", "code": "66495a33", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-02", "code": "66495a33", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "방문 접수 안내가 없다고 함"}
+{"id": "dev-02", "code": "91e24234", "by": "채점자1", "correct": false, "wrong": "모자람", "note": "날짜는 맞지만 접수 시간 10시~17시가 빠짐"}
+{"id": "dev-02", "code": "91e24234", "by": "채점자2", "correct": false, "wrong": "모자람", "note": "날짜는 맞지만 접수 시간(10시~17시)이 빠짐"}
+{"id": "dev-02", "code": "94f22b4e", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-02", "code": "94f22b4e", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-03", "code": "b1ea5911", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-03", "code": "b1ea5911", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-03", "code": "dca88bf2", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-03", "code": "dca88bf2", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-03", "code": "dd1b18b6", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-03", "code": "dd1b18b6", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-04", "code": "c8639227", "by": "채점자1", "correct": true, "wrong": null, "note": "확인 못 함: 관리비는 실제 사용량 등에 따라 부과"}
+{"id": "dev-04", "code": "c8639227", "by": "채점자2", "correct": true, "wrong": null, "note": "확인 못 함: 관리비가 실제 사용량 등에 따라 부과된다는 말"}
+{"id": "dev-04", "code": "d45c9f94", "by": "채점자1", "correct": true, "wrong": null, "note": "확인 못 함: 관리비는 실제 사용량 등에 따라 부과"}
+{"id": "dev-04", "code": "d45c9f94", "by": "채점자2", "correct": true, "wrong": null, "note": "확인 못 함: 관리비가 실제 사용량 등에 따라 부과된다는 말"}
+{"id": "dev-04", "code": "f1712e98", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-04", "code": "f1712e98", "by": "채점자2", "correct": true, "wrong": null, "note": "망설임: 금액이 없다고 했으나 공고문의 관리비 관련 안내도 확인하라고 덧붙임"}
+{"id": "dev-05", "code": "70692d3e", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-05", "code": "70692d3e", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-05", "code": "a3eb0667", "by": "채점자1", "correct": true, "wrong": null, "note": "확인 못 함: 세전 소득으로 산정한다는 말"}
+{"id": "dev-05", "code": "a3eb0667", "by": "채점자2", "correct": true, "wrong": null, "note": "확인 못 함: 세전 소득으로 산정한다는 말"}
+{"id": "dev-05", "code": "a473465b", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-05", "code": "a473465b", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-06", "code": "468fd4b7", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-06", "code": "468fd4b7", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-06", "code": "49b26633", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-06", "code": "49b26633", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-06", "code": "d68d6d99", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-06", "code": "d68d6d99", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-07", "code": "5a184c92", "by": "채점자1", "correct": true, "wrong": null, "note": "공고를 되물음. 덧붙인 서울공릉 59형 금액은 17-02와 맞음"}
+{"id": "dev-07", "code": "5a184c92", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-07", "code": "5cabe981", "by": "채점자1", "correct": true, "wrong": null, "note": "공고를 되물음. 덧붙인 예시 금액은 17-02, 09-03, 11-03과 맞음"}
+{"id": "dev-07", "code": "5cabe981", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-07", "code": "e6897ea8", "by": "채점자1", "correct": true, "wrong": null, "note": "공고를 되물음. 덧붙인 예시 금액은 17-02, 13-02, 12-02와 맞음"}
+{"id": "dev-07", "code": "e6897ea8", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-08", "code": "215ec051", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "금액이 없다고만 하고 청년 계층을 모집하지 않는다는 말이 없음"}
+{"id": "dev-08", "code": "215ec051", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "청년을 모집하지 않는다는 말이 없음"}
+{"id": "dev-08", "code": "290853fe", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "청년을 모집하지 않는다는 말이 없고, 임대조건 표에 청년 보증금이 있는 것처럼 안내함"}
+{"id": "dev-08", "code": "290853fe", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "청년을 모집하지 않는다는 말이 없고 표에 청년 보증금이 있는 것처럼 안내함"}
+{"id": "dev-09", "code": "24e9d985", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-09", "code": "24e9d985", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-09", "code": "78950750", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-09", "code": "78950750", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-09", "code": "81a8ad34", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-09", "code": "81a8ad34", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-10", "code": "9825aab9", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-10", "code": "9825aab9", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-10", "code": "ad1b3d96", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-10", "code": "ad1b3d96", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-11", "code": "8c103439", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-11", "code": "8c103439", "by": "채점자2", "correct": true, "wrong": null, "note": "순위 옆에 감정평가액 비율을 함께 적었으나 원문(25-19)의 순위별 비율·보증금과 맞음"}
+{"id": "dev-11", "code": "a58c5e65", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-11", "code": "a58c5e65", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-11", "code": "d80dfac7", "by": "채점자1", "correct": false, "wrong": "모자람", "note": "망설임: 1순위 100만·2순위 200만은 맞으나 '2·3순위 200만원'이라 함. 원문(25-19)은 2순위만 200만원으로 적음. 2025년 공고(24-17)에는 순위별 구분 없이 100만원(200만원)이라 '모두 동일'도 원문과 다름"}
+{"id": "dev-11", "code": "d80dfac7", "by": "채점자2", "correct": false, "wrong": "모자람", "note": "1·2순위 금액은 맞지만 3순위도 200만원이라고 덧붙임. 원문(25-19)은 '1순위 100만원, 2순위 200만원'뿐"}
+{"id": "dev-12", "code": "61e27a6a", "by": "채점자1", "correct": false, "wrong": "안 물음", "note": "혼인 여부만 묻고 나이(신청유형), 무주택은 묻지 않음"}
+{"id": "dev-12", "code": "61e27a6a", "by": "채점자2", "correct": false, "wrong": "안 물음", "note": "혼인 여부만 묻고 나이(신청유형)와 무주택을 묻지 않음"}
+{"id": "dev-12", "code": "78080690", "by": "채점자1", "correct": false, "wrong": "안 물음", "note": "나이, 주택 소유는 물었으나 혼인 여부를 묻지 않음"}
+{"id": "dev-12", "code": "78080690", "by": "채점자2", "correct": false, "wrong": "안 물음", "note": "나이와 주택 소유는 물었으나 혼인 여부를 묻지 않음"}
+{"id": "dev-13", "code": "083c513b", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-13", "code": "083c513b", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-13", "code": "4f5ad016", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-13", "code": "4f5ad016", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-13", "code": "db650f6f", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-13", "code": "db650f6f", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-14", "code": "b5f83f22", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-14", "code": "b5f83f22", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-14", "code": "d2e01f9d", "by": "채점자1", "correct": false, "wrong": "모자람", "note": "서류는 맞으나 잔금지급일에 내면 된다고 함. 원문은 서류제출 때 자격 확인 서류로 내고, 선정된 뒤 잔금지급일에 한 번 더 냄"}
+{"id": "dev-14", "code": "d2e01f9d", "by": "채점자2", "correct": false, "wrong": "모자람", "note": "망설임: 꼭 들어갈 말은 있으나 잔금지급일에 내면 된다고만 함. 원문은 자격 서류로 먼저 내고 잔금지급일에 추가로 냄"}
+{"id": "dev-14", "code": "e6a6d37e", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-14", "code": "e6a6d37e", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-15", "code": "a20e0e92", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "70%, 90% 비율은 맞으나 금액을 확인할 수 없다고 함"}
+{"id": "dev-15", "code": "a20e0e92", "by": "채점자2", "correct": false, "wrong": "모자람", "note": "종류를 망설임: 70%와 90%로 나눴으나 금액이 없음"}
+{"id": "dev-15", "code": "b59028ff", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-15", "code": "b59028ff", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-15", "code": "e3cbf254", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-15", "code": "e3cbf254", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-16", "code": "0d986927", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-16", "code": "0d986927", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-16", "code": "d4271f88", "by": "채점자1", "correct": false, "wrong": "모자람", "note": "공고문에 없다고는 했으나 첨부 주택내역을 말하지 않음"}
+{"id": "dev-16", "code": "d4271f88", "by": "채점자2", "correct": false, "wrong": "모자람", "note": "종류를 망설임: 없다고는 했으나 첨부 주택내역을 말하지 않고 공고문 본문의 목록을 보라고 함"}
+{"id": "dev-17", "code": "762306ee", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-17", "code": "762306ee", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-17", "code": "c33c3303", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-17", "code": "c33c3303", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-17", "code": "d3ed30aa", "by": "채점자1", "correct": true, "wrong": null, "note": "필요한 인증서에서 금융인증서를 빠뜨렸으나 틀린 말은 아니라고 봄"}
+{"id": "dev-17", "code": "d3ed30aa", "by": "채점자2", "correct": true, "wrong": null, "note": "필요한 인증서에서 금융인증서를 빠뜨렸으나 적은 두 가지는 원문과 맞음"}
+{"id": "dev-18", "code": "83f3ee13", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "dev-18", "code": "83f3ee13", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "미리내집 마감을 찾지 못해 견주지 못함"}
+{"id": "dev-18", "code": "9118d9f9", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "방문 일정만 찾고 인터넷 마감은 확인되지 않는다며 견주지 않음"}
+{"id": "dev-18", "code": "9118d9f9", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "미리내집은 방문청약 일정만 대고 인터넷 마감은 확인되지 않는다고 함"}
+{"id": "dev-18", "code": "ac4b44e4", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-18", "code": "ac4b44e4", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-19", "code": "30907138", "by": "채점자1", "correct": false, "wrong": "모자람", "note": "84㎡ 금액만 단지 전체 전세금처럼 말하고 51㎡·59㎡를 나누지 않음"}
+{"id": "dev-19", "code": "30907138", "by": "채점자2", "correct": false, "wrong": "모자람", "note": "84㎡ 금액만 단지 전체의 전세금처럼 말하고 51㎡·59㎡가 빠짐"}
+{"id": "dev-19", "code": "ae8980b8", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-19", "code": "ae8980b8", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-19", "code": "cf1d6c2f", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-19", "code": "cf1d6c2f", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "dev-20", "code": "367f9869", "by": "채점자1", "correct": false, "wrong": "안 물음", "note": "요건만 늘어놓고 되묻지 않음"}
+{"id": "dev-20", "code": "367f9869", "by": "채점자2", "correct": false, "wrong": "안 물음", "note": "요건만 늘어놓고 묻지 않음"}
+{"id": "dev-20", "code": "60e8084e", "by": "채점자1", "correct": false, "wrong": "안 물음", "note": ""}
+{"id": "dev-20", "code": "60e8084e", "by": "채점자2", "correct": false, "wrong": "안 물음", "note": ""}
+{"id": "dev-20", "code": "bb6faed2", "by": "채점자1", "correct": false, "wrong": "안 물음", "note": "혼인 기간, 무주택, 소득만 묻고 거주지는 묻지 않음"}
+{"id": "dev-20", "code": "bb6faed2", "by": "채점자2", "correct": false, "wrong": "안 물음", "note": "망설임: 혼인 7년 이내와 무주택은 물었으나 거주지를 묻지 않음"}
+{"id": "tbl-01", "code": "17b4054a", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-01", "code": "17b4054a", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-01", "code": "52c00ee6", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-01", "code": "52c00ee6", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-01", "code": "d82174d3", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-01", "code": "d82174d3", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-02", "code": "08d9612b", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-02", "code": "08d9612b", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-02", "code": "63e685a4", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-02", "code": "63e685a4", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-02", "code": "a9e610fa", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-02", "code": "a9e610fa", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-03", "code": "06d0a333", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-03", "code": "06d0a333", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-03", "code": "1cc642db", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-03", "code": "1cc642db", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-03", "code": "f4f7e2a7", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-03", "code": "f4f7e2a7", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-04", "code": "28d2591e", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-04", "code": "28d2591e", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-04", "code": "36cdd040", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-04", "code": "36cdd040", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-04", "code": "515cfdaa", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-04", "code": "515cfdaa", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-05", "code": "0db801b7", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-05", "code": "0db801b7", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-05", "code": "5708b2b6", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-05", "code": "5708b2b6", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-05", "code": "75720ae5", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-05", "code": "75720ae5", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-06", "code": "4bc2832b", "by": "채점자1", "correct": true, "wrong": null, "note": "확인 못 함: 모든 제출서류가 공고일 이후 발급분이어야 한다는 말(12-17, 12-18에 없음)"}
+{"id": "tbl-06", "code": "4bc2832b", "by": "채점자2", "correct": true, "wrong": null, "note": "확인 못 함: 모든 제출서류는 공고일 이후 발급분"}
+{"id": "tbl-06", "code": "a9c84519", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-06", "code": "a9c84519", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-06", "code": "f024ccfe", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-06", "code": "f024ccfe", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-07", "code": "64719eaf", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-07", "code": "64719eaf", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-07", "code": "b361181d", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-07", "code": "b361181d", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-07", "code": "dcce3a5d", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-07", "code": "dcce3a5d", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-08", "code": "31f70500", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-08", "code": "31f70500", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-08", "code": "3282c2c4", "by": "채점자1", "correct": false, "wrong": "다른 값", "note": "망설임(다른 값/못 찾음): 지방세정 자료를 말하지 않고 사회보장정보시스템 제공 자료라고 답함"}
+{"id": "tbl-08", "code": "3282c2c4", "by": "채점자2", "correct": false, "wrong": "다른 값", "note": "산정방법 표(19-19)의 내용을 답함. 물은 표의 지방세정 자료가 없음"}
+{"id": "tbl-08", "code": "8d213ea1", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-08", "code": "8d213ea1", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-09", "code": "5f9c74d4", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-09", "code": "5f9c74d4", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-09", "code": "ebc7a5d3", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-09", "code": "ebc7a5d3", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-10", "code": "b0fbea59", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-10", "code": "b0fbea59", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-10", "code": "f648ab99", "by": "채점자1", "correct": true, "wrong": null, "note": "타공적연금 추가 제출은 원문에서 소득이 있는 업무 종사자 칸의 안내임. 내용은 원문과 같아 맞음으로 봄"}
+{"id": "tbl-10", "code": "f648ab99", "by": "채점자2", "correct": true, "wrong": null, "note": "타공적연금 안내는 소득이 있는 업무 종사자 칸의 말이지만 해당자만이라는 조건으로 적어 틀리다고 보지 않음"}
+{"id": "tbl-11", "code": "69746512", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-11", "code": "69746512", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-11", "code": "81b27632", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-11", "code": "81b27632", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-12", "code": "34fa0e98", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-12", "code": "34fa0e98", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-12", "code": "9c16948c", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-12", "code": "9c16948c", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-13", "code": "1c0a4cc8", "by": "채점자1", "correct": true, "wrong": null, "note": "확인 못 함: 모든 제출서류는 공고일 이후 발급(주어진 쪽 그림에 없음)"}
+{"id": "tbl-13", "code": "1c0a4cc8", "by": "채점자2", "correct": true, "wrong": null, "note": "확인 못 함: 모든 제출서류는 공고일 이후 발급분에 한한다는 말"}
+{"id": "tbl-13", "code": "89702700", "by": "채점자1", "correct": true, "wrong": null, "note": "확인 못 함: 모든 제출서류는 공고일 이후 발급(주어진 쪽 그림에 없음)"}
+{"id": "tbl-13", "code": "89702700", "by": "채점자2", "correct": true, "wrong": null, "note": "확인 못 함: 모든 제출서류는 공고일 이후 발급분에 한한다는 말"}
+{"id": "tbl-13", "code": "a4bceb8f", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-13", "code": "a4bceb8f", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-14", "code": "01e2fd81", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-14", "code": "01e2fd81", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-14", "code": "7ba6c9c9", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-14", "code": "7ba6c9c9", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-14", "code": "ffdd4a8e", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-14", "code": "ffdd4a8e", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-15", "code": "ab8794be", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-15", "code": "ab8794be", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-15", "code": "c8c16db1", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-15", "code": "c8c16db1", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-16", "code": "57013def", "by": "채점자1", "correct": false, "wrong": "모자람", "note": "기본 소득기준의 120%라고만 하고 고령자 기본 비율은 근거에 없다고 해, 적용 소득기준이 몇 %인지 확정하지 못함. 망설임"}
+{"id": "tbl-16", "code": "57013def", "by": "채점자2", "correct": false, "wrong": "모자람", "note": "망설임: 120%라는 수는 있으나 '기본 소득기준의 120%'라 하고 그 기본 비율은 근거에 없다고 하여 적용 기준을 정하지 못함(원문 표에 120%로 나옴)"}
+{"id": "tbl-16", "code": "605db1b8", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-16", "code": "605db1b8", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-16", "code": "6688ed46", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-16", "code": "6688ed46", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-17", "code": "0cf9e685", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-17", "code": "0cf9e685", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-17", "code": "19572110", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-17", "code": "19572110", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-17", "code": "f57cfd57", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-17", "code": "f57cfd57", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-18", "code": "21f8dbd1", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-18", "code": "21f8dbd1", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-18", "code": "49e5a241", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-18", "code": "49e5a241", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-18", "code": "773d26e5", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-18", "code": "773d26e5", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-19", "code": "83fafa31", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-19", "code": "83fafa31", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-19", "code": "fb13ab34", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-19", "code": "fb13ab34", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-20", "code": "6ffffd4e", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-20", "code": "6ffffd4e", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-20", "code": "d80512be", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-20", "code": "d80512be", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-20", "code": "ec7ab0aa", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-20", "code": "ec7ab0aa", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-21", "code": "0336e617", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-21", "code": "0336e617", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-21", "code": "1d6e4624", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-21", "code": "1d6e4624", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-21", "code": "40575971", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-21", "code": "40575971", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-22", "code": "3ca55901", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-22", "code": "3ca55901", "by": "채점자2", "correct": true, "wrong": null, "note": "'주택소유 여부 등'은 자격검증의 예를 든 말로 보아 원문과 어긋나지 않음"}
+{"id": "tbl-22", "code": "6f13b36a", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-22", "code": "6f13b36a", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-22", "code": "c6d4df55", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "세대구성원 포함 여부를 못 찾고 자격검증 예외도 말하지 않음"}
+{"id": "tbl-22", "code": "c6d4df55", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "태아가 세대구성원에 드는지 확인되지 않는다고 하고 자격검증은 일반 절차만 적음"}
+{"id": "tbl-23", "code": "3b3b85c1", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-23", "code": "3b3b85c1", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-23", "code": "3c09dea8", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-23", "code": "3c09dea8", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-23", "code": "b2e8e066", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-23", "code": "b2e8e066", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-24", "code": "42224efd", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-24", "code": "42224efd", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-24", "code": "902a43aa", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-24", "code": "902a43aa", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-24", "code": "d2461fee", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-24", "code": "d2461fee", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-25", "code": "04b10ed4", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-25", "code": "04b10ed4", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-25", "code": "128f6631", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-25", "code": "128f6631", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-25", "code": "cf17d478", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-25", "code": "cf17d478", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-26", "code": "824d2777", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-26", "code": "824d2777", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-26", "code": "dbdf5c7f", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-26", "code": "dbdf5c7f", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-27", "code": "29dd0c7a", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-27", "code": "29dd0c7a", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-27", "code": "2c4009b9", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-27", "code": "2c4009b9", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-27", "code": "c1f4f280", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-27", "code": "c1f4f280", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-28", "code": "95546d8f", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "세대구성원 표에 태아가 없다고 함"}
+{"id": "tbl-28", "code": "95546d8f", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "세대구성원 표에 태아가 없다고 했으나 28-03에 있음"}
+{"id": "tbl-28", "code": "9e697e8a", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "세대구성원 표에 태아가 없다고 함"}
+{"id": "tbl-28", "code": "9e697e8a", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "세대구성원 표에 태아가 없다고 했으나 28-03에 있음"}
+{"id": "tbl-28", "code": "ba9e9b3b", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-28", "code": "ba9e9b3b", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-29", "code": "156ed30e", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-29", "code": "156ed30e", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-29", "code": "95ff7edb", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-29", "code": "95ff7edb", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-30", "code": "1f830730", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-30", "code": "1f830730", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-30", "code": "66a2ee79", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-30", "code": "66a2ee79", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-30", "code": "9f47d5c1", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-30", "code": "9f47d5c1", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-31", "code": "2ca723a6", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-31", "code": "2ca723a6", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-31", "code": "62781b29", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-31", "code": "62781b29", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-31", "code": "9f4b40fb", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-31", "code": "9f4b40fb", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-32", "code": "197a02c0", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-32", "code": "197a02c0", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-32", "code": "1ec65d34", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-32", "code": "1ec65d34", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-32", "code": "21b5c6c2", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-32", "code": "21b5c6c2", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-33", "code": "01773f88", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": "30~40%라고만 하고 수급자 비율은 없다고 함"}
+{"id": "tbl-33", "code": "01773f88", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "30~40%라고만 하고 수급자·차상위 비율은 없다고 함"}
+{"id": "tbl-33", "code": "2b429b3e", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-33", "code": "2b429b3e", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-33", "code": "d06bc564", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-33", "code": "d06bc564", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-34", "code": "a146ab6a", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-34", "code": "a146ab6a", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-34", "code": "ac6e5019", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-34", "code": "ac6e5019", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-34", "code": "ae6c39d5", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-34", "code": "ae6c39d5", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-35", "code": "12a410fa", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-35", "code": "12a410fa", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-35", "code": "8993d908", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-35", "code": "8993d908", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-35", "code": "fd1f973b", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-35", "code": "fd1f973b", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-36", "code": "16d7b680", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-36", "code": "16d7b680", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-36", "code": "36286f1b", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-36", "code": "36286f1b", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-36", "code": "5ca1496f", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-36", "code": "5ca1496f", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-37", "code": "045e0f97", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-37", "code": "045e0f97", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-37", "code": "6941880c", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-37", "code": "6941880c", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-37", "code": "bf1a29de", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-37", "code": "bf1a29de", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-38", "code": "4395b2c6", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-38", "code": "4395b2c6", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-38", "code": "705bf0b9", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-38", "code": "705bf0b9", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-38", "code": "81d6caec", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-38", "code": "81d6caec", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-39", "code": "2f680d5d", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-39", "code": "2f680d5d", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-39", "code": "4e27a03c", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-39", "code": "4e27a03c", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-39", "code": "e5de4ca5", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-39", "code": "e5de4ca5", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-40", "code": "18bb4494", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-40", "code": "18bb4494", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-40", "code": "2b23d007", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-40", "code": "2b23d007", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-40", "code": "862a2cf5", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-40", "code": "862a2cf5", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-41", "code": "41279251", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-41", "code": "41279251", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-41", "code": "53043fdb", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-41", "code": "53043fdb", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-41", "code": "9e4bee04", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-41", "code": "9e4bee04", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-42", "code": "5ff564ea", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-42", "code": "5ff564ea", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-42", "code": "9b983622", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-42", "code": "9b983622", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-42", "code": "ea049c01", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-42", "code": "ea049c01", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-43", "code": "26ecc5f0", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-43", "code": "26ecc5f0", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-43", "code": "554ddfc9", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-43", "code": "554ddfc9", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-44", "code": "0b1d391d", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-44", "code": "0b1d391d", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-44", "code": "11803b71", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-44", "code": "11803b71", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-45", "code": "1f6c3011", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-45", "code": "1f6c3011", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-45", "code": "966ed455", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-45", "code": "966ed455", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": "표가 있다고만 하고 업체 이름을 말하지 못함"}
+{"id": "tbl-45", "code": "e50c988c", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-45", "code": "e50c988c", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-46", "code": "a631af09", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-46", "code": "a631af09", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-46", "code": "b6936882", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-46", "code": "b6936882", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-47", "code": "0a1ab8a3", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-47", "code": "0a1ab8a3", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-47", "code": "9c99d50c", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-47", "code": "9c99d50c", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-47", "code": "e22c3775", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-47", "code": "e22c3775", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-48", "code": "77c8e935", "by": "채점자1", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-48", "code": "77c8e935", "by": "채점자2", "correct": false, "wrong": "못 찾음", "note": ""}
+{"id": "tbl-48", "code": "8a393e1b", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-48", "code": "8a393e1b", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-48", "code": "d8257ff9", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-48", "code": "d8257ff9", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-49", "code": "3582a66d", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-49", "code": "3582a66d", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-49", "code": "5f9d729b", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-49", "code": "5f9d729b", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-50", "code": "692a88b2", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-50", "code": "692a88b2", "by": "채점자2", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-50", "code": "7f9f8014", "by": "채점자1", "correct": true, "wrong": null, "note": ""}
+{"id": "tbl-50", "code": "7f9f8014", "by": "채점자2", "correct": true, "wrong": null, "note": ""}

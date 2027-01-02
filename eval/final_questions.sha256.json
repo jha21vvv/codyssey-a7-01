@@ -1,0 +1,18 @@
+{
+  "branch": "kjs83036_plan_final",
+  "note": "봉인한 최종 문항이다. 최종 평가의 코드를 고정하기 전에는 그 가지를 열지 않는다. 내용은 여기에 적지 않는다.",
+  "verify": "git show kjs83036_plan_final:eval/final_questions.jsonl | sha256sum",
+  "checked_by": "AI(사람 확인 전)",
+  "checked_on": "2027-01-01",
+  "files": {
+    "eval/final_questions.jsonl": {
+      "sha256": "13ded7863b7d7016ddde9dc2c81716059d8551eeb6c0347aaf3ec64b6d402d32",
+      "questions": 50
+    },
+    "eval/final_dialogues.jsonl": {
+      "sha256": "ed3514e24b060c9a36644ff29612a191da898968558cb248f5960dc3b74d124e",
+      "dialogues": 5,
+      "turns": 24
+    }
+  }
+}

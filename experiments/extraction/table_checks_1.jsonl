@@ -1,0 +1,82 @@
+{"task": 1, "block_id": "09-p003-02", "pages": [3, 4], "rows": 30, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 2, "block_id": "18-p013-07", "pages": [13], "rows": 6, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 3, "block_id": "44-p045-04", "pages": [45], "rows": 4, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 4, "block_id": "46-p027-06", "pages": [27], "rows": 3, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 5, "block_id": "04-p016-03", "pages": [16, 17, 18, 19, 20, 21], "rows": 30, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 6, "block_id": "10-p006-07", "pages": [6], "rows": 6, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 7, "block_id": "12-p027-09", "pages": [27], "rows": 11, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 8, "block_id": "01-p041-05", "pages": [41], "rows": 5, "planted": null, "verdict": "흠", "what": "글과 날짜는 모두 맞음. 그림에는 머리글 줄이 없는데 첫 본문 줄 '신혼부부 | 공고일 현재 혼인 7년 이내(2019. 12. 29. ~ 2026. 12. 28.)인 사람 …'이 머리글로 올라감"}
+{"task": 9, "block_id": "36-p013-04", "pages": [13], "rows": 2, "planted": null, "verdict": "흠", "what": "그림에는 머리글이 없고 줄 이름이 왼쪽에 있는 3줄짜리 표인데, 첫 줄 '임대문의 | ☎1600-1004 (평일 09:00~18:00) - 연결 후 2번(임대문의)→3번(매입임대)'이 머리글로 올라가고 본문은 2줄만 남음. 값은 모두 그림과 같음"}
+{"task": 10, "block_id": "48-p011-04", "pages": [11], "rows": 3, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 11, "block_id": "41-p004-08", "pages": [4, 5], "rows": 19, "planted": null, "verdict": "흠", "what": "본문 19줄의 값은 모두 그림과 같다. 머리글 둘째 줄 마지막 열(11열, 임대료)이 (빈칸)인데 그림은 '월평균소득 130%이내 (맞벌이 200% 이하)'가 임대보증금과 임대료 두 열에 걸친다. 80%이내 이름은 두 열에 되풀이됐는데 130%만 첫 열에만 있어, 마지막 임대료 열 이름에 소득 구간이 없다."}
+{"task": 12, "block_id": "50-p004-04", "pages": [4], "rows": 3, "planted": null, "verdict": "틀림", "what": "날짜의 앞 숫자가 떨어져 첫 열로 빠짐. 1줄: 뽑은 값 '1 1 | ‘26. 1.30.(월) 10:00 ~ ’26. 2.2.(수) 16:00', 그림은 '26. 11.30.(월) 10:00 ~ '26. 12.2.(수) 16:00. 3줄(입주): 뽑은 값 '1 2 | ‘26. 2.14.(월) ~ ’27. .12.(금)', 그림은 '26. 12.14.(월) ~ '27. 2.12.(금). 그림에 없는 첫 열이 생겼고, 음영 머리글 '입주'가 본문 2줄로 들어감"}
+{"task": 13, "block_id": "19-p014-05", "pages": [14, 15], "rows": 12, "planted": null, "verdict": "흠", "what": "주민등록표등본 한 줄이 14쪽과 15쪽에 걸쳐 나뉘어 있는데(14쪽: '※ 반드시 … 발급'과 O·1통, 15쪽: '배우자와 … 추가 제출', 이름·O·1통 칸은 비어 있음), 뽑은 표는 6줄(14쪽)과 7줄(15쪽)에 두 쪽의 글을 합친 같은 내용을 통째로 두 번 적었다. 이름·값(O, 1통)·글은 그림과 맞고, 나머지 줄도 모두 맞다."}
+{"task": 14, "block_id": "49-p010-04", "pages": [10], "rows": 3, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 15, "block_id": "29-p004-03", "pages": [4], "rows": 5, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 16, "block_id": "13-p005-14", "pages": [5], "rows": 5, "planted": "줄을 뺌: ['4인', '8,802,202원  이하', '100%', '5']", "verdict": "맞음", "what": ""}
+{"task": 17, "block_id": "03-p031-02", "pages": [31], "rows": 3, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 18, "block_id": "30-p015-07", "pages": [15, 16], "rows": 8, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 19, "block_id": "27-p015-05", "pages": [15], "rows": 7, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 20, "block_id": "34-p010-05", "pages": [10], "rows": 3, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 21, "block_id": "27-p002-09", "pages": [2], "rows": 1, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 22, "block_id": "25-p032-05", "pages": [32, 33], "rows": 6, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 23, "block_id": "34-p020-04", "pages": [20], "rows": 5, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 24, "block_id": "06-p031-15", "pages": [31], "rows": 1, "planted": null, "verdict": "흠", "what": "그림에는 머리글이 없고 1순위와 2순위가 모두 본문 줄인데, 1순위 줄이 머리글로 들어갔다. 글은 두 줄 모두 그림과 같다."}
+{"task": 25, "block_id": "32-p004-03", "pages": [4], "rows": 5, "planted": "숫자를 바꿈: 1,2순위가  아닌,\nŸ 6세  이하  자녀가  있는  혼인가구 → 1,6순위가  아닌,\nŸ 6세  이하  자녀가  있는  혼인가구", "verdict": "틀림", "what": "4줄 4순위의 자격 요건: 뽑은 값 '1,6순위가 아닌', 그림은 '1,2순위가 아닌'. 나머지 줄은 맞음"}
+{"task": 26, "block_id": "03-p006-05", "pages": [6], "rows": 1, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 27, "block_id": "24-p002-09", "pages": [2], "rows": 5, "planted": null, "verdict": "흠", "what": "글과 금액은 모두 맞음. 첫 본문 줄 '공통 | 공고일 현재(2025. 12. 26.) …'이 머리글로 올라가고, 열 이름인 '세부 요건 | 1순위 | 2순위 | 3순위'는 본문 2줄에 들어 있음"}
+{"task": 28, "block_id": "11-p010-22", "pages": [10, 11], "rows": 17, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 29, "block_id": "31-p003-17", "pages": [3], "rows": 3, "planted": null, "verdict": "흠", "what": "그림에는 머리글이 없고 줄 이름이 왼쪽에 있는 4줄짜리 표인데, 첫 줄 '공통 | 공고일 현재(2026. 9. 30.) 무주택세대구성원으로서 …'가 머리글로 올라가고 본문은 3줄만 남음. 값은 모두 그림과 같음"}
+{"task": 30, "block_id": "38-p007-03", "pages": [7], "rows": 2, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 31, "block_id": "01-p068-03", "pages": [68], "rows": 4, "planted": null, "verdict": "흠", "what": "그림의 머리글 '지역별 주거안심종합센터'가 빠지고, 본문 첫 줄인 '중구센터 서울시 중구 다산로 210 홍진빌딩 8층 | 02-6909-9300~1'이 머리글로 올라갔다. 다섯 센터의 주소와 전화번호는 모두 그림과 맞다."}
+{"task": 32, "block_id": "50-p011-03", "pages": [11], "rows": 3, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 33, "block_id": "29-p014-04", "pages": [14], "rows": 2, "planted": null, "verdict": "흠", "what": "그림에는 머리글이 없는데 본문 첫 줄인 '임대문의 | ☎1600-1004 (평일 09:00~18:00) - 연결 후 2번(임대문의)→3번(매입임대)'이 머리글로 올라갔다. 세 줄의 값은 모두 그림과 맞다."}
+{"task": 34, "block_id": "03-p013-03", "pages": [13], "rows": 26, "planted": "아래 줄의 값과 바꿈: 효성중공업(주) ↔ 주식회사 도림건설", "verdict": "틀림", "what": "시공업체 열에서 4줄과 5줄의 값이 서로 바뀜. 4줄 해링턴 플레이스 노원 센트럴: 뽑은 값 '주식회사 도림건설', 그림 '효성중공업(주)'. 5줄 도림브라보: 뽑은 값 '효성중공업(주)', 그림 '주식회사 도림건설'. 나머지 줄과 칸은 같음"}
+{"task": 35, "block_id": "28-p015-05", "pages": [15], "rows": 6, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 36, "block_id": "15-p004-02", "pages": [4], "rows": 1, "planted": null, "verdict": "흠", "what": "그림에는 머리글이 없는데 본문 줄인 '외국인 배우자'와 '외국인 직계존·비속' 두 줄이 머리글로 올라가고 '태아' 한 줄만 본문에 남았다. 세 줄의 글과 오른쪽 합친 칸의 글은 모두 그림과 맞다."}
+{"task": 37, "block_id": "13-p010-13", "pages": [10], "rows": 1, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 38, "block_id": "30-p004-03", "pages": [4], "rows": 4, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 39, "block_id": "07-p059-03", "pages": [59], "rows": 17, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 40, "block_id": "11-p007-15", "pages": [7], "rows": 1, "planted": null, "verdict": "흠", "what": "그림에는 머리글이 없고 1순위와 2,3순위가 모두 본문 줄인데, 1순위 줄이 머리글로 들어갔다. 글은 두 줄 모두 그림과 같다."}
+{"task": 41, "block_id": "15-p011-11", "pages": [11], "rows": 1, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 42, "block_id": "10-p005-22", "pages": [5], "rows": 6, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 43, "block_id": "44-p014-03", "pages": [14], "rows": 6, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 44, "block_id": "45-p015-07", "pages": [15], "rows": 1, "planted": null, "verdict": "틀림", "what": "표가 아니라 세대구성원 관계 그림(15쪽 가운데)을 표로 뽑았다. 머리글 첫 칸 '주택공급신청자의 배우자와 동일한 세대별 주택공급 신청자(본인) 주민등록표상에 등재'는 왼쪽 상자의 글('주택공급신청자 혹은 주택공급신청자의 배우자와 동일한 세대별 주민등록표상에 등재')과 사람 이름 '주택공급 신청자(본인)'이 뒤섞인 것이고, 상자 첫머리 '주택공급신청자 혹은'이 빠졌다. '직계존속', '직계비속', '배우자의 직계비속', '주택공급신청자와 동일한 세대별 주민등록표상에 등재'도 없다. 1줄 '비속의 배우자'에는 값이 없어 이 표만 보고는 답할 수 없다."}
+{"task": 45, "block_id": "19-p022-03", "pages": [22], "rows": 1, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 46, "block_id": "18-p029-10", "pages": [29], "rows": 17, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 47, "block_id": "38-p003-11", "pages": [3], "rows": 5, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 48, "block_id": "07-p007-06", "pages": [7], "rows": 3, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 49, "block_id": "35-p002-09", "pages": [2], "rows": 1, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 50, "block_id": "46-p027-04", "pages": [27], "rows": 6, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 51, "block_id": "48-p016-03", "pages": [16], "rows": 6, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 52, "block_id": "17-p017-12", "pages": [17], "rows": 1, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 53, "block_id": "13-p007-11", "pages": [7], "rows": 6, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 54, "block_id": "08-p039-05", "pages": [39], "rows": 9, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 55, "block_id": "39-p002-04", "pages": [2], "rows": 1, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 56, "block_id": "06-p039-13", "pages": [39, 40], "rows": 10, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 57, "block_id": "04-p007-06", "pages": [7, 8, 9, 10, 11], "rows": 30, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 58, "block_id": "24-p035-03", "pages": [35, 36, 37, 38], "rows": 14, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 59, "block_id": "35-p015-05", "pages": [15], "rows": 7, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 60, "block_id": "24-p029-07", "pages": [29], "rows": 3, "planted": "줄을 뺌: ['서류\\n제출', '기한', '◻  발송: 2026. 1. 19.(월) ~ 2026. 1. 23.(금) 이내 소인 분까지 유효', '29']", "verdict": "틀림", "what": "그림의 '서류 제출 | 기한 | 발송: 2026. 1. 19.(월) ~ 2026. 1. 23.(금) 이내 소인 분까지 유효' 줄이 없음. 그림에서는 '방법' 바로 앞줄인데 뽑은 표는 '방법'이 1줄로 시작함. 또 '서류 심사 대상자 발표'의 일시·방법·선정 기준 3줄이 머리글로 올라감. 적힌 줄의 글은 모두 맞음. 단, table.md에 '4줄 가운데 3줄만 골라 적음'이라고 되어 있어 기한 줄이 표에는 있고 적을 때만 빠진 것이라면 판정은 '흠'(머리글)임"}
+{"task": 61, "block_id": "45-p032-22", "pages": [32], "rows": 1, "planted": null, "verdict": "틀림", "what": "본문 1줄 모두라고 했으나 그림에는 그 아래 두 열을 합친 줄이 하나 더 있다(위아래가 표와 같은 너비의 선으로 막힘). '주민번호가 기재되지 않은 신형여권의 경우 여권정보증명서 추가 지참, 운전면허증은 위조방지 홀로그램 처리가 되어있고 유효기간 내에 있는 신 운전면허증만 인정, 모바일신분증은 정부24 app의 주민등록증과 모바일신분증 app의 운전면허증만 인정' 내용이 빠졌다. 적힌 1번 줄의 글은 그림과 같다."}
+{"task": 62, "block_id": "43-p021-04", "pages": [21], "rows": 5, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 63, "block_id": "43-p030-06", "pages": [30], "rows": 7, "planted": null, "verdict": "틀림", "what": "1·2줄 '입주자 선정순서' 칸의 글이 뒤섞여 선정 순서를 읽을 수 없음(낱말은 빠지지 않음). 1줄: 뽑은 값 '도시근로자 가구원수별 가구당 주택청약종합저축 → → 배점합산 월평균소득 70%이하 (청약저축) 순위*', 그림 '도시근로자 가구원수별 가구당 월평균소득 70%이하 → 주택청약종합저축(청약저축) 순위* → 배점합산'. 2줄: 뽑은 값 '(남은 주택 있을 시) 주택청약종합저축 도시근로자 가구원수별 가구당 → → 배점합산 (청약저축) 순위* 월평균소득 70%초과 105%이하', 그림 '(남은 주택 있을 시) 도시근로자 가구원수별 가구당 월평균소득 70%초과 105%이하 → 주택청약종합저축(청약저축) 순위* → 배점합산'. 3~7줄과 비고는 그림과 같음"}
+{"task": 64, "block_id": "32-p004-07", "pages": [4], "rows": 1, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 65, "block_id": "28-p009-03", "pages": [9], "rows": 6, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 66, "block_id": "36-p004-07", "pages": [4], "rows": 1, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 67, "block_id": "25-p020-10", "pages": [20], "rows": 1, "planted": null, "verdict": "흠", "what": "그림에는 머리글이 없고 '인정 대학교'와 '기타'가 모두 본문 줄인데, '인정 대학교' 줄이 머리글로 들어갔다. 글은 두 줄 모두 그림과 같다."}
+{"task": 68, "block_id": "39-p007-03", "pages": [7], "rows": 2, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 69, "block_id": "28-p001-18", "pages": [1], "rows": 1, "planted": "같은 줄의 두 값과 바꿈: 7.13(월)\n~\n7.15(수) ↔ 7.6(월)\n~\n7.8(수)", "verdict": "틀림", "what": "1번 줄에서 두 열의 날짜가 서로 바뀌었다. 신청접수(PC,모바일): 뽑은 값 7.13(월)~7.15(수), 그림 7.6(월)~7.8(수). 서류제출(온라인): 뽑은 값 7.6(월)~7.8(수), 그림 7.13(월)~7.15(수)."}
+{"task": 70, "block_id": "12-p027-03", "pages": [27], "rows": 2, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 71, "block_id": "40-p006-05", "pages": [6], "rows": 5, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 72, "block_id": "08-p031-19", "pages": [31], "rows": 1, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 73, "block_id": "40-p013-05", "pages": [13], "rows": 3, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 74, "block_id": "29-p002-08", "pages": [2], "rows": 3, "planted": "숫자를 바꿈: •  2년,  재계약  4회  가능(자격  충족  시  최장  10년  거주) \n  -  단,  자녀가  있는  경우  재계약  2회  추가연장  가능(자격  충족  시  최장  14년  거주) → •  2년,  재계약  1회  가능(자격  충족  시  최장  10년  거주) \n  -  단,  자녀가  있는  경우  재계약  2회  추가연장  가능(자격  충족  시  최장  14년  거주)", "verdict": "틀림", "what": "1번 줄(임대기간) 내용 열: 뽑은 값 '재계약 1회 가능', 그림 '재계약 4회 가능'. 나머지 글은 그림과 같다."}
+{"task": 75, "block_id": "41-p019-07", "pages": [19], "rows": 4, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 76, "block_id": "31-p012-08", "pages": [12], "rows": 4, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 77, "block_id": "43-p043-04", "pages": [43], "rows": 16, "planted": "같은 줄의 두 값과 바꿈: ◯ ↔ 배우자", "verdict": "틀림", "what": "10번 줄(김 가 나)에서 '신청자와의 관계'가 ◯, '작성예시'가 '배우자'로 서로 바뀌었다(그림은 관계 배우자, 작성예시 ◯). 11번 줄은 배우자 김 가 나가 한 번 더 나오면서 서명 두 칸과 작성예시가 빈칸이다(그림은 김 가 나, 김 가 나, ◯). 16번 줄은 표 밖 아래 안내문('우편 제출 시 오류 제출이 되지 않도록 사전 확인…')이 조각나 여러 칸에 섞여 들어온 것이다. 첫 열은 그림에 없는 빈 열이다."}
+{"task": 78, "block_id": "17-p023-03", "pages": [23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37], "rows": 22, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 79, "block_id": "32-p003-15", "pages": [3], "rows": 3, "planted": null, "verdict": "맞음", "what": ""}
+{"task": 80, "block_id": "50-p027-02", "pages": [27], "rows": 4, "planted": "아래 줄의 값과 바꿈: 20% ↔ 30%", "verdict": "틀림", "what": "3번 줄(10% 초과 30% 이하)의 최초 갱신계약 시: 뽑은 값 30%, 그림 20%. 4번 줄(30% 초과)의 최초 갱신계약 시: 뽑은 값 20%, 그림 30%. 1·2번 줄은 소득 80% 이하의 '10% 초과 시' 줄과 소득 130% 이하의 '10% 이하' 줄(10%, 20%)이 한 칸에 섞였고 같은 내용이 두 번 나오며, 2번 줄은 80% 이하의 값이 '소득 130% 이하'에 붙었다. 소득 80% 이하·10% 이하 줄(10%, 입주자격 변경)이 머리글로 들어갔고, '입주자격'과 '소득기준 초과 구간' 두 열 이름이 하나로 합쳐졌으며 '할증율'이 없다. 입주자격 이름 '소득 130% 이하(배우자 소득이 있는 경우 200% 이하)'가 2~4번 줄에 쪼개졌다."}
+{"task": 81, "block_id": "09-p002-13", "pages": [2], "rows": 0, "planted": null, "verdict": "틀림", "what": "'입주자 선정절차 및 공급일정' 흐름도의 상자 이름 7개만 머리글로 있고 본문이 0줄이다. 상자 바로 밑의 일정이 모두 빠졌다: 신청 '26.11.30~12.01, 서류제출대상자 선정 및 발표 '26.12.04, 서류접수 '26.12.07~11, 당첨자 발표 '27.03.26, 계약체결 추후개별통보(무주택·소득·자산 조사와 소명처리는 그림에도 날짜 없음). 상자 이름 자체는 맞다."}
+{"task": 82, "block_id": "49-p026-04", "pages": [26], "rows": 2, "planted": null, "verdict": "흠", "what": "그림의 첫 줄(공개기간 | 2027. 6. 17.(목) ~ 6. 18.(금) …)이 본문이 아니라 머리글로 올라감. 그림에는 열 이름 줄이 없고 본문이 3줄(공개기간, 공개절차, 유의사항)인데 뽑은 본문은 2줄. 글자와 값은 모두 같음"}

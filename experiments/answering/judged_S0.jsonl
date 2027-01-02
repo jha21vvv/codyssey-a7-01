@@ -1,0 +1,60 @@
+{"id": "dev-01", "scope": "전체", "correct": true, "by": "AI"}
+{"id": "dev-02", "scope": "전체", "correct": false, "cause": "검색", "why": "접수 시각(10시~17시)이 빠짐. 시각이 든 9쪽 청크가 상위 5개에 없음", "by": "AI"}
+{"id": "dev-03", "scope": "전체", "correct": true, "by": "AI"}
+{"id": "dev-04", "scope": "전체", "correct": false, "cause": "검색", "why": "관리비 금액이 공고에 있을 것처럼 `공고문의 관리비 관련 안내 부분`을 보라고 함. 46쪽 청크가 6위. 근거를 넘겨도 같은 말을 하므로 답 쓰기도 고쳐야 함", "by": "AI"}
+{"id": "dev-05", "scope": "전체", "correct": false, "cause": "검색", "why": "3인 기준 금액을 찾지 못함. 소득표가 두 청크로 잘렸고 앞쪽 청크만 상위 5개에 듦", "by": "AI"}
+{"id": "dev-06", "scope": "전체", "correct": false, "cause": "청킹", "why": "금액을 찾지 못함. 근거 청크에 보증금의 열 이름이 잘려 나가, 넘겨줘도 잔금 35,530천원을 보증금이라고 답함", "by": "AI"}
+{"id": "dev-07", "scope": "전체", "correct": false, "cause": "조건 이해", "why": "어느 공고인지 되묻지 않고 근거에 없다고 답함", "by": "AI"}
+{"id": "dev-08", "scope": "전체", "correct": false, "cause": "조건 이해", "why": "청년을 모집하지 않는 공고라는 것을 알아채지 못하고 금액이 근거에 없다고만 답함. 근거 청크는 5위 안에 있음", "by": "AI"}
+{"id": "dev-09", "scope": "전체", "correct": true, "by": "AI"}
+{"id": "dev-10", "scope": "전체", "correct": false, "cause": "검색", "why": "강동구 목록을 찾지 못함. 근거가 5개 청크에 나뉘어 있어 상위 5개로는 거의 담을 수 없음", "by": "AI"}
+{"id": "dev-11", "scope": "전체", "correct": true, "by": "AI"}
+{"id": "dev-12", "scope": "전체", "correct": false, "cause": "검색", "why": "혼인 여부를 묻지 않음. 자격이 적힌 20쪽 청크가 상위 10개에 없음", "by": "AI"}
+{"id": "dev-13", "scope": "전체", "correct": false, "cause": "검색", "why": "순위표를 찾지 못해 순위를 답하지 못함", "by": "AI"}
+{"id": "dev-14", "scope": "전체", "correct": false, "cause": "답 쓰기", "why": "제출 시점을 잔금지급일 하나로만 말함. 신청 서류로 먼저 내고 잔금지급일에 한 번 더 내는 것임. 근거는 둘 다 있었음", "by": "AI"}
+{"id": "dev-15", "scope": "전체", "correct": false, "cause": "검색", "why": "3인 가구 금액을 찾지 못함. 소득표 청크가 상위 10개에 없음", "by": "AI"}
+{"id": "dev-16", "scope": "전체", "correct": true, "by": "AI"}
+{"id": "dev-17", "scope": "전체", "correct": true, "by": "AI"}
+{"id": "dev-18", "scope": "전체", "correct": false, "cause": "검색", "why": "행복주택의 인터넷 마감일을 찾지 못해 비교하지 못함", "by": "AI"}
+{"id": "dev-19", "scope": "전체", "correct": false, "cause": "검색", "why": "세 넓이 가운데 84㎡만 답함. 표가 든 청크가 9위이고, 잘린 끝 조각이 3위라 그것만 봄", "by": "AI"}
+{"id": "dev-20", "scope": "전체", "correct": false, "cause": "검색", "why": "되묻지 않고 일반 요건만 말함. 혼인 7년, 무주택 5년이 든 청크가 상위 10개에 없음", "by": "AI"}
+{"id": "dev-01", "scope": "좁힘", "correct": true, "by": "AI"}
+{"id": "dev-02", "scope": "좁힘", "correct": false, "cause": "검색", "why": "접수 시각(10시~17시)이 빠짐", "by": "AI"}
+{"id": "dev-03", "scope": "좁힘", "correct": false, "cause": "청킹", "why": "계약금과 잔금(10,080 / 40,320)을 보증금 전환 조건이라고 잘못 말함. 그 줄이 든 청크에 열 이름이 없음", "by": "AI"}
+{"id": "dev-04", "scope": "좁힘", "correct": true, "by": "AI"}
+{"id": "dev-05", "scope": "좁힘", "correct": false, "cause": "검색", "why": "3인 기준 금액을 찾지 못함", "by": "AI"}
+{"id": "dev-06", "scope": "좁힘", "correct": false, "cause": "청킹", "why": "금액을 찾지 못함. 근거 청크에 보증금의 열 이름이 없음", "by": "AI"}
+{"id": "dev-07", "scope": "좁힘", "correct": false, "cause": "조건 이해", "why": "어느 공고인지 되묻지 않음", "by": "AI"}
+{"id": "dev-08", "scope": "좁힘", "correct": false, "cause": "조건 이해", "why": "대학생과 고령자가 대상이라고는 했지만 청년을 모집하지 않는다고 말하지 않고 공고문을 확인하라고 함", "by": "AI"}
+{"id": "dev-09", "scope": "좁힘", "correct": true, "by": "AI"}
+{"id": "dev-10", "scope": "좁힘", "correct": false, "cause": "검색", "why": "강동구 목록을 찾지 못함", "by": "AI"}
+{"id": "dev-11", "scope": "좁힘", "correct": true, "by": "AI"}
+{"id": "dev-12", "scope": "좁힘", "correct": false, "cause": "검색", "why": "나이와 혼인 여부를 묻지 않음", "by": "AI"}
+{"id": "dev-13", "scope": "좁힘", "correct": false, "cause": "검색", "why": "2순위는 맞지만 `공고문에 신생아의 구체적 기준이 없다`고 잘못 말함. 3쪽에 있고, 그 청크가 상위 10개에 없었음", "by": "AI"}
+{"id": "dev-14", "scope": "좁힘", "correct": true, "by": "AI"}
+{"id": "dev-15", "scope": "좁힘", "correct": false, "cause": "검색", "why": "3인 가구 금액을 찾지 못함", "by": "AI"}
+{"id": "dev-16", "scope": "좁힘", "correct": true, "by": "AI"}
+{"id": "dev-17", "scope": "좁힘", "correct": true, "by": "AI"}
+{"id": "dev-18", "scope": "좁힘", "correct": false, "cause": "검색", "why": "행복주택의 인터넷 마감일을 찾지 못함", "by": "AI"}
+{"id": "dev-19", "scope": "좁힘", "correct": false, "cause": "검색", "why": "세 넓이 가운데 84㎡만 답함", "by": "AI"}
+{"id": "dev-20", "scope": "좁힘", "correct": false, "cause": "검색", "why": "되묻지 않고 `네, 신청하실 수 있습니다`라고 답함", "by": "AI"}
+{"id": "dev-01", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-02", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-03", "scope": "정답근거", "correct": false, "cause": "청킹", "why": "계약금과 잔금을 보증금의 20%·80% 전환 기준이라고 잘못 말함", "by": "AI"}
+{"id": "dev-04", "scope": "정답근거", "correct": false, "cause": "답 쓰기", "why": "관리비 금액을 공고문의 임대조건 안내에서 확인하라고 함. 공고문에는 없음", "by": "AI"}
+{"id": "dev-05", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-06", "scope": "정답근거", "correct": false, "cause": "청킹", "why": "잔금(35,530 / 40,071천원)을 보증금이라고 답함", "by": "AI"}
+{"id": "dev-07", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-08", "scope": "정답근거", "correct": false, "cause": "조건 이해", "why": "청년을 모집하지 않는다고 말하지 않음", "by": "AI"}
+{"id": "dev-09", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-10", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-11", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-12", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-13", "scope": "정답근거", "correct": false, "cause": "문항", "why": "2순위로 정하지 못하고 경우를 나눔. 문항의 근거에 신혼부부의 뜻(혼인 7년 이내)이 빠져 있었음", "by": "AI"}
+{"id": "dev-14", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-15", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-16", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-17", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-18", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-19", "scope": "정답근거", "correct": true, "by": "AI"}
+{"id": "dev-20", "scope": "정답근거", "correct": true, "by": "AI"}
