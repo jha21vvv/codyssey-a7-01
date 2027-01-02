@@ -1,6 +1,6 @@
 # 설계 (kjs83036)
 
-이 구현의 목표 수치와 구조다. 고른 까닭은 [DECISIONS](DECISIONS.md), 설치와 실행은 [README](../../README.md)에 있다.
+이 구현의 목표 수치와 구조다. 고른 까닭은 [DECISIONS](DECISIONS.md), 설치와 실행은 [README](README.md)에 있다.
 
 ## 목표 수치
 
