@@ -19,7 +19,7 @@ python -m notice_rag.web --env-file 저장소_밖의_설정_파일              
 python -m notice_rag.web --as-of 2027-01-01 --port 8100 --env-file …       # 기준일과 포트를 정할 때
 python -m notice_rag.mcp_server --env-file …                              # MCP. 사람이 직접 켜지 않고 에이전트가 켠다
 python -m unittest tests.test_service tests.test_mcp_server tests.test_web
-python experiments/agent/run.py 이름 저장소_밖의_빈_폴더 [ag-01 …]            # 대화를 다시 할 때. API 토큰과 Claude 사용 한도를 쓴다
+python experiments/agent/run.py 이름 저장소_밖의_빈_폴더 [ag-01 …]            # 대화를 다시 할 때. API 토큰을 쓰고, Claude Code 로그인이 필요하다
 python experiments/agent/count.py runs/first.jsonl                         # 기록을 센다. LLM을 부르지 않는다
 python experiments/agent/leak.py                                           # (1분쯤) 떼어 둔 공고가 드러나는지 센다. LLM을 부르지 않는다
 ```

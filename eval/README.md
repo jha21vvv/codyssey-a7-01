@@ -10,7 +10,7 @@
 | [find_questions.jsonl](find_questions.jsonl) | 근거 찾기만 재는 40문항. 정답의 근거가 LLM에 넘어가는지만 셌고 답은 받지 않았다. **AI가 쓰고 확인했다(사람 확인 전).** 이제 이미 본 문항이다 |
 | [again_questions.jsonl](again_questions.jsonl) | 새로 쓴 40문항. 공고 50개에서 냈고 한 번 쟀다([결과](../experiments/again/README.md)). **AI만 확인했다([기록](reviews/again_2027-01-01.md), 사람 확인 전).** 이제 이미 본 문항이다 |
 | [last_questions.jsonl](last_questions.jsonl) | 마지막으로 새로 쓴 40문항. 공고 50개에서 냈고 한 번 쟀다([결과](../experiments/last/README.md)). **AI만 확인했다([기록](reviews/last_2027-01-02.md), 사람 확인 전).** 이제 이미 본 문항이다 |
-| [unopened/seek_questions.jsonl](unopened/seek_questions.jsonl) | **아직 열지 않은 40문항**. 찾는 글을 다음에 고칠 때 코드를 굳힌 뒤 한 번만 쓴다. 그 전에는 읽지도 검색하지도 않는다. 공고 41개에서 냈고 호수를 묻는 것은 없다. 쓴 AI 둘만 보았고, 인용문이 적은 쪽에 있는지만 기계로 확인했다. 정답의 확인과 조건 읽기는 하지 않았다. sha256은 `942cc0b7d9576119d85812572cdf13c027f6bab9d6790709369568ac8e59dbf2`다 |
+| `seek_questions.jsonl`(이 저장소에 없음) | **아직 열지 않은 40문항**. 공개하면 처음 보는 문항으로 쓸 수 없어 저장소 밖에 둔다. 찾는 글을 다음에 고칠 때 코드를 굳힌 뒤 한 번만 쓴다. 그 전에는 읽지도 검색하지도 않는다. 공고 41개에서 냈고 호수를 묻는 것은 없다. 쓴 AI 둘만 보았고, 인용문이 적은 쪽에 있는지만 기계로 확인했다. 정답의 확인과 조건 읽기는 하지 않았다. sha256은 `942cc0b7d9576119d85812572cdf13c027f6bab9d6790709369568ac8e59dbf2`다 |
 | [dev_dialogues.jsonl](dev_dialogues.jsonl) | 이어지는 대화 10개(사용자의 말 45번). AI만 확인했다(사람 확인 전) |
 | [new_dialogues.jsonl](new_dialogues.jsonl) | 대화 기억 실험에서 처음 보는 말로 한 번 재려고 다른 AI가 쓴 대화 5개(18번). 조건과 되물을 것의 정답만 있고 답은 없다. 정답을 다시 확인하지 않았다. **2027-01-01에 이미 재고 읽었다.** 이제 처음 보는 대화가 아니다([결과](../experiments/memory/README.md#새-대화)) |
 | [final_questions.sha256.json](final_questions.sha256.json) | 최종 50문항과 대화 5개의 sha256과 수. 2027-01-01에 최종 평가에서 열어 재었고 파일은 이제 `eval/final_questions.jsonl`과 `eval/final_dialogues.jsonl`에 있다. **이미 본 문항이다.** 고친 뒤 다시 잰 값은 그렇게 적는다 |

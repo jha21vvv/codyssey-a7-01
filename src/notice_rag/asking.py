@@ -469,7 +469,7 @@ def own_home_only(kind, groups):
 
 
 def needs_of(kind, person):
-    """유형과 계층 → (신청할 수 있는지 물을 때, 순위만 물을 때) 필요한 것. 유형을 모르면(None) 4.3절의 넷에서 시작한다."""
+    """유형과 계층 → (신청할 수 있는지 물을 때, 순위만 물을 때) 필요한 것. 유형을 모르면(None) BASIC에서 시작한다."""
     apply, rank = map(list, NEEDS.get(kind, BASIC))
     groups = person.groups
     if kind == "청년안심주택":  # 어느 계층이든 19~39세여야 한다
@@ -797,7 +797,7 @@ def other_gender(catalog, ids, rows, gender):
 
 
 def decide(question, conditions, catalog, asked_fields=(), ask_count=0, who=None, focus=()):
-    """understand()의 결과 → Decision. 나머지는 이어지는 대화에서 memory.py가 앞의 상태(4.4절)에서 꺼내 준다.
+    """understand()의 결과 → Decision. 나머지는 이어지는 대화에서 memory.py가 앞의 상태에서 꺼내 준다.
 
     focus는 앞에서 정해진 공고다. 말한 조건과 어긋나면 쓰지 않는다. who는 신청하는 사람이다.
     """

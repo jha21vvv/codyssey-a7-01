@@ -78,7 +78,7 @@ python experiments/final/practice.py 저장소_밖의_다른_빈_폴더 --sealed
 # 1. 고정한다. 한도는 그때 남은 몫을 적는다 (rules.md 9절. 58만보다 작으면 시작하지 않는다)
 python experiments/final/run.py prepare --cap 720000
 git add experiments/final/frozen.json
-git commit -m "test(final): 최종 평가의 코드와 설정, 자료의 해시를 고정한다"
+git commit -m "data: 최종 평가의 코드와 설정, 자료의 해시 고정 (#3)"
 
 # 2. 봉인을 연다. 해시가 다르면 멈춘다. 봉인한 가지가 이 저장소에 없다고 하면 화면에 나온 git fetch를 먼저 돌린다
 python experiments/final/run.py open
@@ -90,10 +90,10 @@ Invoke-Final baseline           # 약 16만. 대화보다 먼저 한다
 Invoke-Final dialogues          # 약 30만. 남은 몫에 통째로 들어가는 대화만 한다
 python experiments/final/run.py status
 
-# 커밋마다 작성자는 저장소의 규칙대로 준다. 중간에 멈췄으면 받은 것을 커밋해 두고 이어 가도 된다
+# 중간에 멈췄으면 받은 것을 커밋해 두고 이어 가도 된다
 # 4. 받은 답을 채점하기 전에 커밋한다
 git add experiments/final eval/final_questions.jsonl eval/final_dialogues.jsonl
-git commit -m "test(final): 최종 평가에서 한 번 돌린 답을 채점하기 전에 남긴다"
+git commit -m "data: 최종 평가에서 한 번 받은 답 추가 (#3)"
 
 # 5. 가린 채점. 채점자 둘에게는 저장소_밖의_폴더/judge만 준다. 이름표(key.jsonl)는 주지 않는다
 python experiments/final/grade.py make 저장소_밖의_폴더
@@ -118,7 +118,7 @@ python experiments/final/report.py
 | `…을 불렀는데 …이 답했다` | API가 돌아올 때까지 기다린다. 시작할 때 걸렸으면 최종 문항은 하나도 나가지 않았다 |
 | `API 오류: …` | 같은 명령을 다시 돌린다. `BadReply`는 200으로 왔으나 답이 아닌 것이다. SDK가 스스로 다시 보내지 않으므로 429 한 번에도 그 문항은 멈춘다 |
 | `토큰 한도` | [rules.md 9절](rules.md#9-토큰)대로 한다 |
-| `이 PC의 오류`, `…에 쓰지 못했다` | 까닭(메모리, 동기화 프로그램)을 없애고 다시 돌린다. 저장소가 Google Drive 안이면 답을 받는 동안 동기화를 멈추거나, 밖에 복제한 저장소에서 돌리고 결과를 커밋한다(색인 `data/processed/chunks`, `vectors`는 복사해야 한다). 한 문항만 같은 `파일:줄`에서 거듭 멈추면 [rules.md 3절](rules.md#3-돌리는-법)대로 코드의 잘못인지 본다 |
+| `이 PC의 오류`, `…에 쓰지 못했다` | 까닭(메모리, 동기화 프로그램)을 없애고 다시 돌린다. 저장소가 동기화되는 폴더 안이면 답을 받는 동안 동기화를 멈추거나, 밖에 복제한 저장소에서 돌리고 결과를 커밋한다(색인 `data/processed/chunks`, `vectors`는 복사해야 한다). 한 문항만 같은 `파일:줄`에서 거듭 멈추면 [rules.md 3절](rules.md#3-돌리는-법)대로 코드의 잘못인지 본다 |
 | `도구의 오류: … 파일:줄` | 이 폴더의 도구가 잘못한 것이다. 받은 답은 남아 있고 나머지 문항은 이어 갔다. 아래의 `--tool-fix`로 고치고 다시 돌린다 |
 | `코드가 멈춤(…): … 파일:줄` | **다시 돌리기 전에 본다.** 이 폴더의 도구가 잘못한 것이면 아래의 `--tool-fix`로 고친다. `src/`의 잘못이면 고치지 않고 다시 돌린다. 같은 자리에서 또 멈추면 틀림으로 굳는다 |
 

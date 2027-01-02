@@ -14,7 +14,7 @@ python eval/run_answers.py eval/dev_questions.jsonl experiments/answering/answer
 python eval/score_answers.py eval/dev_questions.jsonl experiments/answering/answers_S0.jsonl --strategy S0 --judged experiments/answering/judged_S0.jsonl
 ```
 
-- 설정 파일에는 `ANTHROPIC_API_KEY`와 `ANTHROPIC_BASE_URL`을 적는다. **저장소 안에 두지 않는다.** 이 저장소의 `.gitignore`는 색인 파일만 막으므로 그대로 커밋될 수 있다. 환경 변수로 줘도 된다.
+- 설정 파일에는 `ANTHROPIC_API_KEY`와 `ANTHROPIC_BASE_URL`을 적는다. **저장소 밖에 둔다.** 안에 두려면 이름을 `.env`로 한다. `.gitignore`가 `.env`와 `.env.*`만 막으므로 다른 이름은 그대로 커밋될 수 있다. 환경 변수로 줘도 된다.
 - 받은 답은 [answers_S0.jsonl](answers_S0.jsonl)에 있다. 모델, 설정, 넘긴 글이 같으면 다시 부르지 않는다. 채점은 API 없이 돈다.
 - 이 문서의 점수는 모두 S0으로 낸 것이다. 2027-01-01부터 기본은 S3이라([D-006](../../docs/kjs83036/DECISIONS.md#d-006)) 다시 채점할 때는 `--strategy S0`을 준다.
 - `--count`를 붙이면 답을 받지 않고 입력 토큰만 센다.

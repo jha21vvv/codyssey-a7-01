@@ -11,7 +11,7 @@
 
 ## 부를 수 있는 모델
 
-| 모델 | 이 키로 | |
+| 모델 | 쓸 수 있나 | |
 |---|---|---|
 | Claude Opus 4.8, Opus 4.7, Sonnet 4.6, Haiku 4.5 | 됨 | 지금 코드에서 모델 이름만 바꾸면 된다. API의 이름은 `claude-opus-4-8`, `claude-opus-4-7`, `claude-sonnet-4`, `claude-haiku-4` |
 | GPT-5.5, 5.4, 5.4 mini, Gemini 3.1 Pro, 3 Flash, 3.1 Flash Lite | **안 됨 (403)** | 목록에는 나오지만 `OpenAI-compatible key`를 쓰라고 거절한다. 키를 따로 받아야 잴 수 있다. 재지 않았다(`BLOCKED`) |
